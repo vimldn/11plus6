@@ -6,9 +6,9 @@
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
   "updatedAt": "2026-12-03",
-  "published": 0,
-  "remaining": 100,
-  "drafts": 3,
+  "published": 3,
+  "remaining": 97,
+  "drafts": 0,
   "items": [
     {
       "number": 1,
@@ -223,12 +223,13 @@
       "number": 20,
       "approvedTitle": "Official Past Papers vs Commercial Practice Papers: What's the Difference?",
       "category": "paper-choice",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/best-11-plus-practice-papers-and-past-papers",
       "researchBrief": "docs/research/editorial-2026-12-03.md",
-      "commit": null,
-      "release": null,
-      "decision": "Update equivalent existing URL; preserve publication date; counts as one article towards daily three."
+      "commit": "fce7a2be47b3ddc16362c9297e6769edd593b658",
+      "release": "docs/releases/editorial-2026-12-03.md",
+      "decision": "Approved intent overlaps existing URL; substantively updated and production-verified in PR82. Counts towards daily three.",
+      "publishedAt": "2026-12-03"
     },
     {
       "number": 21,
@@ -567,12 +568,13 @@
       "number": 51,
       "approvedTitle": "Why Children Who Are Good at Maths Still Lose Marks in the 11 Plus",
       "category": "maths",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/common-11-plus-maths-mistakes-to-avoid",
       "researchBrief": "docs/research/editorial-2026-12-03.md",
-      "commit": null,
-      "release": null,
-      "decision": "Update equivalent existing URL; preserve publication date; counts as one article towards daily three."
+      "commit": "fce7a2be47b3ddc16362c9297e6769edd593b658",
+      "release": "docs/releases/editorial-2026-12-03.md",
+      "decision": "Approved intent overlaps existing URL; substantively updated and production-verified in PR82. Counts towards daily three.",
+      "publishedAt": "2026-12-03"
     },
     {
       "number": 52,
@@ -842,12 +844,13 @@
       "number": 76,
       "approvedTitle": "Why Passing the 11 Plus Doesn't Always Mean Getting Your First-Choice School",
       "category": "admissions",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/what-happens-if-my-child-passes-the-11-plus-but-doesnt-get-a-place",
       "researchBrief": "docs/research/editorial-2026-12-03.md",
-      "commit": null,
-      "release": null,
-      "decision": "Update equivalent existing URL; preserve publication date; counts as one article towards daily three."
+      "commit": "fce7a2be47b3ddc16362c9297e6769edd593b658",
+      "release": "docs/releases/editorial-2026-12-03.md",
+      "decision": "Approved intent overlaps existing URL; substantively updated and production-verified in PR82. Counts towards daily three.",
+      "publishedAt": "2026-12-03"
     },
     {
       "number": 77,
@@ -1126,6 +1129,27 @@
       "release": null,
       "decision": "Research and overlap check required before commissioning.",
       "evidenceRequirement": "Verify headline premise; retain reproducible corpus, dates, sample, method and limitations before publication. No invented availability, costs, counts, statistics or comparative index."
+    }
+  ],
+  "dailyReleases": [
+    {
+      "date": "2026-12-03",
+      "timezone": "Europe/London",
+      "researched": 3,
+      "drafted": 3,
+      "publishedNew": 0,
+      "publishedUpdated": 3,
+      "queueNumbers": [
+        20,
+        51,
+        76
+      ],
+      "pr": 82,
+      "commit": "fce7a2be47b3ddc16362c9297e6769edd593b658",
+      "mergeCommit": "6eb30c5e545467af1c84672b12205643c1c4e486",
+      "deployment": "dpl_EJvDXiHzTeeEecuFNQfQrU1Z1pU3",
+      "verified": true,
+      "release": "docs/releases/editorial-2026-12-03.md"
     }
   ]
 }
