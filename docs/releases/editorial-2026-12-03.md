@@ -2,7 +2,7 @@
 
 ## Scope and status
 
-Owner approval of 2 December is the sole active programme. Three researched substantive article updates, zero new URLs: queue 20, 51, 76. These consume all three UK-calendar-day slots if deployed. No news, catch-up, old candidate or legacy repair batch. Main inspected at add53230edc3c93d8448aab9defc013f040fb843; open draft PR79 concerns the superseded school candidate scope and is untouched. No December queue releases were present. Queue status remains draft until production verification.
+Owner approval of 2 December is the sole active programme. Three researched substantive article updates, zero new URLs: queue 20, 51, 76. These consume all three UK-calendar-day slots. No news, catch-up, old candidate or legacy repair batch. Main inspected at add53230edc3c93d8448aab9defc013f040fb843; open draft PR79 concerns the superseded school candidate scope and is untouched. No December queue releases were present. Production verification completed; queue status is published_updated for all three.
 
 ## Research and overlap decisions
 
@@ -24,4 +24,12 @@ See `../research/editorial-2026-12-03.md` for dated prewriting search/primary-so
 
 ## Deployment
 
-Pending PR, Git-triggered Vercel and public verification. Do not count as published until the closeout record confirms them.
+Published and verified on 3 December 2026. PR82 merged as `6eb30c5e545467af1c84672b12205643c1c4e486`; content commit `fce7a2be47b3ddc16362c9297e6769edd593b658`. Connected GitHub created exact matching file blobs after local Git push failed for missing credentials. No permission bypass. Preview `dpl_2iWLk5rYz1yLDt6w12VVE4sq4J8G` READY and GitHub Vercel status success before merge. Production `dpl_EJvDXiHzTeeEecuFNQfQrU1Z1pU3` READY for that exact merge SHA; GitHub production commit Vercel status success.
+
+Public HTTP check passed: `editorial-live-checks-2026-12-03.json`. Three article canonicals, one H1 each, descriptions, indexable robots, preserved original publication dates, genuine update dates, Article/OG/Twitter images, six WebP assets, reciprocal live `/papers`, `/subjects/maths`, `/schools` links, 261 unique sitemap URLs and original question/answer PDFs. Added article internal targets validated against the generated canonical route inventory or public files. No new URLs or tutor links introduced.
+
+Public browser verification: all three new titles and loaded covers at narrow 390/360 CSS-pixel frame widths, no document horizontal overflow; all eight live maths disclosure controls opened with correct explanations; desktop paper guide rendered at 1348px with no overflow. The dynamic Papers hub-to-guide journey also worked in the built preview. These are responsive browser observations, not physical mobile-device or field CWV results. Temporary QA harness was local only and removed.
+
+Totals: researched 3, drafted 3, production-verified substantive updates 3, new articles 0, shortfall 0. Queue20/51/76 completed; 97 remain pending their research/overlap gates. No additional slots remain on 3 December, including manual runs. No other queue topic was drafted or held in this run. PR79's old school candidate work was skipped, not claimed complete.
+
+No new GSC comparison or URL Inspection outcome is asserted by this publishing release. Sitemap membership is structural evidence only. No indexing, ranking or conversion improvement is claimed.
