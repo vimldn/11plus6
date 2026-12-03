@@ -1,0 +1,32 @@
+{
+  "scope": "production build",
+  "sitemapUrls": 261,
+  "articles": [
+    {
+      "number": 20,
+      "canonical": "https://www.11plusexampapers.com/blog/best-11-plus-practice-papers-and-past-papers",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 0
+    },
+    {
+      "number": 51,
+      "canonical": "https://www.11plusexampapers.com/blog/common-11-plus-maths-mistakes-to-avoid",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 8
+    },
+    {
+      "number": 76,
+      "canonical": "https://www.11plusexampapers.com/blog/what-happens-if-my-child-passes-the-11-plus-but-doesnt-get-a-place",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 0
+    }
+  ],
+  "independentMathsChecks": 9,
+  "pdfPairs": 1
+}

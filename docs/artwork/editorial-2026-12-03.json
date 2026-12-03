@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "provenance": "Original illustrations generated with the built-in image generation tool. No real school or person depicted. Three remote legacy covers returned HTTP403 and were replaced.",
+  "inspected": true,
+  "format": "1200x800 and 600x400 WebP, quality82/78; all under300KB/100KB",
+  "assets": [
+    {
+      "queue": 20,
+      "prompt": "Use case: illustration-story. Landscape 3:2 editorial blog cover, forest green and ivory with mustard accents, tactile gouache and pencil. A parent's hands comparing a loose school specimen sheet paired with a slim reading booklet against a neatly bound unbranded practice booklet on a kitchen table. A magnifying glass emphasises checking provenance. No readable words, numbers, logos, school buildings, claims or mathematical diagrams. Warm practical elegant composition, clear central subject, ample margins for responsive crop.",
+      "path": "public/blog-artwork/best-11-plus-practice-papers-and-past-papers.webp"
+    },
+    {
+      "queue": 51,
+      "prompt": "Use case: illustration-story. Landscape 3:2 editorial blog cover in forest green, ivory, muted terracotta and mustard, tactile gouache/pencil. Close angled view of a child's hand following a pencil trail on a maths worksheet towards a small magnifying glass and an eraser, with simple wooden counting counters nearby. Theme carefully finding a missed step, encouraging not anxious. No legible numbers, equations, text, school logos, exact diagrams or generic book-stack imagery. Distinct polished editorial composition with central focal area suitable for mobile crop.",
+      "path": "public/blog-artwork/common-11-plus-maths-mistakes-to-avoid.webp"
+    },
+    {
+      "queue": 76,
+      "prompt": "Use case: illustration-story. Landscape 3:2 editorial cover, tactile gouache and coloured pencil, forest green ivory and mustard. A parent and child seen from behind calmly examining a simple paper map showing branching paths to three small abstract school-building silhouettes, one path ending at a closed gate and two open routes. Kind hopeful atmosphere about school choices after passing an exam. Buildings fictional and abstract, no real school architecture, no logos, words, scores or exact data. Broad margins, subjects in central crop.",
+      "path": "public/blog-artwork/what-happens-if-my-child-passes-the-11-plus-but-doesnt-get-a-place.webp"
+    }
+  ]
+}

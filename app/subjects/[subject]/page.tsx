@@ -58,7 +58,7 @@ export default function SubjectPage({ params }: Props) {
       <SchemaOrg data={subjectPageSchema({ slug: subject.slug, label: subject.label, description: subject.desc })} />
       <SubjectPageClient subject={subject}>
         {subject.slug === 'english' && <EnglishResourceChooser />}
-        {subject.slug === 'maths' && <MathsResourceChooser />}
+        {subject.slug === 'maths' && <><MathsResourceChooser /><p className="mx-auto max-w-6xl px-6 pt-6 text-slate-700">Know the method but losing marks? <Link className="font-semibold text-emerald-800 underline" href="/blog/common-11-plus-maths-mistakes-to-avoid">Find the missed step with eight worked examples.</Link></p></>}
         {subject.slug === 'non-verbal-reasoning' && <VisualPracticeLibrary />}
         {subject.slug === 'verbal-reasoning' && <VerbalPracticeLibrary />}
         {(subject.slug === 'maths' || subject.slug === 'english') && <PracticeJourneys subject={subject.slug} />}

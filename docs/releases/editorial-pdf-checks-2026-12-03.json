@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-English.pdf",
+    "error": "HTTP Error 403: Forbidden",
+    "webResearchRead": true,
+    "pages": 10,
+    "checkedAt": "2026-12-03",
+    "limitation": "Direct Python HTTP fetch returned 403; web research document read succeeded."
+  },
+  {
+    "url": "https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-English-Booklet.pdf",
+    "error": "HTTP Error 403: Forbidden",
+    "webResearchRead": true,
+    "pages": 3,
+    "checkedAt": "2026-12-03",
+    "limitation": "Direct Python HTTP fetch returned 403; web research document read succeeded."
+  },
+  {
+    "url": "https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-Maths.pdf",
+    "error": "HTTP Error 403: Forbidden",
+    "webResearchRead": true,
+    "pages": 17,
+    "checkedAt": "2026-12-03",
+    "limitation": "Direct Python HTTP fetch returned 403; web research document read succeeded."
+  },
+  {
+    "url": "https://www.11plusexampapers.com/papers/maths-practice.pdf",
+    "status": 200,
+    "pdf": true,
+    "bytes": 50133
+  },
+  {
+    "url": "https://www.11plusexampapers.com/papers/maths-worked-answers.pdf",
+    "status": 200,
+    "pdf": true,
+    "bytes": 51581
+  }
+]
