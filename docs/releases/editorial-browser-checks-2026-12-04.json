@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-04",
+  "scope": "Production browser QA",
+  "articles": [
+    {
+      "number": 8,
+      "cssFrameWidth": 360,
+      "documentWidth": 345,
+      "scrollWidth": 345,
+      "coverLoaded": true,
+      "journey": "article to Papers to article passed"
+    },
+    {
+      "number": 69,
+      "cssFrameWidth": 360,
+      "documentWidth": 345,
+      "scrollWidth": 345,
+      "coverLoaded": true,
+      "answersOpened": 4,
+      "answersReviewed": true
+    },
+    {
+      "number": 73,
+      "cssFrameWidth": 360,
+      "documentWidth": 345,
+      "scrollWidth": 345,
+      "coverLoaded": true,
+      "journey": "English hub contextual link to article passed",
+      "desktopDocumentWidth": 1348,
+      "desktopScrollWidth": 1348
+    }
+  ],
+  "limitations": "Responsive browser frames, not physical mobile devices or real-user CWV. No indexing or ranking result inferred."
+}
