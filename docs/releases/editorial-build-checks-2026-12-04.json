@@ -1,0 +1,32 @@
+{
+  "scope": "production build",
+  "sitemapUrls": 261,
+  "articles": [
+    {
+      "number": 8,
+      "canonical": "https://www.11plusexampapers.com/blog/free-11-plus-resources-and-websites",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 0
+    },
+    {
+      "number": 69,
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-story-endings",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 4
+    },
+    {
+      "number": 73,
+      "canonical": "https://www.11plusexampapers.com/blog/what-is-covered-in-11-plus-creative-writing",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 0
+    }
+  ],
+  "independentMathsChecks": 1,
+  "pdfPairs": 1
+}

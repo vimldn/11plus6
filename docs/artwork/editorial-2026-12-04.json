@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-04",
+  "source": "Original built-in image generation",
+  "prompt": "Child rearranging three illustrated story cards (station, garden gate, choice) beside notebook and pencil. Forest/ivory/mustard gouache. Landscape 3:2. No text, logos, real school or precise diagram.",
+  "visualReview": "Passed: appropriate illustrated scenes, no text, clear central subject",
+  "assets": [
+    "/blog-artwork/what-is-covered-in-11-plus-creative-writing.webp",
+    "/blog-artwork/what-is-covered-in-11-plus-creative-writing-600.webp"
+  ],
+  "retained": [
+    "/blog-artwork/free-11-plus-resources-and-websites.webp",
+    "/blog-artwork/11-plus-story-endings.webp"
+  ]
+}

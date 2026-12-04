@@ -5,10 +5,10 @@
   "dailyArticleLimit": 3,
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "published": 3,
   "remaining": 97,
-  "drafts": 0,
+  "drafts": 3,
   "items": [
     {
       "number": 1,
@@ -91,12 +91,12 @@
       "number": 8,
       "approvedTitle": "Can You Prepare for the 11 Plus Using Only Free Resources?",
       "category": "parent-decisions",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/free-11-plus-resources-and-websites",
+      "researchBrief": "docs/research/editorial-2026-12-04.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-04.md",
+      "decision": "Substantive update of overlapping existing article; preserve URL and original publication date. Await release verification."
     },
     {
       "number": 9,
@@ -767,12 +767,12 @@
       "number": 69,
       "approvedTitle": "Why Some Children Write Brilliant Story Openings but Terrible Endings",
       "category": "english",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-story-endings",
+      "researchBrief": "docs/research/editorial-2026-12-04.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-04.md",
+      "decision": "Substantive update of overlapping existing article; preserve URL and original publication date. Await release verification."
     },
     {
       "number": 70,
@@ -811,12 +811,12 @@
       "number": 73,
       "approvedTitle": "Why Memorising a Story Before an Entrance Exam Can Backfire",
       "category": "english",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/what-is-covered-in-11-plus-creative-writing",
+      "researchBrief": "docs/research/editorial-2026-12-04.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-04.md",
+      "decision": "Substantive update of overlapping existing article; preserve URL and original publication date. Await release verification."
     },
     {
       "number": 74,
