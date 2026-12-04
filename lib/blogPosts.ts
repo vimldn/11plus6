@@ -1,3 +1,4 @@
+import { applyEditorial20261204 } from './editorial20261204';
 import { applyEditorial20261203 } from './editorial20261203';
 import { DAILY_NEWS_20261109 } from './dailyNews20261109';
 import { DAILY_POSTS_20261108 } from './dailyPosts20261108';
@@ -13994,7 +13995,7 @@ export const BLOG_POSTS: BlogPost[] = BASE_BLOG_POSTS
   .map(improveSearchPriorityPost)
   .map(post => ({ ...post, ...SEO_REPAIRS_A[post.slug], ...SEO_REPAIRS_B[post.slug] }))
   .map(post => ({ ...post, ...BLOG_ARTWORK[post.slug] }))
-  .map(applyEditorial20261203);
+  .map(applyEditorial20261203).map(applyEditorial20261204);
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);
