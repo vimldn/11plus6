@@ -6,9 +6,9 @@
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
   "updatedAt": "2026-12-04",
-  "published": 3,
-  "remaining": 97,
-  "drafts": 3,
+  "published": 6,
+  "remaining": 94,
+  "drafts": 0,
   "items": [
     {
       "number": 1,
@@ -91,12 +91,13 @@
       "number": 8,
       "approvedTitle": "Can You Prepare for the 11 Plus Using Only Free Resources?",
       "category": "parent-decisions",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/free-11-plus-resources-and-websites",
       "researchBrief": "docs/research/editorial-2026-12-04.md",
-      "commit": null,
+      "commit": "4f10d1a8a1976480fb58ec7cf5f965901eeee9e8",
       "release": "docs/releases/editorial-2026-12-04.md",
-      "decision": "Substantive update of overlapping existing article; preserve URL and original publication date. Await release verification."
+      "decision": "Substantive update at existing URL; original publication date preserved. PR84 merged; exact production deployment and live browser/HTTP gates passed.",
+      "publishedOn": "2026-12-04"
     },
     {
       "number": 9,
@@ -767,12 +768,13 @@
       "number": 69,
       "approvedTitle": "Why Some Children Write Brilliant Story Openings but Terrible Endings",
       "category": "english",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/11-plus-story-endings",
       "researchBrief": "docs/research/editorial-2026-12-04.md",
-      "commit": null,
+      "commit": "4f10d1a8a1976480fb58ec7cf5f965901eeee9e8",
       "release": "docs/releases/editorial-2026-12-04.md",
-      "decision": "Substantive update of overlapping existing article; preserve URL and original publication date. Await release verification."
+      "decision": "Substantive update at existing URL; original publication date preserved. PR84 merged; exact production deployment and live browser/HTTP gates passed.",
+      "publishedOn": "2026-12-04"
     },
     {
       "number": 70,
@@ -811,12 +813,13 @@
       "number": 73,
       "approvedTitle": "Why Memorising a Story Before an Entrance Exam Can Backfire",
       "category": "english",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/what-is-covered-in-11-plus-creative-writing",
       "researchBrief": "docs/research/editorial-2026-12-04.md",
-      "commit": null,
+      "commit": "4f10d1a8a1976480fb58ec7cf5f965901eeee9e8",
       "release": "docs/releases/editorial-2026-12-04.md",
-      "decision": "Substantive update of overlapping existing article; preserve URL and original publication date. Await release verification."
+      "decision": "Substantive update at existing URL; original publication date preserved. PR84 merged; exact production deployment and live browser/HTTP gates passed.",
+      "publishedOn": "2026-12-04"
     },
     {
       "number": 74,

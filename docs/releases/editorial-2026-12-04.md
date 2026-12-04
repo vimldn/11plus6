@@ -1,7 +1,7 @@
 # Finite editorial queue — 4 December 2026
 
 ## Scope
-Three substantive updates from the sole owner-approved queue: 8, 69 and 73. Zero new URLs. No extra news, catch-up or legacy repair work. Main inspected at 72620eddcbd6b8c543fc9222428f4269b3658b80; open draft PR79 is outside this programme and untouched. No earlier 4 December release was present. Queue records remain draft until production is verified.
+Three substantive updates from the sole owner-approved queue: 8, 69 and 73. Zero new URLs. No extra news, catch-up or legacy repair work. Main inspected at 72620eddcbd6b8c543fc9222428f4269b3658b80; open draft PR79 is outside this programme and untouched. No earlier 4 December release was present. All three queue records are now production-verified published_updated.
 
 - 8: `/blog/free-11-plus-resources-and-websites` — approved free-only preparation question, selection/answer/access checklist and original discount-review example. Parent `/papers`; reciprocal link label updated in the same release.
 - 69: `/blog/11-plus-story-endings` — diagnose the gap between an intriguing opening and a coherent ending; new parent checks and backwards planning, retaining the original kite comparison and four explanations. Parent `/subjects/english`.
@@ -24,4 +24,16 @@ Habs queue37 screened provisionally but not drafted: current QUEST versus histor
 - No public tutor routes/links restored, new email gate, unrelated settings or additional public URL. Temporary preview harness and package wrapper excluded from Git.
 
 ## Deployment
-Pending passing GitHub/Vercel checks, merge and production verification. No indexing or ranking outcome claimed. Sitemap membership is structural evidence only.
+PR84 merged as `18242ced7dea7c2ffb203e3212377087edbbbc66`; content commit `4f10d1a8a1976480fb58ec7cf5f965901eeee9e8`. Connected GitHub file blobs matched local Git hashes before creating the commit. Preview `dpl_H5G1WV9SZ62SfLC6GMkyS78jHMqs` READY and GitHub Vercel status success before merge; no workflow runs returned. Production `dpl_6iiqwA1rRDFwAKjhdyK4Rhnmm47a` READY for that exact merge SHA, with GitHub Vercel status success.
+
+Public PDF rechecks: both original maths question/answer files and the official Dulwich/CSSE documents returned HTTP200 with PDF signatures. See `editorial-pdf-checks-2026-12-04.json`. Official files remain linked, not rehosted.
+
+No indexing or ranking outcome claimed. Sitemap membership is structural evidence only.
+
+
+## Production closeout
+`editorial-live-checks-2026-12-04.json` passed against the public origin: all three titles, descriptions, canonical metadata, single H1, indexable robots, preserved original dates, 4 December update dates, Article/OG/Twitter/hero images, six WebP assets, 261 unique sitemap routes, internal targets and reciprocal live Papers/English links. Question and worked-answer PDFs remained accessible without a mandatory email gate.
+
+`editorial-browser-checks-2026-12-04.json` records live 360px frame checks, loaded covers, four working answer disclosures and real navigation from article to Papers and back, then English hub to the writing article. No horizontal document overflow. The writing article also passed a 1348px desktop check. An immediate image check during navigation initially observed loading; the completed page loaded successfully. Temporary local QA harness removed and preview stopped.
+
+Totals for 4 December: researched/qualified 3, drafted 3, verified substantive updates 3, new articles 0, shortfall 0. Queue8/69/73 complete; all three daily slots used, including manual runs. Six queue items now complete across the programme; 94 remain. Queue37 was only screened and remains pending fuller primary-source research. PR79's superseded work was untouched. No new GSC, conversion, URL Inspection, indexing or ranking outcome is asserted.
