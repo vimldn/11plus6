@@ -23,5 +23,5 @@ export const metadata: Metadata = {
 };
 
 export default function MockExamsPage() {
-  return <><p className="mx-auto max-w-6xl px-6 py-4"><a href="/blog/11-plus-time-management-strategies-in-the-exam">Questions or time limit? Review what is holding up the attempt.</a></p><MockExamsClient /></>;
+  return <MockExamsClient />;
 }

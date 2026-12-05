@@ -41,7 +41,7 @@ for item in items:
  assert s.select_one('main img')['src']==art
  assert any(a.get('href')==parents[item['number']] for a in s.select('a'))
  if not live and item['number']==12:
-  assert path in Path('app/mock-exams/page.tsx').read_text()
+  assert path in Path('app/mock-exams/MockExamsClient.tsx').read_text()
  else:
   parent=BeautifulSoup(get(parents[item['number']]),'html.parser')
   assert parent.select_one('a[href="'+path+'"]')
