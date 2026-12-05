@@ -1,0 +1,32 @@
+{
+  "scope": "https://www.11plusexampapers.com",
+  "sitemapUrls": 261,
+  "articles": [
+    {
+      "number": 12,
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-time-management-strategies-in-the-exam",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 1
+    },
+    {
+      "number": 54,
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-multi-step-word-problems",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 11
+    },
+    {
+      "number": 68,
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-describing-settings",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 4
+    }
+  ],
+  "independentMathsChecks": "new examples and retained worked/practice answers",
+  "pdfPairs": 1
+}

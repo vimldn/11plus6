@@ -21,3 +21,12 @@ https://csse.org.uk/storage/2020/05/ECW-Sample-Mark-Scheme.pdf
 https://resources.finalsite.net/images/v1697811074/dulwichorguk/smo89tmkl4f4eplljdmd/English_Creative_Writing_Task_11_Specimen_Paper.pdf
 
 UK-focused queries; search service has no country-location control, so no exact UK ranking claims. Depth follows original examples plus retained checked practice, not invented competitor word counts. Competitor universal planning/timing prescriptions are not adopted. Lisa must be disclosed fictional. No confirmed2027 school-format claim. Hub reciprocal contextual links to be added in same release. Habs37 screened again; search results disagree about paper versus online format, attempted official URL unavailable through web tool. Not drafted; school-specific commissioning requires fuller current primary-source reconciliation.
+
+
+## Exact canonical relationship map
+| Queue | Existing article canonical | Parent canonical | Reciprocal implementation |
+|---|---|---|---|
+|12|https://www.11plusexampapers.com/blog/11-plus-time-management-strategies-in-the-exam|https://www.11plusexampapers.com/mock-exams|Contextual timing-diagnosis link in Mock Exams; article links back to mocks and papers.|
+|54|https://www.11plusexampapers.com/blog/11-plus-multi-step-word-problems|https://www.11plusexampapers.com/subjects/maths|Contextual first-step link in Maths; article links back to Maths and its existing focused practice.|
+|68|https://www.11plusexampapers.com/blog/11-plus-describing-settings|https://www.11plusexampapers.com/subjects/english|Contextual description/narrative link in English; article links back to English and story endings.|
+Each selected canonical is the nearest existing coverage and is improved in place; no competing slug is created.

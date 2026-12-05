@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "checks": [
+    {
+      "url": "https://www.11plusexampapers.com/papers/maths-practice.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "bytes": 50133
+    },
+    {
+      "url": "https://www.11plusexampapers.com/papers/maths-worked-answers.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "bytes": 51581
+    },
+    {
+      "url": "https://csse.org.uk/storage/2020/05/ECW-Sample-Mark-Scheme.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "bytes": 260557
+    },
+    {
+      "url": "https://resources.finalsite.net/images/v1697811074/dulwichorguk/smo89tmkl4f4eplljdmd/English_Creative_Writing_Task_11_Specimen_Paper.pdf",
+      "status": 200,
+      "pdfSignature": true,
+      "bytes": 1311527
+    }
+  ]
+}

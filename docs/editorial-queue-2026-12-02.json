@@ -6,9 +6,9 @@
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
   "updatedAt": "2026-12-05",
-  "published": 6,
-  "remaining": 94,
-  "drafts": 3,
+  "published": 9,
+  "remaining": 91,
+  "drafts": 0,
   "items": [
     {
       "number": 1,
@@ -136,12 +136,13 @@
       "number": 12,
       "approvedTitle": "Is Your Child Struggling With the Questions or the Time Limit?",
       "category": "parent-decisions",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/11-plus-time-management-strategies-in-the-exam",
       "researchBrief": "docs/research/editorial-2026-12-05.md",
-      "commit": null,
+      "commit": "23a8e01e246850d00dde13ecc5f4c376c0ee39bb",
       "release": "docs/releases/editorial-2026-12-05.md",
-      "decision": "Update overlapping existing URL; preserve date; release gates pending."
+      "decision": "Substantive update at existing canonical; original publication date preserved. PR86 production/live article gates and PR87 hub-placement correction production/live checks passed.",
+      "publishedOn": "2026-12-05"
     },
     {
       "number": 13,
@@ -603,12 +604,13 @@
       "number": 54,
       "approvedTitle": "What to Do When Your Child Can't Work Out Where to Start a Maths Question",
       "category": "maths",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/11-plus-multi-step-word-problems",
       "researchBrief": "docs/research/editorial-2026-12-05.md",
-      "commit": null,
+      "commit": "23a8e01e246850d00dde13ecc5f4c376c0ee39bb",
       "release": "docs/releases/editorial-2026-12-05.md",
-      "decision": "Update overlapping existing URL; preserve date; release gates pending."
+      "decision": "Substantive update at existing canonical; original publication date preserved. PR86 production/live article gates and PR87 hub-placement correction production/live checks passed.",
+      "publishedOn": "2026-12-05"
     },
     {
       "number": 55,
@@ -757,12 +759,13 @@
       "number": 68,
       "approvedTitle": "The Difference Between Describing a Scene and Telling a Story",
       "category": "english",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/11-plus-describing-settings",
       "researchBrief": "docs/research/editorial-2026-12-05.md",
-      "commit": null,
+      "commit": "23a8e01e246850d00dde13ecc5f4c376c0ee39bb",
       "release": "docs/releases/editorial-2026-12-05.md",
-      "decision": "Update overlapping existing URL; preserve date; release gates pending."
+      "decision": "Substantive update at existing canonical; original publication date preserved. PR86 production/live article gates and PR87 hub-placement correction production/live checks passed.",
+      "publishedOn": "2026-12-05"
     },
     {
       "number": 69,
@@ -1153,6 +1156,47 @@
       "deployment": "dpl_EJvDXiHzTeeEecuFNQfQrU1Z1pU3",
       "verified": true,
       "release": "docs/releases/editorial-2026-12-03.md"
+    },
+    {
+      "date": "2026-12-04",
+      "timezone": "Europe/London",
+      "researched": 3,
+      "drafted": 3,
+      "publishedNew": 0,
+      "publishedUpdated": 3,
+      "queueNumbers": [
+        8,
+        69,
+        73
+      ],
+      "pr": 84,
+      "commit": "4f10d1a8a1976480fb58ec7cf5f965901eeee9e8",
+      "mergeCommit": "18242ced7dea7c2ffb203e3212377087edbbbc66",
+      "deployment": "dpl_6iiqwA1rRDFwAKjhdyK4Rhnmm47a",
+      "verified": true,
+      "release": "docs/releases/editorial-2026-12-04.md"
+    },
+    {
+      "date": "2026-12-05",
+      "timezone": "Europe/London",
+      "researched": 3,
+      "drafted": 3,
+      "publishedNew": 0,
+      "publishedUpdated": 3,
+      "queueNumbers": [
+        12,
+        54,
+        68
+      ],
+      "pr": 86,
+      "commit": "23a8e01e246850d00dde13ecc5f4c376c0ee39bb",
+      "mergeCommit": "cd401a88d3471dde980fe7c5d485bbb7a3806e26",
+      "deployment": "dpl_264GsMs5DP4MMJfmnbu21aNjirut",
+      "verified": true,
+      "release": "docs/releases/editorial-2026-12-05.md",
+      "followupPr": 87,
+      "followupMerge": "71770bd6f5fb8e49419d229c04c990dbf1b26e53",
+      "finalContentDeployment": "dpl_Gf5yMTFoyhN2gD51F5EvsxZ945dz"
     }
   ]
 }
