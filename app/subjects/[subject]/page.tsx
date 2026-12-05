@@ -57,8 +57,8 @@ export default function SubjectPage({ params }: Props) {
     <>
       <SchemaOrg data={subjectPageSchema({ slug: subject.slug, label: subject.label, description: subject.desc })} />
       <SubjectPageClient subject={subject}>
-        {subject.slug === 'english' && <EnglishResourceChooser />}
-        {subject.slug === 'maths' && <><MathsResourceChooser /><p className="mx-auto max-w-6xl px-6 pt-6 text-slate-700">Know the method but losing marks? <Link className="font-semibold text-emerald-800 underline" href="/blog/common-11-plus-maths-mistakes-to-avoid">Find the missed step with eight worked examples.</Link></p></>}
+        {subject.slug === 'english' && <><EnglishResourceChooser /><p className="mx-auto max-w-6xl px-6 pt-6"><Link href="/blog/11-plus-describing-settings">Description or story? Compare the two forms.</Link></p></>}
+        {subject.slug === 'maths' && <><p className="mx-auto max-w-6xl px-6 pt-6"><Link href="/blog/11-plus-multi-step-word-problems">Stuck before the first step? Try the planning examples.</Link></p><MathsResourceChooser /><p className="mx-auto max-w-6xl px-6 pt-6 text-slate-700">Know the method but losing marks? <Link className="font-semibold text-emerald-800 underline" href="/blog/common-11-plus-maths-mistakes-to-avoid">Find the missed step with eight worked examples.</Link></p></>}
         {subject.slug === 'non-verbal-reasoning' && <VisualPracticeLibrary />}
         {subject.slug === 'verbal-reasoning' && <VerbalPracticeLibrary />}
         {(subject.slug === 'maths' || subject.slug === 'english') && <PracticeJourneys subject={subject.slug} />}

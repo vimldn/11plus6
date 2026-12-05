@@ -5,10 +5,10 @@
   "dailyArticleLimit": 3,
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "published": 6,
   "remaining": 94,
-  "drafts": 0,
+  "drafts": 3,
   "items": [
     {
       "number": 1,
@@ -136,12 +136,12 @@
       "number": 12,
       "approvedTitle": "Is Your Child Struggling With the Questions or the Time Limit?",
       "category": "parent-decisions",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-time-management-strategies-in-the-exam",
+      "researchBrief": "docs/research/editorial-2026-12-05.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-05.md",
+      "decision": "Update overlapping existing URL; preserve date; release gates pending."
     },
     {
       "number": 13,
@@ -603,12 +603,12 @@
       "number": 54,
       "approvedTitle": "What to Do When Your Child Can't Work Out Where to Start a Maths Question",
       "category": "maths",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-multi-step-word-problems",
+      "researchBrief": "docs/research/editorial-2026-12-05.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-05.md",
+      "decision": "Update overlapping existing URL; preserve date; release gates pending."
     },
     {
       "number": 55,
@@ -757,12 +757,12 @@
       "number": 68,
       "approvedTitle": "The Difference Between Describing a Scene and Telling a Story",
       "category": "english",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/11-plus-describing-settings",
+      "researchBrief": "docs/research/editorial-2026-12-05.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-05.md",
+      "decision": "Update overlapping existing URL; preserve date; release gates pending."
     },
     {
       "number": 69,
