@@ -59,6 +59,7 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic }: { initialSubj
               <Link href="/papers" className="underline underline-offset-4">Print papers and answers</Link>
             </nav>
             <p className="mt-4 text-sm text-slate-600">These short sets cover selected skills. They are not full replicas of a school’s entrance exam.</p>
+            <p className="mt-4 text-sm text-slate-700"><a className="font-semibold underline underline-offset-4" href="/blog/11-plus-time-management-strategies-in-the-exam">Questions or time limit? Review what is holding up the attempt.</a></p>
           </div>
         </section>
 
