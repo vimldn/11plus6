@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "scope": "public production plus local production build",
+  "viewport": "390px iframe, 375px content area",
+  "articles": [
+    {
+      "queue": 12,
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "answerDisclosuresOpened": 1
+    },
+    {
+      "queue": 54,
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "answerDisclosuresOpened": 11
+    },
+    {
+      "queue": 68,
+      "horizontalOverflow": false,
+      "coverLoaded": true,
+      "answerDisclosuresOpened": 4
+    }
+  ],
+  "localFocusedPractice": {
+    "label": "Multi-step sharing",
+    "count": 10,
+    "mode": "untimed practice",
+    "sample": "3 packs of 6 pencils shared between 2 groups = 9",
+    "correctFeedback": true
+  },
+  "liveNavigation": "Timing article to Mock Exams succeeded. Fresh mobile and desktop page loads confirmed the reciprocal guide link inside main, after the header; mobile width375px with no horizontal overflow.",
+  "limitations": "Browser lab observations, not real-device testing or field CWV.",
+  "liveFocusedPractice": {
+    "label": "Multi-step sharing",
+    "count": 10,
+    "mode": "untimed practice",
+    "sample": "6 packs of 12 pencils shared between 4 groups = 18",
+    "correctFeedback": true
+  },
+  "placementCorrection": {
+    "pr": 87,
+    "merge": "71770bd6f5fb8e49419d229c04c990dbf1b26e53",
+    "deployment": "dpl_Gf5yMTFoyhN2gD51F5EvsxZ945dz",
+    "verified": true,
+    "note": "A tab kept open across deployments briefly retained the old client navigation; fresh navigation showed the corrected layout."
+  }
+}
