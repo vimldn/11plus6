@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "method": "Original built-in image generation; no real school or family depicted",
+  "items": [
+    {
+      "queue": 66,
+      "prompt": "Original editorial illustration for a British parent guide about precise word choice in children's stories. Close view of a child's hands revising a short handwritten notebook story with pencil, a small robin perched on the windowsill in focus while colourful oversized ornamental paper feathers are set aside on the desk: clarity and observation rather than decoration. No readable writing, no headline, logos, grades, school badges or diagrams. Forest green, warm ivory, mustard and restrained terracotta; tactile gouache and coloured pencil, sophisticated friendly magazine illustration. Landscape 3:2, clear central composition safe for mobile crops. Not a photo or book staircase.",
+      "source": "exec-82586774-cbe0-4f22-9c2c-161c8d65de92.png",
+      "asset": "/blog-artwork/how-to-improve-11-plus-vocabulary-quickly.webp",
+      "sizes": [
+        [
+          1200,
+          800
+        ],
+        [
+          600,
+          400
+        ]
+      ],
+      "review": "Visually inspected: topic-specific, no school badge/claim or precise diagram; decorative handwriting is not teaching content."
+    },
+    {
+      "queue": 78,
+      "prompt": "Original editorial illustration for a British parent guide about looking beyond results at a school open day. A parent and child chatting with a welcoming adult at a classroom doorway, child holding a small notebook, glimpse of everyday tables, art and a quiet reading corner; no recognisable actual school, no uniform badges or logos, no signs or readable text. Forest green, warm ivory, mustard and restrained terracotta, tactile gouache and pencil, sophisticated friendly magazine illustration, warm daylight. Landscape 3:2, clear central composition safe for mobile crops. Not a photo, no exam score graphics.",
+      "source": "exec-a6dc6f45-3b36-463c-bb73-11691f10fd64.png",
+      "asset": "/blog-artwork/what-questions-should-i-ask-on-a-grammar-school-open-day.webp",
+      "sizes": [
+        [
+          1200,
+          800
+        ],
+        [
+          600,
+          400
+        ]
+      ],
+      "review": "Visually inspected: topic-specific, no school badge/claim or precise diagram; decorative handwriting is not teaching content."
+    }
+  ]
+}

@@ -52,7 +52,7 @@ export default function SchoolsIndexClient() {
         </section>
 
         <section className="max-w-6xl mx-auto px-4 py-8">
-          <p className="mb-6 text-slate-700 leading-7">Choosing a grammar school? <Link href="/blog/what-happens-if-my-child-passes-the-11-plus-but-doesnt-get-a-place" className="font-semibold text-emerald-800 underline">Understand why passing the test does not guarantee your first-choice place</Link> before building your shortlist.</p>
+          <p className="mb-6 text-slate-700 leading-7">Choosing a grammar school? <Link href="/blog/what-happens-if-my-child-passes-the-11-plus-but-doesnt-get-a-place" className="font-semibold text-emerald-800 underline">Understand why passing the test does not guarantee your first-choice place</Link> before building your shortlist. Use our <Link href="/blog/what-questions-should-i-ask-on-a-grammar-school-open-day" className="font-semibold text-emerald-800 underline">open-day guide to look beyond exam results</Link> when comparing everyday teaching and support.</p>
           <div className="flex flex-col sm:flex-row gap-3 mb-8">
             <div className="relative flex-1">
               <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />

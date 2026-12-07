@@ -5,14 +5,14 @@
   "dailyArticleLimit": 3,
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-07",
   "published": 9,
   "remaining": 91,
-  "drafts": 0,
+  "drafts": 2,
   "items": [
     {
       "number": 1,
-      "approvedTitle": "Read This Before You Spend £2,000 Preparing Your Child for the 11 Plus",
+      "approvedTitle": "Read This Before You Spend \u00a32,000 Preparing Your Child for the 11 Plus",
       "category": "parent-decisions",
       "status": "pending",
       "canonical": null,
@@ -517,10 +517,10 @@
       "category": "school-analysis",
       "status": "pending",
       "canonical": null,
-      "researchBrief": null,
+      "researchBrief": "docs/research/editorial-2026-12-07.md",
       "commit": null,
       "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "decision": "Held 7 December: official domain robots restriction; both discovered school-hosted sample PDFs returned HTTP403. No primary corpus read or article drafted."
     },
     {
       "number": 47,
@@ -737,12 +737,12 @@
       "number": 66,
       "approvedTitle": "Why Using Bigger Words Doesn't Necessarily Make a Story Better",
       "category": "english",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/how-to-improve-11-plus-vocabulary-quickly",
+      "researchBrief": "docs/research/editorial-2026-12-07.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-07.md",
+      "decision": "Substantive update at overlapping existing URL; preserve original publication date. Publication pending release gates."
     },
     {
       "number": 67,
@@ -873,12 +873,12 @@
       "number": 78,
       "approvedTitle": "What to Look for at a Grammar School Open Day Beyond the Exam Results",
       "category": "admissions",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/what-questions-should-i-ask-on-a-grammar-school-open-day",
+      "researchBrief": "docs/research/editorial-2026-12-07.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-07.md",
+      "decision": "Substantive update at overlapping existing URL; preserve original publication date. Publication pending release gates."
     },
     {
       "number": 79,
