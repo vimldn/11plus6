@@ -14,4 +14,14 @@ Production npm build passed. Focused check passes two titles/descriptions, oneH1
 Browser:390px iframe/375px content viewport, both article layouts and covers loaded without horizontal overflow; all six answer panels opened. Both desktop hero crops visually inspected. English hub link clicked and destination confirmed. Schools hub link present inside main; production navigation still to be verified. These are functional layout checks, not real-user Core Web Vitals. Initial preview startup timeout was caused by the temporary wrapper ignoring the provided port; corrected locally. Temporary harness and package override excluded from release.
 
 ## Publication outcome
-Pending GitHub PR checks, merge, exact Vercel production success and live checks. Do not count drafts as published. Current confirmed queue remains9completed/91remaining until closeout. No indexing, ranking, GSC or conversion outcome asserted.
+Verified below. No indexing, ranking, GSC or conversion outcome asserted.
+
+
+## Verified production closeout
+PR90 content commit `13ee4e6e06cde52243de692ede9e8fd964378921`, merge `81f42d712cc7d574e0bbf8d5c712e7321aff93bc`. Preview `dpl_4hvFBMx2vRyjHnSnbtYjcm62KVUk` READY and GitHub Vercel success before merge; main was rechecked unchanged. Production `dpl_943kRVEPN9cg1nTzifGezJyUPBpV` READY for the exact merge, with the www domain alias and GitHub Vercel success.
+
+Live HTTP gate passed: both exact titles/canonicals, oneH1 each, descriptions, robots, preserved original dates, actual update date, matching Article/OG/Twitter/hero, four WebP assets, reciprocal English/Schools links, valid internal targets and261unique sitemap URLs. Original English question/answer PDFs both returned valid PDF content. Live mobile checks confirmed both articles and loaded covers at375px content width without horizontal overflow; all six answer panels opened. Both live desktop crops reviewed. English hub link reached the vocabulary article; Schools hub link reached the open-day article via keyboard activation after centre-click attempts on the wrapped inline link did not navigate. No broken target was found.
+
+The mobile Papers → English online settings → quiz path preserved20questions and untimed mode, with no email gate. The first bear/bare homophone answer produced correct explanatory feedback. This is a sample functional check, not a new audit of every quiz question. No quiz settings changed.
+
+7December totals:3screened,2fully researched/qualified,2drafted,0newURL publications,2substantive published updates,1shortfall. Queue66 and78 complete;11of100complete,89remain. Queue46 held, not permanently skipped or counted as drafted. Resume other eligible finite-queue topics next run; do not revisit these two or catch up the unused slot. Research checkpoint PR89 is superseded for66/78 by this release; its46source limitation is retained here. PR79 untouched. Publication count is not evidence of indexed/ranking improvement.

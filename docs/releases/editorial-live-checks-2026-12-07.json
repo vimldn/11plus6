@@ -1,0 +1,23 @@
+{
+  "scope": "https://www.11plusexampapers.com",
+  "sitemapUrls": 261,
+  "articles": [
+    {
+      "number": 66,
+      "canonical": "https://www.11plusexampapers.com/blog/how-to-improve-11-plus-vocabulary-quickly",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 6
+    },
+    {
+      "number": 78,
+      "canonical": "https://www.11plusexampapers.com/blog/what-questions-should-i-ask-on-a-grammar-school-open-day",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 0
+    }
+  ],
+  "pdfPairs": 1
+}

@@ -1,1 +1,45 @@
-{"date":"2026-12-07","stage":"local production build","viewport":{"iframe":390,"content":375},"articles":[{"queue":66,"noHorizontalOverflow":true,"coverLoaded":true,"openedAnswerPanels":6,"desktopCropReviewed":true},{"queue":78,"noHorizontalOverflow":true,"coverLoaded":true,"openedAnswerPanels":0,"desktopCropReviewed":true}],"englishHubNavigation":true,"schoolsHubLinkInsideMain":true,"productionVerification":"pending"}
+{
+  "date": "2026-12-07",
+  "stage": "local production build",
+  "viewport": {
+    "iframe": 390,
+    "content": 375
+  },
+  "articles": [
+    {
+      "queue": 66,
+      "noHorizontalOverflow": true,
+      "coverLoaded": true,
+      "openedAnswerPanels": 6,
+      "desktopCropReviewed": true
+    },
+    {
+      "queue": 78,
+      "noHorizontalOverflow": true,
+      "coverLoaded": true,
+      "openedAnswerPanels": 0,
+      "desktopCropReviewed": true
+    }
+  ],
+  "englishHubNavigation": true,
+  "schoolsHubLinkInsideMain": true,
+  "productionVerification": {
+    "deployment": "dpl_943kRVEPN9cg1nTzifGezJyUPBpV",
+    "bothArticleTitlesAndCanonicals": true,
+    "bothCoversLoaded": true,
+    "bothNoHorizontalOverflow": true,
+    "liveOpenedAnswerPanels": 6,
+    "englishHubNavigation": true,
+    "schoolsHubKeyboardNavigation": true,
+    "bothDesktopCropsReviewed": true,
+    "papersToEnglishPractice": {
+      "pdfLinks": "question and separate answer booklet",
+      "emailGate": false,
+      "configuredQuestions": 20,
+      "actualQuestions": 20,
+      "mode": "untimed",
+      "sampleFeedback": "bear/bare homophone correct"
+    },
+    "note": "The wrapped Schools link was activated with Enter after centre clicks did not navigate; the destination loaded correctly. Browser extension metadata errors were not site errors."
+  }
+}
