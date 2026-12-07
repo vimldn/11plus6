@@ -1,0 +1,36 @@
+# Pre-writing brief — 7 December 2026
+
+Main 034ecc878a9bb43d600e7ba3effdc0ffcb46b7f6 and production dpl_C8z6gdMDnsyZb4ghAQNLVCpp4ja4 READY checked through connected GitHub/Vercel. Open PR79 is superseded school work; PR89 contains only the 6 December research checkpoint. Resume its two viable topics here, not a competing rewrite. Current programme, numbered ledger, latest release, app/sitemap.ts and public post overlays read. No AGENTS.md found. Nine completed, 91 remaining; no publication today. Fresh sitemap has 261 unique URLs; actual hub/article links retained separately in hub-map-2026-12-07.json. No new URL is commissioned.
+
+## Research scope
+Live UK-focused queries on 7 December: “11 plus writing ambitious vocabulary precise words”; “grammar school open day questions parents beyond results”. Related queries and previous screening are retained in PR89's docs/research/editorial-2026-12-06.md. Search exposes no UK location selector: no exact UK ranks or demand volumes claimed. Read pages, not snippets. Useful depth observed: a compact multi-section word bank with an 8-minute label; a five-question open-evening guide with a 6-minute label. These are publisher labels, not measured word counts or targets. Our depth follows the original exercises and decision tool, not competitor length.
+
+## 66 — Why Using Bigger Words Doesn't Necessarily Make a Story Better
+Update https://www.11plusexampapers.com/blog/how-to-improve-11-plus-vocabulary-quickly; preserve 1 October 2025 publication. Primary intent: choose and learn words that communicate a story clearly. Overlap with the existing contextual vocabulary guide is substantial: retain its word-record method and three checked questions. Parent https://www.11plusexampapers.com/subjects/english; siblings /blog/11-plus-vocabulary-in-context and /blog/11-plus-synonyms-antonyms. Add reciprocal English hub link and useful /papers route.
+
+Read https://elevenplusfc.co.uk/blog/11-plus-describing-words/ in full: topical adjective/verb lists, context caution, dialogue and review advice. Do not adopt unsupported blanket claims about ordinary words earning few marks. Search also surfaces lists, worksheets and writing checklists. Entities: vocabulary, meaning, context, register, dialogue, revision, synonyms, precision, audience and purpose. Original value: compare three versions of one sentence, distinguish voice/volume from intent, and explain choices in three original answer disclosures. No “said” ban or automatic marks for syllables.
+
+Primary sources read before drafting:
+- https://csse.org.uk/storage/2020/05/ECW-Sample-Mark-Scheme.pdf — full one-page sample criteria: appropriate ambitious vocabulary helps communication; ornate wording can obscure it. Historical sample, not every school's 2027 rubric. Only a brief paraphrase used.
+- https://www.gov.uk/government/publications/national-curriculum-in-england-english-programmes-of-study/national-curriculum-in-england-english-programmes-of-study — upper KS2 reading and writing, especially purpose/audience and choosing grammar/vocabulary to enhance meaning. Curriculum evidence, not admissions specification.
+- https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks2 and its linked https://d2tic4wvo1iusb.cloudfront.net/production/eef-guidance-reports/literacy-ks2/EEF-KS2-lit-2nd-Recommendations-poster.pdf — read vocabulary and writing recommendations: explicit teaching, repeated exposure, use, modelling and supported practice. No quantified outcome claim.
+
+## 78 — What to Look for at a Grammar School Open Day Beyond the Exam Results
+Update https://www.11plusexampapers.com/blog/what-questions-should-i-ask-on-a-grammar-school-open-day; preserve 3 April 2026 publication. Intent: evaluate everyday fit and turn a visit into usable evidence. Parent https://www.11plusexampapers.com/schools; sibling /blog/when-are-grammar-school-open-days-and-visits owns event booking/dates. Existing guide read in full; retain useful staff-role checklist and privacy advice, improve with a reusable observation/report/policy record and an explicitly invented comparison. Add reciprocal Schools link and school-specific free-paper next step via /papers; no extra hub or URL.
+
+Read https://grammarpath.co.uk/blog/birmingham-grammar-school-open-evenings/ in full: admissions questions, travel, pupil experience, after-visit notes and FAQ. Do not adopt assertions that catchment decides most outcomes, that near misses are recoverable, or causal interpretations of results. Search formats include question lists, event calendars and parent guides. Entities: teaching, homework, pastoral support, SENCO, SEND information report, transition, pupil voice, admissions policy, travel, clubs, costs. Original value: distinguish evidence types and unresolved needs instead of an arbitrary school score or results ranking.
+
+Primary sources read before drafting:
+- https://www.gov.uk/schools-admissions — choosing schools: visits, results, curriculum, policies and SEN information; use for source navigation only, not individual eligibility advice.
+- https://www.hertfordshire.gov.uk/microsites/local-offer/education-support/education-options/choosing-the-right-school.aspx — consider child's needs, visit, speak with SENCO, review policies and involve child. No promise of a particular provision.
+- https://www.warwickshire.gov.uk/applying-secondary-school-place/before-you-apply-secondary-school-place — transport and direct-school event checking. Page retains stale 2023-entry text; do not use for current admissions dates or a 2027 cycle.
+No school dates, admission thresholds, costs or survey statistics commissioned. Calendar 2027 test year must be distinguished from the intended entry year; unconfirmed arrangements stay unconfirmed.
+
+## 46 held after safe alternatives
+Queries “site:saintolaves.net sample questions entrance test” and “site:stolaves.reactfiles.co.uk sample questions”. School domain search is robots-restricted. Read Smart Cub Learning's Stage1 and Stage2 directory records, which contain inconsistent historical answer-availability descriptions. Followed their direct school-host links:
+- https://stolaves.reactfiles.co.uk/uploads/document/Stage-1-Sample-Questions-2023-entry.pdf?t=1670860840
+- https://stolaves.reactfiles.co.uk/uploads/document/Sample-Questions-for-Stage-2-Entrance-Test-2021-entry-1-.pdf?t=1637848661
+Web opens inaccessible; bounded direct HTTP requests both returned 403 Forbidden. No primary corpus read, no facts drafted, no substitute mirror treated as current official evidence. Hold queue46; planned publication is two updates, zero new URLs, one-slot shortfall, not a permanent programme block. PR89 remains a research checkpoint.
+
+## Commissioning and checks
+Two substantive rewrites only after this brief; natural first-person Lisa with explicit fictional-persona disclosure, no invented career/parenthood. Keep titles, canonical URLs and original publication dates. Generate two unique forest/ivory covers and responsive variants; record prompts. Check original sentence answers and retained three context answers directly against their wording. Build, published-route/sitemap/link validation, metadata/schema/assets, desktop/mobile/answer interaction and exact Git-triggered deployment required before completion. No indexing or ranking claim.
