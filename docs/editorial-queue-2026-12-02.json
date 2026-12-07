@@ -6,9 +6,9 @@
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
   "updatedAt": "2026-12-07",
-  "published": 9,
-  "remaining": 91,
-  "drafts": 2,
+  "published": 11,
+  "remaining": 89,
+  "drafts": 0,
   "items": [
     {
       "number": 1,
@@ -737,12 +737,13 @@
       "number": 66,
       "approvedTitle": "Why Using Bigger Words Doesn't Necessarily Make a Story Better",
       "category": "english",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/how-to-improve-11-plus-vocabulary-quickly",
       "researchBrief": "docs/research/editorial-2026-12-07.md",
-      "commit": null,
+      "commit": "13ee4e6e06cde52243de692ede9e8fd964378921",
       "release": "docs/releases/editorial-2026-12-07.md",
-      "decision": "Substantive update at overlapping existing URL; preserve original publication date. Publication pending release gates."
+      "decision": "Substantive update at preserved canonical and publication date. PR90 production READY, GitHub success, live metadata/sitemap/assets/reciprocal links and desktop/mobile/answer checks passed.",
+      "publishedOn": "2026-12-07"
     },
     {
       "number": 67,
@@ -873,12 +874,13 @@
       "number": 78,
       "approvedTitle": "What to Look for at a Grammar School Open Day Beyond the Exam Results",
       "category": "admissions",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/what-questions-should-i-ask-on-a-grammar-school-open-day",
       "researchBrief": "docs/research/editorial-2026-12-07.md",
-      "commit": null,
+      "commit": "13ee4e6e06cde52243de692ede9e8fd964378921",
       "release": "docs/releases/editorial-2026-12-07.md",
-      "decision": "Substantive update at overlapping existing URL; preserve original publication date. Publication pending release gates."
+      "decision": "Substantive update at preserved canonical and publication date. PR90 production READY, GitHub success, live metadata/sitemap/assets/reciprocal links and desktop/mobile/answer checks passed.",
+      "publishedOn": "2026-12-07"
     },
     {
       "number": 79,
@@ -1197,6 +1199,29 @@
       "followupPr": 87,
       "followupMerge": "71770bd6f5fb8e49419d229c04c990dbf1b26e53",
       "finalContentDeployment": "dpl_Gf5yMTFoyhN2gD51F5EvsxZ945dz"
+    },
+    {
+      "date": "2026-12-07",
+      "timezone": "Europe/London",
+      "screened": 3,
+      "researched": 2,
+      "drafted": 2,
+      "publishedNew": 0,
+      "publishedUpdated": 2,
+      "shortfall": 1,
+      "queueNumbers": [
+        66,
+        78
+      ],
+      "held": [
+        46
+      ],
+      "pr": 90,
+      "commit": "13ee4e6e06cde52243de692ede9e8fd964378921",
+      "mergeCommit": "81f42d712cc7d574e0bbf8d5c712e7321aff93bc",
+      "deployment": "dpl_943kRVEPN9cg1nTzifGezJyUPBpV",
+      "verified": true,
+      "release": "docs/releases/editorial-2026-12-07.md"
     }
   ]
 }
