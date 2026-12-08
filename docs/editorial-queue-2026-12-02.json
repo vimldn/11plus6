@@ -6,13 +6,13 @@
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
   "updatedAt": "2026-12-08",
-  "published": 11,
-  "remaining": 89,
-  "drafts": 3,
+  "published": 14,
+  "remaining": 86,
+  "drafts": 0,
   "items": [
     {
       "number": 1,
-      "approvedTitle": "Read This Before You Spend \u00a32,000 Preparing Your Child for the 11 Plus",
+      "approvedTitle": "Read This Before You Spend £2,000 Preparing Your Child for the 11 Plus",
       "category": "parent-decisions",
       "status": "pending",
       "canonical": null,
@@ -125,12 +125,13 @@
       "number": 11,
       "approvedTitle": "How Much 11 Plus Preparation Is Too Much?",
       "category": "parent-decisions",
-      "status": "draft",
+      "status": "published_updated",
       "canonical": "https://www.11plusexampapers.com/blog/how-many-hours-a-week-should-my-child-study-for-11-plus",
       "researchBrief": "docs/research/editorial-2026-12-08.md",
-      "commit": null,
+      "commit": "a234b83e21d7fc5c9031071ca9240d6bbef3e3d9",
       "release": "docs/releases/editorial-2026-12-08.md",
-      "decision": "Qualified research; substantive existing update"
+      "decision": "Substantive update at preserved canonical and original publication date. PR92 production READY, GitHub success, live metadata/sitemap/artwork/reciprocal links and desktop/mobile/answer checks passed.",
+      "publishedOn": "2026-12-08"
     },
     {
       "number": 12,
@@ -259,12 +260,13 @@
       "number": 23,
       "approvedTitle": "What to Do With a Practice Paper After You've Marked It",
       "category": "paper-choice",
-      "status": "draft",
+      "status": "published_new",
       "canonical": "https://www.11plusexampapers.com/blog/what-to-do-with-a-practice-paper-after-marking",
       "researchBrief": "docs/research/editorial-2026-12-08.md",
-      "commit": null,
+      "commit": "a234b83e21d7fc5c9031071ca9240d6bbef3e3d9",
       "release": "docs/releases/editorial-2026-12-08.md",
-      "decision": "Qualified research; distinct new article; pending release gates"
+      "decision": "Distinct new article; overlap checked against existing routes. PR92 production READY, GitHub success, live metadata/sitemap/artwork/reciprocal links and desktop/mobile/answer checks passed.",
+      "publishedOn": "2026-12-08"
     },
     {
       "number": 24,
@@ -638,12 +640,13 @@
       "number": 57,
       "approvedTitle": "How to Tell Whether Your Child Understands Maths or Just Remembers the Method",
       "category": "maths",
-      "status": "draft",
+      "status": "published_new",
       "canonical": "https://www.11plusexampapers.com/blog/understands-maths-or-remembers-method",
       "researchBrief": "docs/research/editorial-2026-12-08.md",
-      "commit": null,
+      "commit": "a234b83e21d7fc5c9031071ca9240d6bbef3e3d9",
       "release": "docs/releases/editorial-2026-12-08.md",
-      "decision": "Qualified research; distinct new article; pending release gates"
+      "decision": "Distinct new article; overlap checked against existing routes. PR92 production READY, GitHub success, live metadata/sitemap/artwork/reciprocal links and desktop/mobile/answer checks passed.",
+      "publishedOn": "2026-12-08"
     },
     {
       "number": 58,
@@ -1222,6 +1225,30 @@
       "deployment": "dpl_943kRVEPN9cg1nTzifGezJyUPBpV",
       "verified": true,
       "release": "docs/releases/editorial-2026-12-07.md"
+    },
+    {
+      "date": "2026-12-08",
+      "timezone": "Europe/London",
+      "screened": 4,
+      "researched": 3,
+      "drafted": 3,
+      "publishedNew": 2,
+      "publishedUpdated": 1,
+      "shortfall": 0,
+      "queueNumbers": [
+        11,
+        23,
+        57
+      ],
+      "held": [
+        41
+      ],
+      "pr": 92,
+      "commit": "a234b83e21d7fc5c9031071ca9240d6bbef3e3d9",
+      "mergeCommit": "c78dafab6b04132a2e8d7904fdf1709e742c7a9b",
+      "deployment": "dpl_HqeTvVpM3phgARNuB4ikeULy1xvt",
+      "verified": true,
+      "release": "docs/releases/editorial-2026-12-08.md"
     }
   ]
 }
