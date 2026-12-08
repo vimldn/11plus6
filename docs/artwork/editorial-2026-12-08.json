@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-08",
+  "method": "Built-in image generation; original illustration, not a photograph of a real family or school",
+  "prompts": [
+    "Use case: illustration-story. Landscape 3:2 editorial cover for parents judging an 11-plus preparation workload. A child closing a study folder at a sunny kitchen table while a football and coat wait beside the open garden door; a small calm parent figure listening, no distress. Forest green, warm ivory, mustard and restrained terracotta, tactile gouache and pencil, polished British editorial picture-book style. Clear central composition safe for mobile crop. No lettering, numbers, logos, school badges or precise diagrams. Original topic-specific artwork, not generic book piles.",
+    "Use case: illustration-story. Landscape 3:2 editorial cover about reviewing a marked practice paper. Overhead close view of a parent and child hands sorting a few ivory worksheets and a small notebook into a thoughtful next-step plan, pencil, eraser, modest coloured tabs and a magnifying glass over a single abstract handwritten line. Forest green, ivory, mustard and terracotta tactile gouache/pencil. Warm practical mood, central focus, no readable text, numbers, grades, logos or accurate exam replica. Distinctive original cover.",
+    "Use case: illustration-story. Landscape 3:2 editorial cover about understanding maths rather than remembering steps. Child at a low desk explaining a small arrangement of wooden blocks to an attentive parent, notebook with abstract marks, inviting daylight, thoughtful engaged faces. Forest green, ivory, mustard and restrained terracotta tactile gouache and pencil. Blocks symbolic not a precise mathematical diagram. No text, equations, grades, logos, school architecture or book staircase. Central subjects crop safely on mobile."
+  ],
+  "review": "All three visually inspected on desktop and at 375px content width. Optimised local 1200\u00d7800 and 600\u00d7400 WebP; no precise mathematical diagram or endorsement.",
+  "assets": [
+    {
+      "queueNumber": 11,
+      "hero": "/blog-artwork/how-many-hours-a-week-should-my-child-study-for-11-plus.webp",
+      "card": "/blog-artwork/how-many-hours-a-week-should-my-child-study-for-11-plus-600.webp",
+      "alt": "Editorial illustration of a child closing a study folder while a football waits by the garden door.",
+      "promptIndex": 0,
+      "provenance": "Original built-in image generation on 8 December 2026; optimised locally with Pillow; no third-party photograph or school likeness."
+    },
+    {
+      "queueNumber": 23,
+      "hero": "/blog-artwork/what-to-do-with-a-practice-paper-after-marking.webp",
+      "card": "/blog-artwork/what-to-do-with-a-practice-paper-after-marking-600.webp",
+      "alt": "Editorial illustration of parent and child hands reviewing worksheets with a notebook, pencil and coloured tabs.",
+      "promptIndex": 1,
+      "provenance": "Original built-in image generation on 8 December 2026; optimised locally with Pillow; no third-party photograph or school likeness."
+    },
+    {
+      "queueNumber": 57,
+      "hero": "/blog-artwork/understands-maths-or-remembers-method.webp",
+      "card": "/blog-artwork/understands-maths-or-remembers-method-600.webp",
+      "alt": "Editorial illustration of a child explaining an arrangement of wooden blocks to a parent at a desk.",
+      "promptIndex": 2,
+      "provenance": "Original built-in image generation on 8 December 2026; optimised locally with Pillow; no third-party photograph or school likeness."
+    }
+  ]
+}

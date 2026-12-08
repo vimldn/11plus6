@@ -1,0 +1,31 @@
+{
+  "scope": "production build",
+  "sitemapUrls": 263,
+  "articles": [
+    {
+      "number": 11,
+      "canonical": "https://www.11plusexampapers.com/blog/how-many-hours-a-week-should-my-child-study-for-11-plus",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 0
+    },
+    {
+      "number": 23,
+      "canonical": "https://www.11plusexampapers.com/blog/what-to-do-with-a-practice-paper-after-marking",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 3
+    },
+    {
+      "number": 57,
+      "canonical": "https://www.11plusexampapers.com/blog/understands-maths-or-remembers-method",
+      "metadata": true,
+      "reciprocalLinks": true,
+      "artwork": true,
+      "answers": 5
+    }
+  ],
+  "pdfPairs": 1
+}

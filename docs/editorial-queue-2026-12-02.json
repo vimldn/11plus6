@@ -5,10 +5,10 @@
   "dailyArticleLimit": 3,
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "published": 11,
   "remaining": 89,
-  "drafts": 0,
+  "drafts": 3,
   "items": [
     {
       "number": 1,
@@ -125,12 +125,12 @@
       "number": 11,
       "approvedTitle": "How Much 11 Plus Preparation Is Too Much?",
       "category": "parent-decisions",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/how-many-hours-a-week-should-my-child-study-for-11-plus",
+      "researchBrief": "docs/research/editorial-2026-12-08.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-08.md",
+      "decision": "Qualified research; substantive existing update"
     },
     {
       "number": 12,
@@ -259,12 +259,12 @@
       "number": 23,
       "approvedTitle": "What to Do With a Practice Paper After You've Marked It",
       "category": "paper-choice",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/what-to-do-with-a-practice-paper-after-marking",
+      "researchBrief": "docs/research/editorial-2026-12-08.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-08.md",
+      "decision": "Qualified research; distinct new article; pending release gates"
     },
     {
       "number": 24,
@@ -460,12 +460,12 @@
       "number": 41,
       "approvedTitle": "What You Can Learn From Manchester Grammar School's Past Papers",
       "category": "school-analysis",
-      "status": "pending",
+      "status": "held",
       "canonical": null,
-      "researchBrief": null,
+      "researchBrief": "docs/research/editorial-2026-12-08.md",
       "commit": null,
       "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "decision": "Official archive reachable but current2024 and older official paper files403; no corpus read or article drafted. Recheck only when access changes."
     },
     {
       "number": 42,
@@ -638,12 +638,12 @@
       "number": 57,
       "approvedTitle": "How to Tell Whether Your Child Understands Maths or Just Remembers the Method",
       "category": "maths",
-      "status": "pending",
-      "canonical": null,
-      "researchBrief": null,
+      "status": "draft",
+      "canonical": "https://www.11plusexampapers.com/blog/understands-maths-or-remembers-method",
+      "researchBrief": "docs/research/editorial-2026-12-08.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-08.md",
+      "decision": "Qualified research; distinct new article; pending release gates"
     },
     {
       "number": 58,
