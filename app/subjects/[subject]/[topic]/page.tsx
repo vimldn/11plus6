@@ -4,13 +4,14 @@ import { SchemaOrg } from '@/components/SchemaOrg';
 import LessonContent from '@/components/LessonContent';
 import { publishedLesson, publishedLessons } from '@/lib/lessonPublishing';
 
-interface Props { params: { subject: string; topic: string } }
+interface Props { params: Promise<{ subject: string; topic: string }> }
 
 export function generateStaticParams() {
   return publishedLessons().map((lesson) => ({ subject: lesson.subject, topic: lesson.slug }));
 }
 
-export function generateMetadata({ params }: Props): Metadata {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const lesson = publishedLesson(params.subject, params.topic);
   if (!lesson) notFound();
   return {
@@ -21,7 +22,8 @@ export function generateMetadata({ params }: Props): Metadata {
   };
 }
 
-export default function LessonPage({ params }: Props) {
+export default async function LessonPage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const lesson = publishedLesson(params.subject, params.topic);
   if (!lesson) notFound();
   return <>

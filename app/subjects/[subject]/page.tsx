@@ -13,13 +13,14 @@ import Link from 'next/link';
 import { publishedLessons } from '@/lib/lessonPublishing';
 import { BLOG_POSTS } from '@/lib/publicBlogPosts';
 
-interface Props { params: { subject: string } }
+interface Props { params: Promise<{ subject: string }> }
 
 export async function generateStaticParams() {
   return SUBJECTS.map((s) => ({ subject: s.slug }));
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const subject = SUBJECTS.find((s) => s.slug === params.subject);
   if (!subject) return {};
 
@@ -47,7 +48,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default function SubjectPage({ params }: Props) {
+export default async function SubjectPage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const subject = SUBJECTS.find((s) => s.slug === params.subject);
   if (!subject) notFound();
   const lessonLinks = publishedLessons(subject.slug);

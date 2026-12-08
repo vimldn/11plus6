@@ -8,13 +8,14 @@ import { SchemaOrg } from '@/components/SchemaOrg';
 import SchoolPageClient from './SchoolPageClient';
 import catalog from '@/data/schools.catalog.json';
 
-interface Props { params: { id: string } }
+interface Props { params: Promise<{ id: string }> }
 
 export async function generateStaticParams() {
   return (catalog as { id: string }[]).map((s) => ({ id: s.id }));
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const school = SCHOOLS.find((s) => s.id === params.id);
   if (!school) return {};
 
@@ -41,7 +42,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default function SchoolPage({ params }: Props) {
+export default async function SchoolPage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const school = SCHOOLS.find((s) => s.id === params.id);
   if (!school) notFound();
 

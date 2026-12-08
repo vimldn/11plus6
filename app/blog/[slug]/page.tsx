@@ -13,13 +13,14 @@ import { articleSchema } from '@/lib/schemas';
 import { publishedLessons } from '@/lib/lessonPublishing';
 import { getExternalLinks } from '@/lib/externalLinks';
 
-interface Props { params: { slug: string } }
+interface Props { params: Promise<{ slug: string }> }
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
 }
 
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
+export async function generateMetadata({ params: paramsPromise }: Props): Promise<Metadata> {
+  const params = await paramsPromise;
   const post = getPostBySlug(params.slug);
   if (!post) return {};
 
@@ -255,7 +256,8 @@ function ContentWithBanners({ content, images }: { content: BlockType[]; images:
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
-export default function BlogPostPage({ params }: Props) {
+export default async function BlogPostPage({ params: paramsPromise }: Props) {
+  const params = await paramsPromise;
   const post = getPostBySlug(params.slug);
   if (!post) notFound();
 
