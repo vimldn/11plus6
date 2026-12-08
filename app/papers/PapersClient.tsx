@@ -548,6 +548,7 @@ function PapersPageInner() {
                 );
               })}
             </ul>
+            <p className="mt-5 max-w-2xl text-sm leading-6 text-slate-700"><Link className="font-semibold underline underline-offset-4" href="/blog/what-to-do-with-a-practice-paper-after-marking">Marked a paper? Choose what to teach or practise next.</Link></p>
             <nav className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-emerald-900" aria-label="More ways to practise">
               <a className="underline underline-offset-4" href="#printable-papers">Preview the questions</a>
               <Link className="underline underline-offset-4" href="/subjects/english/comprehension-retrieval#practice">Practise reading comprehension</Link>

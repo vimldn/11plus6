@@ -1,3 +1,4 @@
+import { applyEditorial20261208, EDITORIAL_NEW_20261208 } from './editorial20261208';
 import { applyEditorial20261207 } from './editorial20261207';
 import { applyEditorial20261205 } from './editorial20261205';
 import { applyEditorial20261204 } from './editorial20261204';
@@ -62,6 +63,7 @@ export interface BlogPost {
 }
 
 const BASE_BLOG_POSTS: BlogPost[] = [
+  ...EDITORIAL_NEW_20261208,
   ...DAILY_NEWS_20261109,
   ...DAILY_POSTS_20261108,
   ...DAILY_POSTS_20261107,
@@ -13997,7 +13999,7 @@ export const BLOG_POSTS: BlogPost[] = BASE_BLOG_POSTS
   .map(improveSearchPriorityPost)
   .map(post => ({ ...post, ...SEO_REPAIRS_A[post.slug], ...SEO_REPAIRS_B[post.slug] }))
   .map(post => ({ ...post, ...BLOG_ARTWORK[post.slug] }))
-  .map(applyEditorial20261203).map(applyEditorial20261204).map(applyEditorial20261205).map(applyEditorial20261207);
+  .map(applyEditorial20261203).map(applyEditorial20261204).map(applyEditorial20261205).map(applyEditorial20261207).map(applyEditorial20261208);
 
 export function getPostBySlug(slug: string): BlogPost | undefined {
   return BLOG_POSTS.find((p) => p.slug === slug);
