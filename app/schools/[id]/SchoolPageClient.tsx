@@ -1,6 +1,6 @@
 'use client';
 import { SchoolPaperEvidence } from '@/components/SchoolPaperEvidence';
-import { schoolPaperEvidence } from '@/data/schoolPaperEvidence';
+import { officialSchoolPapers, schoolPaperEvidence } from '@/data/schoolPaperEvidence';
 
 import React from 'react';
 import { notFound } from 'next/navigation';
@@ -107,6 +107,7 @@ export default function SchoolPageClient({ params }: { params: { id: string } })
   // Other undated legacy admissions prose is held, not promoted to current facts.
   const detail = ['qe-boys','wilsons','reading-school'].includes(school.id) ? {admissionsUrl:storedDetail?.admissionsUrl,examNotes:storedDetail?.examNotes,entryStages:storedDetail?.entryStages} as SchoolDetail : storedDetail ? {admissionsUrl:storedDetail.admissionsUrl} as SchoolDetail : undefined;
   const evidence=schoolPaperEvidence[school.id];
+  const officialPapers = officialSchoolPapers[school.id];
   const isGrammar = school.category === 'grammar';
 
   const subjectLabels: Record<string, string> = {
@@ -122,7 +123,19 @@ export default function SchoolPageClient({ params }: { params: { id: string } })
     <section id="school-papers" aria-labelledby="school-papers-title" className="mx-auto max-w-5xl px-4 py-6 sm:px-6">
       <div className="rounded-2xl border border-emerald-900/15 bg-emerald-50 p-4 sm:p-6">
         <h2 id="school-papers-title" className="text-xl font-bold text-emerald-950">Free 11+ papers and practice for {school.name}</h2>
-        {school.id === 'tiffin' ? <>
+        {officialPapers ? <>
+          <h3 className="mt-3 font-bold text-emerald-950">Official school sample papers</h3>
+          <p className="mt-2 text-sm">{officialPapers.note}</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            {officialPapers.groups.map(group => <div key={group.label}>
+              <h4 className="text-sm font-bold">{group.label}</h4>
+              <ul className="mt-1 space-y-1.5 text-sm">
+                {group.links.map(link => <li key={link.href}><a className="font-semibold underline underline-offset-4" href={link.href}>{link.label}</a></li>)}
+              </ul>
+            </div>)}
+          </div>
+          <a className="mt-3 inline-block text-sm underline underline-offset-4" href={officialPapers.sourceUrl}>View the school’s source page</a>
+        </> : school.id === 'tiffin' ? <>
           <p className="mt-2 text-sm">Start with Tiffin’s official illustrative questions. These are samples, not released past papers.</p>
           <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
             <li><a className="underline underline-offset-4" href="https://www.tiffinschool.co.uk/wp-content/uploads/2024/05/Illustrative-questions-English.pdf">Tiffin English sample PDF</a></li>
@@ -133,7 +146,8 @@ export default function SchoolPageClient({ params }: { params: { id: string } })
           <p className="mt-2 text-sm">QE publishes English and maths familiarisation material. The examples help with relevant skills but may not match the school’s exam format.</p>
           <a className="mt-3 inline-block text-sm font-semibold underline underline-offset-4" href="https://www.qebarnet.co.uk/admissions-information/sample-test-papers/">QE’s official sample materials</a>
         </> : <p className="mt-2 text-sm">We haven’t verified a downloadable official paper for this guide. Check the school’s admissions sources for familiarisation materials; the practice below is ours, not a school paper.</p>}
-        <div className="mt-4 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
+        <h3 className="mt-5 text-sm font-bold">Original 11 Plus Exam Papers practice</h3>
+        <div className="mt-2 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
           <Link className="underline underline-offset-4" href="/papers#free-papers-by-subject">Our free question and worked answer PDFs</Link>
           <Link className="underline underline-offset-4" href="/mock-exams">Start a free online mock</Link>
         </div>
