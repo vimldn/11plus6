@@ -17,3 +17,110 @@ export const schoolPaperEvidence:Record<string,SchoolPaperEvidence>={
  'wycombe-abbey':{checkedAt,sourceUrl:'https://www.wycombeabbey.com/admissions/',entryYear:2027,testYears:[2026],sourceStatus:'official-current-cycle',format:'The published 11+ route has an ISEB Common Pre-Test and a November assessment day with one-hour English and one-hour Maths, interview and group activities. Selected offer-holders can take separate scholarship examinations in January.',cohort:'For September 2027 entry the main 11+ assessment process is in 2026. January scholarship papers are a distinct stage. The published recurring November rule is not a confirmed day for a future 2027 test cycle.',practiceLimit},
 
 };
+
+export type OfficialSchoolPapers = {
+  name: string;
+  sourceUrl: string;
+  note: string;
+  groups: { label: string; links: { label: string; href: string }[] }[];
+};
+
+// Direct school-hosted downloads verified on 11 December 2026.
+export const officialSchoolPapers: Record<string, OfficialSchoolPapers> = {
+  "latymer": {
+    "name": "The Latymer School",
+    "sourceUrl": "https://www.latymer.co.uk/north-london-grammar-school-admissions/year-7/sample-papers",
+    "note": "English specimens and worked materials published by the school. These examples are not a confirmed blueprint for the proposed September 2027 Quest assessment.",
+    "groups": [
+      {
+        "label": "The Long Winter",
+        "links": [
+          {
+            "label": "The Long Winter: extract (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=132&type=pdf"
+          },
+          {
+            "label": "The Long Winter: questions (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=133&type=pdf"
+          },
+          {
+            "label": "The Long Winter: answers (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=131&type=pdf"
+          }
+        ]
+      },
+      {
+        "label": "Great Expectations",
+        "links": [
+          {
+            "label": "Great Expectations: extract (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=135&type=pdf"
+          },
+          {
+            "label": "Great Expectations: questions (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=136&type=pdf"
+          },
+          {
+            "label": "Great Expectations: answers (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=134&type=pdf"
+          }
+        ]
+      },
+      {
+        "label": "Writing",
+        "links": [
+          {
+            "label": "Writing mark scheme (PDF)",
+            "href": "https://www.latymer.co.uk/attachments/download.asp?file=24&type=pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "spgs-girls": {
+    "name": "St Paul’s Girls’ School",
+    "sourceUrl": "https://spgs.org/admissions/11-entry/",
+    "note": "The school labels these samples for 2027 entry. They are examples, not released past exams or a guarantee of a future format. The school published two maths samples, but candidates sat one maths paper.",
+    "groups": [
+      {
+        "label": "English",
+        "links": [
+          {
+            "label": "English sample paper (PDF)",
+            "href": "https://spgs.org/wp-content/uploads/2026/06/11-English-Sample-Paper-2027-3.pdf"
+          },
+          {
+            "label": "English reading passage (PDF)",
+            "href": "https://spgs.org/wp-content/uploads/2026/06/11-English-Sample-Reading-Passage-2027.pdf"
+          }
+        ]
+      },
+      {
+        "label": "Maths",
+        "links": [
+          {
+            "label": "Maths sample paper 1 (PDF)",
+            "href": "https://spgs.org/wp-content/uploads/2026/06/11-Mathematics-Sample-Paper-1-2027-1.pdf"
+          },
+          {
+            "label": "Maths sample paper 2 (PDF)",
+            "href": "https://spgs.org/wp-content/uploads/2026/06/11-Mathematics-Sample-Paper-2-2027-1.pdf"
+          }
+        ]
+      },
+      {
+        "label": "General comprehension",
+        "links": [
+          {
+            "label": "General comprehension sample paper (PDF)",
+            "href": "https://spgs.org/wp-content/uploads/2026/06/11-General-Comprension-Sample-Paper-2027-1.pdf"
+          },
+          {
+            "label": "General comprehension resource booklet (PDF)",
+            "href": "https://spgs.org/wp-content/uploads/2026/06/11-General-Comprension-Sample-resource-booklet-2027-1.pdf"
+          }
+        ]
+      }
+    ]
+  }
+};
