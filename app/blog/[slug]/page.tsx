@@ -336,6 +336,17 @@ export default async function BlogPostPage({ params: paramsPromise }: Props) {
             <ul className="mt-4 space-y-3">{topicPractice.map(lesson => <li key={lesson.slug}><Link className="font-semibold text-indigo-700 underline" href={`/subjects/${lesson.subject}/${lesson.slug}`}>{lesson.title}</Link></li>)}</ul>
           </section>}
 
+          {[
+            'how-many-children-pass-the-11-plus-pass-rate',
+            'how-does-pupil-premium-priority-work-for-grammar-schools',
+            'what-score-do-you-need-to-get-into-a-grammar-school',
+            'what-happens-if-my-child-passes-the-11-plus-but-doesnt-get-a-place',
+          ].includes(post.slug) && <section className="mt-10 rounded-xl border border-emerald-200 bg-emerald-50 p-5" aria-labelledby="official-school-paper-route">
+            <h2 id="official-school-paper-route" className="text-xl font-bold">Preparing for a future 11+?</h2>
+            <p className="mt-2">Choose your target school first. Its official examples, where published, are the best starting point for understanding what to practise.</p>
+            <p className="mt-3"><Link className="font-semibold text-emerald-900 underline underline-offset-4" href="/papers#official-school-papers">Find free official papers by school</Link></p>
+          </section>}
+
           {/* ── End CTA ── */}
           <div className="mt-16 p-7 bg-gradient-to-br from-indigo-600 to-violet-600 rounded-3xl text-white">
             <p className="font-black text-xl mb-2">Ready to practise?</p>

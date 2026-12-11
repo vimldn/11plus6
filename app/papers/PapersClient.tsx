@@ -2,7 +2,7 @@
 
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
-import { schoolPaperEvidence } from '@/data/schoolPaperEvidence';
+import { officialSchoolPapers, schoolPaperEvidence } from '@/data/schoolPaperEvidence';
 import { useSearchParams } from 'next/navigation';
 import {
   Search, GraduationCap, Building2, ChevronRight, Rocket,
@@ -532,6 +532,15 @@ function PapersPageInner() {
                 {schoolMatches.map(s => <li key={s.id}><Link className="inline-block py-1 font-semibold text-emerald-950 underline underline-offset-4" href={`/schools/${s.id}#school-papers`}>{s.name}</Link></li>)}
               </ul> : <p className="mt-2 text-sm" role="status">No matches. Try the school’s town or a shorter name.</p>)}
               <Link href="/schools" className="mt-2 inline-block text-sm font-semibold underline underline-offset-4">Browse all school guides</Link>
+            </div>
+            <div id="official-school-papers" className="mt-5 scroll-mt-24">
+              <h2 className="text-lg font-bold">Official papers by school</h2>
+              <p className="mt-1 text-sm">Start with the school’s own published samples. These are separate from the general practice below.</p>
+              <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+                {Object.entries(officialSchoolPapers).map(([id, school]) => <li key={id}><Link className="underline underline-offset-4" href={`/schools/${id}#school-papers`}>{school.name} sample papers</Link></li>)}
+                <li><Link className="underline underline-offset-4" href="/schools/tiffin#school-papers">Tiffin School sample papers</Link></li>
+                <li><Link className="underline underline-offset-4" href="/schools/qe-boys#school-papers">Queen Elizabeth’s School sample materials</Link></li>
+              </ul>
             </div>
             <h2 id="free-papers-by-subject" className="mt-7 scroll-mt-24 text-xl font-bold">General practice by subject</h2>
             <ul aria-label="Download free 11+ papers by subject" className="mt-6 grid max-w-4xl gap-3 sm:grid-cols-2">
