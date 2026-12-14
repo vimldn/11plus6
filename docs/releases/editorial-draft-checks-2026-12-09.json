@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-09",
+  "productionBuild": "passed unchanged base 919377c; draft JSON and markdown not imported",
+  "draftExcludedFromGeneratedRoutes": true,
+  "draftExcludedFromGeneratedSitemap": true,
+  "publishedRouteCountUnchanged": true,
+  "internalTargets": [
+    {
+      "target": "/blog/what-to-do-with-a-practice-paper-after-marking",
+      "published_inventory_or_local_pdf": true
+    },
+    {
+      "target": "/papers",
+      "published_inventory_or_local_pdf": true
+    },
+    {
+      "target": "/papers/maths-practice.pdf",
+      "published_inventory_or_local_pdf": true
+    },
+    {
+      "target": "/papers/maths-worked-answers.pdf",
+      "published_inventory_or_local_pdf": true
+    },
+    {
+      "target": "/schools/habs-boys",
+      "published_inventory_or_local_pdf": true
+    },
+    {
+      "target": "/subjects/english/using-evidence",
+      "published_inventory_or_local_pdf": true
+    }
+  ],
+  "independentArithmetic": "common factors independently enumerated:2,3,6",
+  "readingAnswer": "location matched against original passage; clock time does not establish lateness",
+  "artworkDimensionsAndBudgets": "passed",
+  "mobileRendering": "NOT VERIFIED; release held",
+  "newPublished": 0,
+  "updatedPublished": 0
+}

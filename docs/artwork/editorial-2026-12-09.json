@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "queueNumber": 37,
+  "status": "draft-held; outside public/",
+  "method": "Original built-in image generation; not an official paper replica or photograph",
+  "prompt": "Original landscape 3:2 British editorial gouache illustration for a parent's guide to interpreting school sample papers: close overhead view of a child and parent's hands comparing a sample question booklet, separate answer sheet and a small notebook, pencil beside them, warm forest green, ivory, mustard and restrained terracotta palette, tactile paper texture, calm thoughtful mood, central mobile-safe composition. No readable words, numbers, school logos, architecture, precise diagrams or official paper replicas. Distinctive polished illustrated editorial artwork.",
+  "alt": "Editorial illustration of parent and child hands comparing a question booklet, separate answer sheet and notebook.",
+  "review": "Original image visually inspected. Abstract answer-sheet marks are symbolic, not the official OMR instructions. Responsive hero/card cropping not verified; not approved for release.",
+  "assets": [
+    {
+      "path": "drafts/editorial-2026-12-09/habs-boys-published-sample-papers.webp",
+      "dimensions": [
+        1200,
+        800
+      ],
+      "bytes": 159776,
+      "sha256": "9bdc729afe87dad66e0529b2eef90a3fff129c1500171f06ab6b68463823ac10"
+    },
+    {
+      "path": "drafts/editorial-2026-12-09/habs-boys-published-sample-papers-600.webp",
+      "dimensions": [
+        600,
+        400
+      ],
+      "bytes": 48518,
+      "sha256": "a7ce166edec5d2a45f6bf26890145ca008fd87158029039dc72445fdd56c4f59"
+    }
+  ]
+}

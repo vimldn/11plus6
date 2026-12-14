@@ -5,10 +5,10 @@
   "dailyArticleLimit": 3,
   "countsSubstantiveUpdates": true,
   "scope": "Exact finite owner queue; no extra news, catch-up or old repair/candidate programme. Categories are organisational tags, not extra quotas.",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "published": 14,
   "remaining": 86,
-  "drafts": 0,
+  "drafts": 1,
   "items": [
     {
       "number": 1,
@@ -418,12 +418,14 @@
       "number": 37,
       "approvedTitle": "Haberdashers' Boys' School: What Its Published Sample Papers Reveal",
       "category": "school-analysis",
-      "status": "pending",
+      "status": "draft-held",
       "canonical": null,
-      "researchBrief": null,
+      "researchBrief": "docs/research/editorial-2026-12-09.md",
       "commit": null,
-      "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "release": "docs/releases/editorial-2026-12-09.md",
+      "decision": "One current school-linked Quest booklet analysed; draft and original artwork retained outside public routes. Mobile verification unavailable: CUA no viewport resize; HYPD screenshot plan_denied. Resume before selecting equivalent topic. No publication credit.",
+      "draft": "drafts/editorial-2026-12-09/habs-sample-papers.json",
+      "proposedCanonical": "https://www.11plusexampapers.com/blog/habs-boys-published-sample-papers"
     },
     {
       "number": 38,
@@ -731,10 +733,10 @@
       "category": "english",
       "status": "pending",
       "canonical": null,
-      "researchBrief": null,
+      "researchBrief": "docs/research/editorial-2026-12-09.md",
       "commit": null,
       "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "decision": "Screened only; no draft or publication. Primary English curriculum read; school-specific timing and overlap/source checks remain."
     },
     {
       "number": 66,
@@ -913,10 +915,10 @@
       "category": "admissions",
       "status": "pending",
       "canonical": null,
-      "researchBrief": null,
+      "researchBrief": "docs/research/editorial-2026-12-09.md",
       "commit": null,
       "release": null,
-      "decision": "Research and overlap check required before commissioning."
+      "decision": "Screened only; no draft or publication. Improve existing transport URL if commissioned; DfE/Kent evidence read, do not create a duplicate."
     },
     {
       "number": 82,
