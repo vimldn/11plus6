@@ -1490,7 +1490,7 @@ export const SEO_REPAIRS_B: Record<string, Partial<BlogPost>> = {
       },
       {
         "type": "p",
-        "text": "For the learning question—what to practise at each stage—use our [11+ preparation starting guide](/blog/how-early-should-we-start-11-plus-preparation). This page focuses on the decisions and forms that make a grammar-school application valid."
+        "text": "For the learning question, what to practise at each stage, use our [11+ preparation starting guide](/blog/how-early-should-we-start-11-plus-preparation). This page focuses on the decisions and forms that make a grammar-school application valid."
       },
       {
         "type": "h2",

@@ -142,7 +142,7 @@ export function schoolPageSchema({
       '@type': 'WebPage',
       '@id': `${pageUrl}#webpage`,
       url: pageUrl,
-      name: `${name} — 11+ Admissions & Mock Exams`,
+      name: `${name}: 11+ Admissions & Mock Exams`,
       description,
       isPartOf: { '@id': `${BASE}/#website` },
       about: { '@id': `${pageUrl}#school` },

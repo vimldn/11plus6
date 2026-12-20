@@ -10,6 +10,19 @@ const nextConfig = {
   async headers() {
     return [{ source: '/:path*', headers: securityHeaders }];
   },
+
+  // Retired tutor pages and tutor articles still appear in Search Console.
+  // Send them to the closest live resources rather than a 404.
+  async redirects() {
+    return [
+      { source: '/tutors', destination: '/papers', permanent: true },
+      { source: '/tutors/:city*', destination: '/papers', permanent: true },
+      { source: '/blog/do-we-need-an-11-plus-tutor', destination: '/blog/how-to-prepare-for-the-11-plus-at-home', permanent: true },
+      { source: '/blog/online-vs-in-person-11-plus-tutoring-which-is-better', destination: '/blog/how-to-prepare-for-the-11-plus-at-home', permanent: true },
+      { source: '/blog/is-a-tutor-necessary-for-grammar-school-entrance', destination: '/blog/how-to-prepare-for-the-11-plus-at-home', permanent: true },
+      ...require('./lib/prunedRedirects.json'),
+    ];
+  },
   reactStrictMode: true,
   output: 'standalone',
   compress: true,

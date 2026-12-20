@@ -4,7 +4,7 @@ import { visualLabels, isVisualTopic } from '@/data/visualPractice';
 import { verbalLabels, isVerbalTopic } from '@/data/verbalPractice';
 
 /**
- * /quiz — Branded quiz wrapper page
+ * /quiz, Branded quiz wrapper page
  *
  * Replaces the redirect to /?start=mock&autostart=1 (which dumped users into
  * the plain app/page.tsx shell with no SiteNav/SiteFooter).
@@ -112,7 +112,7 @@ function QuizPageInner() {
   };
   return (
     <div className="min-h-screen bg-white flex flex-col">
-      {/* Branded nav — consistent with rest of site */}
+      {/* Branded nav, consistent with rest of site */}
       <SiteNav ctaLabel="Free papers" ctaHref="/papers" />
 
       {/* Breadcrumb / back link */}

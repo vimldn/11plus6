@@ -431,7 +431,7 @@ const review = {
         "The notice gave one instruction: \"Keep out.\"",
         "She said, \"I will be there.\"",
         "She said: I will be there.",
-        "She said — \"I will be there.\""
+        "She said: \"I will be there.\""
       ],
       "correctAnswer": "The notice gave one instruction: \"Keep out.\"",
       "explanation": "\"The notice gave one instruction\" is a complete clause. Its colon introduces the exact quoted instruction. A comma after \"She said\" is also valid direct-speech punctuation, but does not demonstrate the requested colon construction."

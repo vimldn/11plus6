@@ -1,4 +1,6 @@
 import { blogImageSrcSet } from '@/lib/blogArtwork';
+import { SEO_OVERRIDES_20261220 } from '@/lib/seoOverrides20261220';
+import { PRUNED_POSTS_20261220 } from '@/lib/prunedPosts20261220';
 import { mathsJourneys, topicPracticeHref } from '@/lib/practiceJourneys';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -25,14 +27,19 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
   if (!post) return {};
 
 
+  const seo = SEO_OVERRIDES_20261220[params.slug];
+  const metaTitle = seo?.title ?? post.title;
+  const metaDescription = seo?.description ?? post.desc;
+
   return {
-    title: post.title,
-    description: post.desc,
+    title: seo ? { absolute: seo.title } : post.title,
+    description: metaDescription,
     alternates: { canonical: `/blog/${params.slug}` },
-    twitter: { card: 'summary_large_image', title: post.title, description: post.desc, images: [{ url: post.imageUrl, alt: post.imageAlt }] },
+    ...(PRUNED_POSTS_20261220.has(params.slug) ? { robots: { index: false, follow: true } } : {}),
+    twitter: { card: 'summary_large_image', title: metaTitle, description: metaDescription, images: [{ url: post.imageUrl, alt: post.imageAlt }] },
     openGraph: {
-      title: post.title,
-      description: post.desc,
+      title: metaTitle,
+      description: metaDescription,
       images: [{ url: post.imageUrl, alt: post.imageAlt }],
       type: 'article',
     },
@@ -245,13 +252,44 @@ function ContentWithBanners({ content, images }: { content: BlockType[]; images:
     if (isH2) h2Count++;
   }
 
-  // End of content — append any remaining banners
+  // End of content, append any remaining banners
   if (h2Count >= MOCK_AFTER_H2) {
     const hasMock = elements.some((el: any) => el?.key === 'mock-banner');
     if (!hasMock) elements.push(<MockBanner key="mock-banner" />);
   }
 
   return <div className="space-y-5">{elements}</div>;
+}
+
+// ─── Above-the-fold links to the main practice pages ─────────────────────────
+
+const SUBJECT_BY_CATEGORY: Record<string, { slug: string; label: string }> = {
+  Maths: { slug: 'maths', label: 'maths' },
+  English: { slug: 'english', label: 'English' },
+  'Verbal Reasoning': { slug: 'verbal-reasoning', label: 'verbal reasoning' },
+  'Non-Verbal Reasoning': { slug: 'non-verbal-reasoning', label: 'non-verbal reasoning' },
+};
+
+function QuickLinks({ category, subject }: { category: string; subject?: string }) {
+  const fromSubject = subject === 'maths' ? SUBJECT_BY_CATEGORY.Maths : subject === 'english' ? SUBJECT_BY_CATEGORY.English : undefined;
+  const hub = fromSubject ?? SUBJECT_BY_CATEGORY[category];
+  const linkClass = 'font-semibold text-indigo-700 underline underline-offset-2';
+  if (hub) {
+    return (
+      <p className="mb-8 text-slate-700 leading-relaxed">
+        Ready to practise? Try our <Link className={linkClass} href={`/subjects/${hub.slug}`}>11+ {hub.label} practice questions</Link>, download{' '}
+        <Link className={linkClass} href="/papers">free 11+ practice papers with answers</Link> or sit a{' '}
+        <Link className={linkClass} href="/mock-exams">free 11+ mock exam</Link> online.
+      </p>
+    );
+  }
+  return (
+    <p className="mb-8 text-slate-700 leading-relaxed">
+      Preparing for the 11+? Check the <Link className={linkClass} href="/exam-dates">2027 11+ exam dates</Link>, read our{' '}
+      <Link className={linkClass} href="/schools">grammar school guides</Link>, then download{' '}
+      <Link className={linkClass} href="/papers">free 11+ practice papers with answers</Link>.
+    </p>
+  );
 }
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
@@ -313,6 +351,8 @@ export default async function BlogPostPage({ params: paramsPromise }: Props) {
           <p className="text-xl text-slate-500 mb-10 leading-relaxed border-b border-slate-100 pb-10">
             {post.desc}
           </p>
+
+          <QuickLinks category={post.category} subject={post.subject} />
 
           {post.kind === 'news' && <nav className="mb-10 border-y border-slate-200 py-5" aria-label="News parent hub"><Link href="/exam-dates" className="font-semibold text-indigo-700 underline">Back to exam dates and admissions</Link><p className="mt-3 text-sm text-slate-600">News published {post.date}. {post.eventNote ?? (post.slug === 'kent-test-2027-quest-assessments' ? 'Development announced 16 October 2026.' : 'Sources and development dates are stated below.')}</p></nav>}
           {post.subject && <nav className="mb-10 border-y border-slate-200 py-5" aria-label="Learning hub"><Link className="font-semibold text-indigo-700 underline" href={`/subjects/${post.subject}`}>Back to the {post.subject === 'maths' ? 'Maths' : 'English'} learning hub</Link><p className="mt-3 text-sm text-slate-600">Original skill practice for exams taken in 2027. Published {post.date}.</p></nav>}

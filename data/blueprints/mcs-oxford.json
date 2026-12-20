@@ -105,7 +105,7 @@
       "Conversion table: given one of fraction/decimal/percentage, fill the other two; require lowest terms for fractions.",
       "Timetable problem: read a mixed express/stopping table, deduce travel times between stations, fill missing intermediate times using equal segment durations, and combine with an airport-arrival narrative to compute waiting time.",
       "Area equivalence drawing task: ‘draw a rectangle with the same area as the given shape’ (online version should be implemented as selecting dimensions, dragging corners, or choosing from options; do not rely on freehand drawing).",
-      "Money/constraints problem: pen/pencil pricing with (a) leftover money, (b) maximum count under a constraint, (c) solving for counts given leftover—include at least one system that needs trial/logic (integer solutions).",
+      "Money/constraints problem: pen/pencil pricing with (a) leftover money, (b) maximum count under a constraint, (c) solving for counts given leftover, include at least one system that needs trial/logic (integer solutions).",
       "Direct proportion problem: multi-part “loaves eaten by scouts” style, varying one factor at a time (number of people, days, quantity) and requiring consistent unit-rate reasoning.",
       "Ordering task: sort a small set of mixed representations (percentage, fraction, decimal) from smallest to largest; keep values close to test precision.",
       "Mean/constraint puzzle: four unknown odd positive integers with means of subsets given; requires solving stepwise and checking odd/different constraints.",

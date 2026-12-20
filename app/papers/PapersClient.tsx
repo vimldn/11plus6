@@ -9,6 +9,7 @@ import {
   BookOpen, MapPin, ClipboardList,
 } from 'lucide-react';
 import { PracticeResourceCatalogue } from '@/components/PracticeResourceCatalogue';
+import { TOPIC_PAPERS } from '@/lib/topicPapersList';
 import { PRINTABLE_PRACTICE } from '@/lib/printablePractice';
 import { practiceSessionHref, type PracticeSubject } from '@/lib/practiceSessionLinks';
 import { SiteNav } from '@/components/SiteNav';
@@ -30,7 +31,7 @@ interface SchoolEntry {
 }
 
 // ─── School data (sourced from schools.catalog.json + admissions URLs) ────────
-// Location format: { city, area } — same as catalog so compare page never crashes.
+// Location format: { city, area }, same as catalog so compare page never crashes.
 // Subject IDs use 'verbal' / 'nonverbal' (short form) so quiz routing works correctly.
 
 const SCHOOLS: SchoolEntry[] = [
@@ -428,12 +429,12 @@ function SchoolCard({ school, highlighted }: { school: SchoolEntry; highlighted:
               Official sources →
             </Link>
         </div>
-        <div className={`mt-2 inline-flex items-center gap-1 px-2.5 py-1 bg-white border rounded-lg text-[11px] font-medium ${
+        {schoolPaperEvidence[school.id] && <div className={`mt-2 inline-flex items-center gap-1 px-2.5 py-1 bg-white border rounded-lg text-[11px] font-medium ${
           isGrammar ? 'border-indigo-100 text-indigo-700' : 'border-emerald-100 text-emerald-700'
         }`}>
           <BookOpen size={10} />
-          {schoolPaperEvidence[school.id] ? `Assessment source checked ${schoolPaperEvidence[school.id].checkedAt}; see the entry-year details in the guide.` : 'Read the school guide and confirm the current assessment with the school.'}
-        </div>
+          {`Assessment source checked ${schoolPaperEvidence[school.id].checkedAt}`}
+        </div>}
       </div>
 
       {/* Mock exam buttons */}
@@ -458,7 +459,6 @@ function SchoolCard({ school, highlighted }: { school: SchoolEntry; highlighted:
           ))}
         </div>
 
-        <p className="mt-3 text-xs leading-6 text-slate-500">These shared practice sets are independent of the school. Check its current subjects, stages and timings before preparing.</p>
       </div>
     </div>
   );
@@ -543,6 +543,11 @@ function PapersPageInner() {
               </ul>
             </div>
             <h2 id="free-papers-by-subject" className="mt-7 scroll-mt-24 text-xl font-bold">General practice by subject</h2>
+            <p className="mt-3 max-w-3xl leading-7 text-slate-700">
+              Twelve free printable papers, each with a separate worked-answers booklet. Browse all{' '}
+              <Link className="font-semibold underline underline-offset-4" href="/papers/maths">11+ maths practice papers</Link> and{' '}
+              <Link className="font-semibold underline underline-offset-4" href="/papers/english">11+ English practice papers</Link>, or start with the four starter sets below.
+            </p>
             <ul aria-label="Download free 11+ papers by subject" className="mt-6 grid max-w-4xl gap-3 sm:grid-cols-2">
               {PRINTABLE_PRACTICE.map(paper => {
                 const label = paper.id === 'english' ? 'English punctuation' : paper.title;
@@ -556,6 +561,19 @@ function PapersPageInner() {
                   </li>
                 );
               })}
+            </ul>
+            <h3 className="mt-7 text-lg font-bold">Topic papers</h3>
+            <ul aria-label="Download free 11+ topic papers" className="mt-4 grid max-w-4xl gap-3 sm:grid-cols-2">
+              {TOPIC_PAPERS.map(paper => (
+                <li key={paper.id} className="rounded-xl border border-slate-200 bg-white p-4">
+                  <p className="font-bold text-slate-900">{paper.title}</p>
+                  <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-emerald-900">
+                    <a href={`/papers/${paper.id}-practice.pdf`} aria-label={`${paper.title} questions PDF`} className="underline underline-offset-4">Questions PDF</a>
+                    <a href={`/papers/${paper.id}-worked-answers.pdf`} aria-label={`${paper.title} worked answers PDF`} className="underline underline-offset-4">Worked answers PDF</a>
+                    <Link href={`/papers/${paper.subject}`} className="underline underline-offset-4">Preview</Link>
+                  </div>
+                </li>
+              ))}
             </ul>
             <p className="mt-5 max-w-2xl text-sm leading-6 text-slate-700"><Link className="font-semibold underline underline-offset-4" href="/blog/what-to-do-with-a-practice-paper-after-marking">Marked a paper? Choose what to teach or practise next.</Link></p>
             <nav className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-emerald-900" aria-label="More ways to practise">

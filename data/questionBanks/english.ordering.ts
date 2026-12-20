@@ -1,11 +1,11 @@
 import { Question } from '../../types';
-// ENGLISH — Ordering questions (50 hand-written questions)
+// ENGLISH, Ordering questions (50 hand-written questions)
 
 export const englishOrdering: Question[] = [
 
   // ── SENTENCE BUILDING ───────────────────────────────────────────────────────
   { id: 'eng-ord-001', text: 'Arrange these words to make a correct sentence.', options: ['park', 'the', 'ran', 'quickly', 'through', 'she'], correctAnswer: 'she,quickly,ran,through,the,park', explanation: '"She quickly ran through the park."', topic: 'Sentence Structure', difficulty: 1 },
-  { id: 'eng-ord-002', text: 'Arrange these words to make a grammatically correct sentence.', options: ['eaten', 'has', 'her', 'lunch', 'already', 'she'], correctAnswer: 'she,has,already,eaten,her,lunch', explanation: '"She has already eaten her lunch." — present perfect.', topic: 'Grammar', difficulty: 1 },
+  { id: 'eng-ord-002', text: 'Arrange these words to make a grammatically correct sentence.', options: ['eaten', 'has', 'her', 'lunch', 'already', 'she'], correctAnswer: 'she,has,already,eaten,her,lunch', explanation: '"She has already eaten her lunch.", present perfect.', topic: 'Grammar', difficulty: 1 },
   { id: 'eng-ord-003', text: 'Order these words to build a sentence using a fronted adverbial.', options: ['barked', 'the', 'dog', 'loudly', 'silence', 'into', 'the'], correctAnswer: 'into,the,silence,the,dog,barked,loudly', explanation: '"Into the silence, the dog barked loudly."', topic: 'Sentence Structure', difficulty: 2 },
   { id: 'eng-ord-004', text: 'Arrange these clauses to make a complex sentence.', options: ['she stayed indoors', 'although it was sunny', 'and read all day'], correctAnswer: 'although it was sunny,she stayed indoors,and read all day', explanation: '"Although it was sunny, she stayed indoors and read all day."', topic: 'Sentence Structure', difficulty: 2 },
   { id: 'eng-ord-005', text: 'Order these to form a correctly punctuated sentence with an embedded clause.', options: ['The dog', 'barked loudly', 'which was huge'], correctAnswer: 'The dog,which was huge,barked loudly', explanation: '"The dog, which was huge, barked loudly."', topic: 'Sentence Structure', difficulty: 2 },

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Compare 11+ Schools Side-by-Side',
     description:
-      'Compare grammar and independent schools side-by-side — exam format, subjects, entry points and mock availability.',
+      'Compare grammar and independent schools side-by-side, exam format, subjects, entry points and mock availability.',
     url: '/compare',
     locale: 'en_GB',
     type: 'website',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     card: 'summary',
     title: 'Compare 11+ Schools Side-by-Side',
     description:
-      'Compare grammar and independent schools side-by-side — exam format, subjects and mock availability.',
+      'Compare grammar and independent schools side-by-side, exam format, subjects and mock availability.',
   },
 };
 

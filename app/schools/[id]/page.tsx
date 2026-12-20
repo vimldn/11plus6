@@ -1,4 +1,4 @@
-// Server component — handles metadata + schema injection
+// Server component, handles metadata + schema injection
 // The actual UI is in SchoolPageClient (client component)
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -22,21 +22,24 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
   const s = school as any;
   const city: string = s.location?.city ?? 'UK';
   const area: string = s.location?.area ?? city;
-  const description = school.id === 'latymer' ? 'Latymer School 11+ guide: proposed Quest tests in 2027 for 2028 entry, consultation status, unconfirmed dates and English and maths preparation.' : `${school.name} 11+ preparation guide. Check assessment sources, distinguish test year from school-entry year and explore original skill practice.`;
+  const description = school.id === 'latymer' ? 'Latymer School 11+ guide: proposed Quest tests in 2027 for 2028 entry, consultation status, unconfirmed dates and English and maths preparation.' : `${school.name} 11+ guide for 2027: entrance exam format, subjects, admissions sources and free practice papers to prepare at home.`;
+
+  const shortName: string = s.shortName ?? school.name;
+  const seoTitle = `${school.name} 11+ Entrance Exam Guide 2027`.length <= 60 ? `${school.name} 11+ Entrance Exam Guide 2027` : `${shortName} 11+ Entrance Exam Guide 2027`;
 
   return {
-    title: `${school.name} — Assessment Sources & 11+ Practice`,
+    title: { absolute: seoTitle },
     description,
     alternates: { canonical: `/schools/${school.id}` },
     openGraph: {
-      title: `${school.name} — 11+ Admissions`,
+      title: seoTitle,
       description,
       locale: 'en_GB',
       type: 'website',
     },
     twitter: {
       card: 'summary',
-      title: `${school.name} — Assessment Sources & 11+ Practice`,
+      title: seoTitle,
       description,
     },
   };

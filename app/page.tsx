@@ -5,7 +5,7 @@ import { SchemaOrg } from '@/components/SchemaOrg';
 import { homepageSchemas, faqSchema } from '@/lib/schemas';
 
 /**
- * Homepage — server component.
+ * Homepage, server component.
  *
  * Deep-link forwarding (/?start=mock&...) is handled by <DeepLinkForwarder>,
  * a tiny client component, so this page can stay server-rendered and indexable.

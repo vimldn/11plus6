@@ -358,7 +358,7 @@ export const DAILY_POSTS_20261108: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "“The observ ent child noticed the loose hinge” needs observant as a single adjective. First identify the meaning—someone who notices things. Then check the spelling using observation. “Her conf idant answer reassured us” is different: the intended adjective is confident. Do not mix up confident with confidant, which names someone trusted with private information."
+        "text": "“The observ ent child noticed the loose hinge” needs observant as a single adjective. First identify the meaning, someone who notices things. Then check the spelling using observation. “Her conf idant answer reassured us” is different: the intended adjective is confident. Do not mix up confident with confidant, which names someone trusted with private information."
       },
       {
         "type": "h2",

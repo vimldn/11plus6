@@ -18,7 +18,7 @@ export default function TermsPage() {
           <p><strong>Last updated:</strong> {new Date().getFullYear()}</p>
           <p>By using 11 Plus Exam Papers, you agree to these terms.</p>
           <h2 className="text-xl font-black text-slate-800 mt-8">Use of content</h2>
-          <p>All content on this site — including practice questions, explanations and guides — is for personal, non-commercial educational use only. Reproduction or redistribution without written permission is prohibited.</p>
+          <p>All content on this site, including practice questions, explanations and guides, is for personal, non-commercial educational use only. Reproduction or redistribution without written permission is prohibited.</p>
           <h2 className="text-xl font-black text-slate-800 mt-8">Accuracy</h2>
           <p>We aim to provide accurate 11+ preparation content. However, exam formats and school requirements change. Always verify details with your target school&apos;s official admissions page.</p>
           <h2 className="text-xl font-black text-slate-800 mt-8">No liability</h2>

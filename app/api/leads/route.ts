@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 
-// Google Apps Script Web App URL — set this in Vercel environment variables
+// Google Apps Script Web App URL, set this in Vercel environment variables
 // as APPS_SCRIPT_URL (server-side, no NEXT_PUBLIC_ needed here)
 const APPS_SCRIPT_URL =
   process.env.APPS_SCRIPT_URL ||

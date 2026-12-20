@@ -89,7 +89,7 @@ export default function TestPage() {
   return (
     <div className="min-h-screen bg-gray-50">
       <div className="mx-auto max-w-3xl px-4 py-8">
-        <h1 className="text-2xl font-bold text-gray-900">/test — Question Generation Checker</h1>
+        <h1 className="text-2xl font-bold text-gray-900">/test: Question Generation Checker</h1>
         <p className="mt-2 text-gray-700">
           Use this page to verify whether the server is generating questions via OpenAI or falling back to the local bank,
           and to quickly spot repetition.

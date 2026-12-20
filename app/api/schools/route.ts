@@ -23,7 +23,7 @@ export async function GET() {
       // Available general practice subjects, not a school-syllabus assertion
       availableSubjects,
       defaultSubject,
-      // Raw catalog subjects — used by frontend when blueprint is absent
+      // Raw catalog subjects, used by frontend when blueprint is absent
       subjects: (s as any).subjects ?? [],
       defaults,
       settingsArePracticeDefaults: true,

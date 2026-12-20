@@ -1,5 +1,5 @@
 // Drop <SchemaOrg data={...} /> into any page's JSX to inject JSON-LD.
-// No visible output — purely for search engines.
+// No visible output, purely for search engines.
 
 interface SchemaOrgProps {
   data: object | object[];

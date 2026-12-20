@@ -1,6 +1,6 @@
 import { Question } from '../../types';
 
-// MATHS — Fill in the Blank  (auto-generated from maths.mc.ts)
+// MATHS, Fill in the Blank  (auto-generated from maths.mc.ts)
 
 export const mathsFITB: Question[] = [
   { id: 'math-fitb-001', text: '456 + 789 = ___', options: [], correctAnswer: '1,245', explanation: '456 + 789 = 1,245.', topic: 'Addition', difficulty: 1, sourceId: 'math-mc-001' },

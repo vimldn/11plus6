@@ -1,6 +1,6 @@
 import { Question } from '../../types';
 
-// MATHS — True/False  (auto-generated from maths.mc.ts)
+// MATHS, True/False  (auto-generated from maths.mc.ts)
 // Odd IDs present TRUE statements; even IDs present FALSE statements.
 
 export const mathsTF: Question[] = [

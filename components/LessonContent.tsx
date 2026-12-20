@@ -22,7 +22,7 @@ export default function LessonContent({ lesson, preview = false }: { lesson: Les
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: lesson.subject === 'maths' ? 'Maths' : 'English', href: `/subjects/${lesson.subject}` }, { label: lesson.title }]} />
         {preview ? (
           <aside className="my-6 rounded-xl border border-amber-300 bg-amber-50 p-4 text-sm text-amber-950">
-            <strong>Editorial preview — draft content.</strong> This lesson is awaiting release approval and is not available at its public URL.
+            <strong>Editorial preview, draft content.</strong> This lesson is awaiting release approval and is not available at its public URL.
             {' '}<Link className="underline" href="/lesson-preview">View this batch</Link>
           </aside>
         ) : null}

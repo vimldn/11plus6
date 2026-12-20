@@ -17,7 +17,7 @@ interface BreadcrumbsProps {
  *   <Breadcrumbs items={[
  *     { label: 'Home', href: '/' },
  *     { label: 'Schools', href: '/schools' },
- *     { label: 'QE Barnet' },            // last item — no href = current page
+ *     { label: 'QE Barnet' },            // last item: no href = current page
  *   ]} />
  */
 export function Breadcrumbs({ items }: BreadcrumbsProps) {

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: '11+ School Profiles | Grammar & Independent Schools',
     description:
-      'Browse 11+ school profiles — exam format, subjects tested and admissions info for grammar and independent schools.',
+      'Browse 11+ school profiles: exam format, subjects tested and admissions info for grammar and independent schools.',
     url: '/schools',
     locale: 'en_GB',
     type: 'website',

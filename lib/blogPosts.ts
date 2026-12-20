@@ -30,7 +30,7 @@ import { DAILY_NEWS_20261024 } from './dailyNews20261024';
 import { OCTOBER_NEWS_POSTS } from './newsPosts20261022';
 import { OCTOBER_SKILL_POSTS } from './newBlogPosts20261021';
 
-// Auto-generated from CSV — do not edit manually
+// Auto-generated from CSV, do not edit manually
 // To add articles, append to the BLOG_POSTS array below
 
 export type BlockType =
@@ -4862,7 +4862,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
       [
         "Tuesday",
         "No scheduled 11 Plus session",
-        "—"
+        "-"
       ],
       [
         "Wednesday",
@@ -4872,7 +4872,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
       [
         "Thursday",
         "No scheduled 11 Plus session",
-        "—"
+        "-"
       ],
       [
         "Friday",
@@ -4887,7 +4887,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
       [
         "Sunday",
         "No scheduled 11 Plus session",
-        "—"
+        "-"
       ]
     ]
   },
@@ -5731,7 +5731,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
     },
     {
       "type": "p",
-      "text": "Start with the school, consortium or local authority organising the particular test. Its access-arrangements policy tells you who applies, what evidence is needed and who makes the decision. Your child’s current SENCO—the special educational needs co-ordinator—and headteacher can help explain the support already used in school."
+      "text": "Start with the school, consortium or local authority organising the particular test. Its access-arrangements policy tells you who applies, what evidence is needed and who makes the decision. Your child’s current SENCO, the special educational needs co-ordinator, and headteacher can help explain the support already used in school."
     },
     {
       "type": "p",
@@ -12818,57 +12818,57 @@ const BASE_BLOG_POSTS: BlogPost[] = [
       ],
       "rows": [
         [
-          "Teaching — subject teacher",
+          "Teaching: subject teacher",
           "How do you teach a class whose pupils have different strengths, and what happens when someone falls behind?",
           "Ask for an example of support within lessons and how parents hear about a concern."
         ],
         [
-          "Challenge — subject teacher",
+          "Challenge: subject teacher",
           "What can a child do when they understand the work quickly?",
           "Look for an explanation of deeper learning, rather than simply more worksheets."
         ],
         [
-          "Homework — Year 7 team",
+          "Homework: Year 7 team",
           "How is homework coordinated, and what should a child do if it takes much longer than expected?",
           "Ask whom to contact and how the school helps pupils organise competing deadlines."
         ],
         [
-          "Pastoral care — tutor or year leader",
+          "Pastoral care: tutor or year leader",
           "Who would my child approach if they felt unhappy, and what happens after that first conversation?",
           "Ask how concerns are followed up, including when the usual member of staff is absent."
         ],
         [
-          "Bullying — pastoral team",
+          "Bullying: pastoral team",
           "How can pupils report bullying, including online incidents, and how will you check it has stopped?",
           "Request the anti-bullying policy and an explanation of communication with families."
         ],
         [
-          "SEND — SENCO",
+          "SEND: SENCO",
           "How would support for my child’s particular needs work in lessons, breaks and transitions?",
           "Arrange a private discussion and ask what information the school needs from us or the primary school."
         ],
         [
-          "Transition — Year 7 team",
+          "Transition: Year 7 team",
           "How do you help children arriving without friends from their primary school?",
           "Ask about induction, tutor groups and support during the first weeks."
         ],
         [
-          "Activities — pupils and staff",
+          "Activities: pupils and staff",
           "Which activities can Year 7 pupils actually join, and how are oversubscribed clubs handled?",
           "Check days, charges, equipment and the journey home after clubs."
         ],
         [
-          "Admissions — admissions team",
+          "Admissions: admissions team",
           "Which published policy applies to our intended entry year?",
           "Confirm test registration, application routes and where future updates will appear."
         ],
         [
-          "Practical costs — school office",
+          "Practical costs: school office",
           "Which purchases are compulsory, which are optional, and what help is available?",
           "Request the uniform list and charging/remissions policy."
         ],
         [
-          "Travel — school office or operator",
+          "Travel: school office or operator",
           "Which routes run for the normal day, and who books and pays for a seat?",
           "Ask separately about late clubs, route changes and council eligibility."
         ]
@@ -13227,7 +13227,7 @@ const BASE_BLOG_POSTS: BlogPost[] = [
       "items": [
         "Ask the current SENCO which successful strategies and records should be passed on.",
         "Share your child’s strengths and interests as well as areas of difficulty.",
-        "Discuss the journey, arrival, lunch, changing rooms and homework routine—not just lessons.",
+        "Discuss the journey, arrival, lunch, changing rooms and homework routine, not just lessons.",
         "Ask whether an additional visit, a visual guide or a meeting with a named adult would help and is available.",
         "Agree an early review after the move, including the child’s own account of what is working."
       ]

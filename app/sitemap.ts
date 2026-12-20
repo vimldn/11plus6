@@ -3,6 +3,7 @@ import { SUBJECTS } from '@/lib/siteData';
 import catalog from '@/data/schools.catalog.json';
 import { BLOG_POSTS } from '@/lib/publicBlogPosts';
 import { publishedLessons } from '@/lib/lessonPublishing';
+import { PRUNED_POSTS_20261220 } from '@/lib/prunedPosts20261220';
 
 const BASE = 'https://www.11plusexampapers.com';
 
@@ -40,6 +41,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url('/',               1.0, 'weekly'),
     url('/mock-exams',     0.9, 'weekly'),
     url('/papers',         0.9, 'weekly'),
+    url('/papers/maths',   0.9, 'monthly'),
+    url('/papers/english', 0.9, 'monthly'),
     url('/schools',        0.9, 'monthly'),
     url('/subjects',       0.8, 'monthly'),
     url('/exam-dates',     0.8, 'monthly'),
@@ -63,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // ── Blog posts ─────────────────────────────────────────────────────────────
   // lastModified uses the actual post date so Googlebot doesn't re-crawl every
   // post on every deploy.
-  const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.map((p) =>
+  const blogPages: MetadataRoute.Sitemap = BLOG_POSTS.filter((p) => !PRUNED_POSTS_20261220.has(p.slug)).map((p) =>
     url(`/blog/${p.slug}`, 0.7, 'monthly', p.updatedAt ?? parsePostDate(p.date)),
   );
 

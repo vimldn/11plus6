@@ -7,7 +7,7 @@ const table = (headers: string[], rows: string[][]): BlockType => ({ type: 'tabl
 const persona = p('Written in the voice of Lisa, our fictional editorial persona. Lisa is not a verified former headteacher; this is independent, source-checked guidance, not a claim of personal professional or parenting experience.');
 
 const papers: BlockType[] = [
-  p('You have found a paper with the right school name on the front. Before you print it — or pay for a bundle — I would check one thing: who says it is an official paper? A matching title tells you what a resource is aimed at. It does not tell you who wrote it, whether children ever sat it, or whether it fits the next assessment.'),
+  p('You have found a paper with the right school name on the front. Before you print it, or pay for a bundle, I would check one thing: who says it is an official paper? A matching title tells you what a resource is aimed at. It does not tell you who wrote it, whether children ever sat it, or whether it fits the next assessment.'),
   persona,
   p('I would start with the school’s own admissions page and keep it open beside the download. That small check helps you choose a useful task for your child instead of collecting another folder of papers you cannot confidently mark.'),
   h('“Official” describes the source; “past” describes its history'),
@@ -21,8 +21,8 @@ const papers: BlockType[] = [
   h('A school example: open the English booklet as well as the questions'),
   p('The [Merchant Taylors’ School, Northwood specimen page](https://www.mtsn.org.uk/admissions/joining-at-11/specimen-entrance-papers/) links an English question paper, a separate reading booklet and a Maths specimen. The English instructions refer pupils to that separate booklet. Downloading only the questions leaves out part of the task.'),
   ul(
-    '[Official English questions — school-hosted PDF](https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-English.pdf) together with the [required English reading booklet — school-hosted PDF](https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-English-Booklet.pdf).',
-    '[Official Maths specimen — school-hosted PDF](https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-Maths.pdf).',
+    '[Official English questions: school-hosted PDF](https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-English.pdf) together with the [required English reading booklet, school-hosted PDF](https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-English-Booklet.pdf).',
+    '[Official Maths specimen: school-hosted PDF](https://www.mtsn.org.uk/wp-content/uploads/2026/05/MTS-11-Specimen-Maths.pdf).',
   ),
   p('These are specimens, not a verified archive of past sittings. The school says it will not publish a General Paper specimen. I would not fill that gap with a third-party paper and call it official. The three links above are not official answer booklets, and we have not reproduced the school’s questions here.'),
   p('For a child preparing for an exam taken in 2027, these can be starting material. Their availability does not confirm the future exam date, timing or format. Check the school’s instructions for the intended entry year before planning a timed rehearsal.'),
@@ -48,7 +48,7 @@ const papers: BlockType[] = [
 ];
 
 const mathsIntro: BlockType[] = [
-  p('Your child gets the calculation right on scrap paper, then loses the mark on the practice sheet. It is tempting to say, “You know this — just be more careful.” I would pause there. Which part went wrong: understanding the task, choosing the method, carrying it out, or recording the answer? Those are different problems, and another full paper may hide the difference.'),
+  p('Your child gets the calculation right on scrap paper, then loses the mark on the practice sheet. It is tempting to say, “You know this, just be more careful.” I would pause there. Which part went wrong: understanding the task, choosing the method, carrying it out, or recording the answer? Those are different problems, and another full paper may hide the difference.'),
   persona,
   p('Being good at maths is not one single skill. The [national mathematics curriculum](https://www.gov.uk/government/publications/national-curriculum-in-england-mathematics-programmes-of-study/national-curriculum-in-england-mathematics-programmes-of-study) connects fluency, reasoning and problem solving. It is a useful foundation, not a specification for every 11 Plus. My aim here is to help you notice the step that needs practice without turning an error into a judgement about your child.'),
   h('Look for the first wrong step, not just the final wrong answer'),
@@ -77,7 +77,7 @@ const mathsEnd: BlockType[] = [
 ];
 
 const admissions: BlockType[] = [
-  p('The result says your child has qualified. You are relieved — and then you notice that it does not name a school offering a place. I would keep those two pieces of news separate: meeting an academic standard and receiving an offer are different decisions. Understanding that now helps you make a realistic shortlist without taking anything away from your child’s achievement.'),
+  p('The result says your child has qualified. You are relieved, and then you notice that it does not name a school offering a place. I would keep those two pieces of news separate: meeting an academic standard and receiving an offer are different decisions. Understanding that now helps you make a realistic shortlist without taking anything away from your child’s achievement.'),
   persona,
   p('This guide concerns state grammar-school admissions in England. Independent-school offers and admissions elsewhere in the UK follow different processes. For exams taken in 2027, check the intended entry year on each official policy; do not treat a page headed “2027 entry” as a timetable for a test taken in 2027.'),
   h('Three questions sit between a result and an offer'),

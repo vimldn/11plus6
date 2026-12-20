@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// questionBank.ts  —  Master index
+// questionBank.ts ,  Master index
 // Imports all modular question banks and re-exports a unified Question[] array
 // plus per-subject / per-format helpers.
 // ─────────────────────────────────────────────────────────────────────────────
@@ -29,7 +29,7 @@ export { nvrFITB }     from './nvr.fitb';
 export { nvrOrdering } from './nvr.ordering';
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Lazy imports — only evaluated when called, keeps startup fast
+// Lazy imports, only evaluated when called, keeps startup fast
 // ─────────────────────────────────────────────────────────────────────────────
 import { Question } from '../../types';
 
@@ -41,7 +41,7 @@ export async function getAllQuestions(): Promise<Question[]> {
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Synchronous helpers — import the banks you need directly in your component
+// Synchronous helpers, import the banks you need directly in your component
 // ─────────────────────────────────────────────────────────────────────────────
 
 export type SubjectKey = 'maths' | 'english' | 'verbal' | 'nonVerbal';
@@ -123,7 +123,7 @@ export function sampleQuestions(
 }
 
 // ─────────────────────────────────────────────────────────────────────────────
-// Mock exam builder — builds a mixed paper with weighted subject split
+// Mock exam builder, builds a mixed paper with weighted subject split
 // Default split: Maths 40%, English 25%, VR 20%, NVR 15%
 // ─────────────────────────────────────────────────────────────────────────────
 export async function buildMockPaper(

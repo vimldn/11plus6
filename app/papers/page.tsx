@@ -5,20 +5,20 @@ import PapersClient from './PapersClient';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Free 11+ Practice Papers and Worked Answers',
-  description: 'Free 11+ practice PDFs for maths, English, verbal and non-verbal reasoning, with separate worked answers, question previews and official familiarisation links.',
+  title: { absolute: 'Free 11+ Practice Papers with Answers (PDF Downloads)' },
+  description: '12 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
   alternates: { canonical: '/papers' },
   openGraph: {
-    title: 'Free 11+ Practice Papers and Worked Answers',
-    description: 'Free 11+ practice PDFs for maths, English, verbal and non-verbal reasoning, with separate worked answers, question previews and official familiarisation links.',
+    title: 'Free 11+ Practice Papers with Answers (PDF Downloads)',
+    description: '12 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
     url: '/papers',
     locale: 'en_GB',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free 11+ Practice Papers and Worked Answers',
-    description: 'Free 11+ practice PDFs for maths, English, verbal and non-verbal reasoning, with separate worked answers, question previews and official familiarisation links.',
+    title: 'Free 11+ Practice Papers with Answers (PDF Downloads)',
+    description: '12 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
   },
 };
 

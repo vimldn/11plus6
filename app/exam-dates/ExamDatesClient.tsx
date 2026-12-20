@@ -171,7 +171,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
     region: 'London', accent: 'rose', entryYear: '2027',
     dates: [
       { date: '1 Jul 2026',      event: 'Registration deadline (5pm)',                     certainty: 'confirmed' },
-      { date: '30 Jun 2026',     event: 'Open Day (Year 5 — book from 3 Jun 2026)',        certainty: 'confirmed' },
+      { date: '30 Jun 2026',     event: 'Open Day (Year 5: book from 3 Jun 2026)',        certainty: 'confirmed' },
       { date: '2–4 Sep 2026',    event: 'Round 1 entrance exam',                           certainty: 'confirmed' },
       { date: '28 Sep 2026',     event: 'Round 1 results; top 300 to Round 2',             certainty: 'confirmed' },
       { date: '5 Oct 2026',      event: 'Round 2 exam',                                    certainty: 'confirmed' },
@@ -201,7 +201,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
   },
   {
     id: 'tiffin-2027',
-    name: 'Tiffin School — September 2027 entry',
+    name: 'Tiffin School: September 2027 entry',
     schools: ['Tiffin School'],
     examFormat: 'Two-stage entrance test',
     region: 'London', accent: 'emerald', entryYear: '2027',
@@ -219,7 +219,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
   },
   {
     id: 'tiffin-girls-2027',
-    name: 'The Tiffin Girls’ School — September 2027 entry',
+    name: 'The Tiffin Girls’ School: September 2027 entry',
     schools: ['The Tiffin Girls’ School'],
     examFormat: 'Two-stage entrance test',
     region: 'London', accent: 'emerald', entryYear: '2027',
@@ -237,7 +237,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
   },
   {
     id: 'st-olaves-2027',
-    name: "St Olave's — September 2027 entry",
+    name: "St Olave's: September 2027 entry",
     schools: ["St Olave's Grammar School"],
     examFormat: 'School SET and Stage 2',
     region: 'London', accent: 'amber', entryYear: '2027',
@@ -252,7 +252,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
   },
   {
     id: 'latymer-2027',
-    name: 'The Latymer School (Edmonton) — September 2027 entry',
+    name: 'The Latymer School (Edmonton): September 2027 entry',
     schools: ['The Latymer School'],
     examFormat: 'GL maths and verbal reasoning; school-set English',
     region: 'London', accent: 'sky', entryYear: '2027',
@@ -313,7 +313,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
       { date: 'Jan 2027',        event: 'Offers sent',                                  certainty: 'pattern' },
     ],
     officialUrl: 'https://www.wgs.org/admissions',
-    note: "MGS and WGS are independent schools — check each school's admissions page for exact dates.",
+    note: "MGS and WGS are independent schools: check each school's admissions page for exact dates.",
   },
   {
     id: 'king-edward-birmingham-2027',
@@ -334,13 +334,13 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
     id: 'reading-school-2027',
     name: 'Reading School',
     schools: ['Reading School'],
-    examFormat: 'FSCE — broad KS2 application and creativity',
+    examFormat: 'FSCE: broad KS2 application and creativity',
     region: 'Reading', accent: 'lime', entryYear: '2027',
     dates: [
       { date: '17 May 2026', event: 'Registration closes at midnight', certainty: 'confirmed' },
-      { date: '15 Jul 2026', event: 'Entrance test — SEN applicants', certainty: 'confirmed' },
-      { date: '16 Jul 2026', event: 'Entrance test — in-catchment day and boarding applicants', certainty: 'confirmed' },
-      { date: '25 Sep 2026', event: 'Entrance test — out-of-catchment day applicants', certainty: 'confirmed' },
+      { date: '15 Jul 2026', event: 'Entrance test: SEN applicants', certainty: 'confirmed' },
+      { date: '16 Jul 2026', event: 'Entrance test: in-catchment day and boarding applicants', certainty: 'confirmed' },
+      { date: '25 Sep 2026', event: 'Entrance test: out-of-catchment day applicants', certainty: 'confirmed' },
       { date: 'Mid-Oct 2026', event: 'Results available online', certainty: 'confirmed' },
       { date: '31 Oct 2026', event: 'CAF deadline', certainty: 'confirmed' },
       { date: '1 Mar 2027', event: 'National Offers Day', certainty: 'confirmed' },
@@ -352,12 +352,12 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
     id: 'kendrick-2027',
     name: 'Kendrick School',
     schools: ['Kendrick School'],
-    examFormat: 'GL Assessment — English, Maths, verbal and non-verbal reasoning',
+    examFormat: 'GL Assessment: English, Maths, verbal and non-verbal reasoning',
     region: 'Reading', accent: 'lime', entryYear: '2027',
     dates: [
       { date: '1 May 2026', event: 'Registration opens', certainty: 'confirmed' },
       { date: '1 Jul 2026', event: 'Registration closes at midnight', certainty: 'confirmed' },
-      { date: '18 Sep 2026', event: 'Admission test — designated-area candidates', certainty: 'confirmed' },
+      { date: '18 Sep 2026', event: 'Admission test: designated-area candidates', certainty: 'confirmed' },
     ],
     officialUrl: 'https://www.kendrick.reading.sch.uk/page/?pid=72&title=Admission+into+Year+7+in+September+2027',
     note: 'Two papers of approximately one hour; no creative-writing component. Outside-designated-area candidates have a later test date communicated by the school. This is not the Reading School or Slough test.',
@@ -366,7 +366,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
     id: 'slough-consortium-2027',
     name: 'Slough Consortium of Grammar Schools',
     schools: ['Upton Court Grammar School', 'Herschel Grammar School', 'Langley Grammar School', "St Bernard's Catholic Grammar School"],
-    examFormat: 'GL Assessment — shared Slough Consortium test',
+    examFormat: 'GL Assessment: shared Slough Consortium test',
     region: 'Reading', accent: 'lime', entryYear: '2027',
     dates: [
       { date: '19 Sep 2026', event: 'Slough Consortium 11+ examination', certainty: 'confirmed' },
@@ -454,7 +454,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
       { date: 'Feb–Mar 2027',    event: 'Bursary / scholarship assessments',           certainty: 'pattern' },
     ],
     officialUrl: 'https://www.spgs.org/admissions',
-    note: "Each school has its own registration timeline. Some use ISEB Pre-Test; others set their own papers. Always check the individual school's admissions page. Popular schools fill quickly — register early.",
+    note: "Each school has its own registration timeline. Some use ISEB Pre-Test; others set their own papers. Always check the individual school's admissions page. Popular schools fill quickly, register early.",
   },
   {
     id: 'boarding-national-2027',
@@ -469,7 +469,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
       { date: 'Jan 2027',           event: 'Conditional offers (pending Common Entrance)',   certainty: 'pattern' },
     ],
     officialUrl: 'https://www.etoncollege.com/admissions',
-    note: 'Most leading boarding schools admit at 13+ (Year 9) via Common Entrance, with registration 2 years in advance. Eton and Harrow are highly oversubscribed — register by age 10. Brighton College and Sevenoaks also offer 11+ entry.',
+    note: 'Most leading boarding schools admit at 13+ (Year 9) via Common Entrance, with registration 2 years in advance. Eton and Harrow are highly oversubscribed, register by age 10. Brighton College and Sevenoaks also offer 11+ entry.',
   },
   {
     id: 'hch-2027',
@@ -528,7 +528,7 @@ export default function ExamDatesClient() {
               {[
                 { color: 'bg-emerald-500', label: 'Officially confirmed by school or authority' },
                 { color: 'bg-amber-400',   label: 'Provisional / partially confirmed' },
-                { color: 'bg-slate-300',   label: 'Expected based on annual pattern — verify with school' },
+                { color: 'bg-slate-300',   label: 'Expected based on annual pattern: verify with school' },
               ].map((l) => (
                 <div key={l.label} className="flex items-center gap-2">
                   <span className={`w-2.5 h-2.5 rounded-full shrink-0 ${l.color}`} />
@@ -682,7 +682,7 @@ export default function ExamDatesClient() {
             className="flex items-center gap-3 w-full text-left group mb-2"
           >
             <h2 className="text-lg font-black text-slate-400 group-hover:text-slate-600 transition-colors">September 2026 Entry</h2>
-            <span className="px-3 py-1 bg-slate-100 text-slate-400 text-xs font-black rounded-full uppercase tracking-wide">Archive — offers 2 Mar 2026</span>
+            <span className="px-3 py-1 bg-slate-100 text-slate-400 text-xs font-black rounded-full uppercase tracking-wide">Archive: offers 2 Mar 2026</span>
             <ChevronDown size={18} className={`text-slate-400 transition-transform duration-200 ml-auto ${show2026 ? 'rotate-180' : ''}`} />
           </button>
           <p className="text-slate-400 text-sm mb-5">Exams for this cycle took place in September–November 2025. Shown for reference only.</p>
@@ -743,7 +743,7 @@ function SchoolCard({ group }: { group: SchoolGroup }) {
           </div>
         </div>
 
-        {/* School name pills — max 3 shown */}
+        {/* School name pills, max 3 shown */}
         <div className="flex flex-wrap gap-1">
           {group.schools.slice(0, 3).map((s) => (
             <span key={s} className="px-2 py-0.5 bg-slate-50 border border-slate-100 text-slate-600 text-[11px] font-medium rounded-full">{s}</span>
@@ -754,7 +754,7 @@ function SchoolCard({ group }: { group: SchoolGroup }) {
         </div>
       </div>
 
-      {/* Dates — always visible */}
+      {/* Dates, always visible */}
       <div className="border-t border-slate-100 flex-1">
         <div className="divide-y divide-slate-50">
           {group.dates.map((d, i) => (

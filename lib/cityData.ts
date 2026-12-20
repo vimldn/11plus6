@@ -1,5 +1,5 @@
 // lib/cityData.ts
-// Unique 11+ context per city — used to differentiate tutor city pages.
+// Unique 11+ context per city, used to differentiate tutor city pages.
 // Entries distinguish school-specific admissions and entry stages.
 // grammarSchools is a legacy field name; lists may include clearly labelled independent schools.
 // Factual repair reviewed 7 October 2026; future-cycle formats require school confirmation.

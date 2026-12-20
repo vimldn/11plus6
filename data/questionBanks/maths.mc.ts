@@ -1,6 +1,6 @@
 import { Question } from '../../types';
 // ─────────────────────────────────────────────────────────────────────────────
-// MATHS — Multiple Choice  (500 questions, IDs math-mc-001 … math-mc-500)
+// MATHS, Multiple Choice  (500 questions, IDs math-mc-001 … math-mc-500)
 // Topics: Addition, Subtraction, Multiplication, Division, Fractions,
 //         Percentages, Decimals, Ratio, Proportion, Algebra, Area and Perimeter,
 //         Volume, Angles, Shapes, Symmetry, Number Sequences, Statistics,
@@ -271,7 +271,7 @@ export const mathsMC: Question[] = [
   { id: 'math-mc-219', text: 'Simplify 12a²b ÷ 4ab.', options: ['3a', '3ab', '3a²', '8ab'], correctAnswer: '3a', explanation: '12/4 × a²/a × b/b = 3a.', topic: 'Algebra', difficulty: 3 },
   { id: 'math-mc-220', text: 'A circle has area 49π cm². What is its radius?', options: ['7cm', '9cm', '14cm', '49cm'], correctAnswer: '7cm', explanation: 'πr² = 49π. r² = 49. r = 7.', topic: 'Area and Perimeter', difficulty: 3 },
 
-  // ── ADDITIONAL QUESTIONS (221–250) — mixed topics ───────────────────────────
+  // ── ADDITIONAL QUESTIONS (221–250), mixed topics ───────────────────────────
   { id: 'math-mc-221', text: 'What is 999 × 9?', options: ['8,981', '8,991', '9,001', '9,011'], correctAnswer: '8,991', explanation: '1000×9 − 9 = 8,991.', topic: 'Multiplication', difficulty: 2 },
   { id: 'math-mc-222', text: 'What is 5² + 4² − 3²?', options: ['30', '32', '34', '36'], correctAnswer: '32', explanation: '25 + 16 − 9 = 32.', topic: 'Powers', difficulty: 2 },
   { id: 'math-mc-223', text: 'A ladder 5m long rests on a wall. Foot is 3m from wall. How high does it reach?', options: ['2m', '3m', '4m', '5m'], correctAnswer: '4m', explanation: 'Pythagoras: 5²−3² = 25−9 = 16. √16 = 4m.', topic: 'Shapes', difficulty: 3 },
