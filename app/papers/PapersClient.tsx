@@ -544,7 +544,7 @@ function PapersPageInner() {
             </div>
             <h2 id="free-papers-by-subject" className="mt-7 scroll-mt-24 text-xl font-bold">General practice by subject</h2>
             <p className="mt-3 max-w-3xl leading-7 text-slate-700">
-              Twelve free printable papers, each with a separate worked-answers booklet. Browse all{' '}
+              Thirteen free printable papers, each with a separate worked-answers booklet. Browse all{' '}
               <Link className="font-semibold underline underline-offset-4" href="/papers/maths">11+ maths practice papers</Link> and{' '}
               <Link className="font-semibold underline underline-offset-4" href="/papers/english">11+ English practice papers</Link>, or start with the four starter sets below.
             </p>
@@ -570,7 +570,7 @@ function PapersPageInner() {
                   <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-emerald-900">
                     <a href={`/papers/${paper.id}-practice.pdf`} aria-label={`${paper.title} questions PDF`} className="underline underline-offset-4">Questions PDF</a>
                     <a href={`/papers/${paper.id}-worked-answers.pdf`} aria-label={`${paper.title} worked answers PDF`} className="underline underline-offset-4">Worked answers PDF</a>
-                    <Link href={`/papers/${paper.subject}`} className="underline underline-offset-4">Preview</Link>
+                    <Link href={paper.subject === 'verbal' ? '/subjects/verbal-reasoning' : `/papers/${paper.subject}`} className="underline underline-offset-4">{paper.subject === 'verbal' ? 'Learn the methods' : 'Preview'}</Link>
                   </div>
                 </li>
               ))}

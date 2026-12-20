@@ -87,4 +87,34 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
     description:
       'What a feeder school is, why most grammar schools do not have one, and what to check before choosing or moving primary school for an 11+ place.',
   },
+  'best-11-plus-practice-papers-and-past-papers': {
+    title: '11 Plus Past Papers: Free Official Sample Papers (2027)',
+    description:
+      'Where to find free official 11+ sample and familiarisation papers for GL, Kent, Buckinghamshire, CSSE and West Midlands tests, plus 12 free practice papers.',
+  },
+  'best-books-for-11-plus-preparation': {
+    title: 'Best 11 Plus Books for 2027: What to Buy for Each Need',
+    description:
+      'Which 11+ books to buy for learning topics, regular practice, the real test format and timed rehearsal, plus free alternatives to try before you spend.',
+  },
+  'kent-test-2027-guide': {
+    title: 'Kent Test 2027: Dates, Format and Pass Mark',
+    description:
+      'The Kent Test taken in September 2027: registration, the new Quest Assessments provider, test format, pass marks and a month-by-month preparation plan.',
+  },
+  'buckinghamshire-11-plus-guide-2027': {
+    title: 'Buckinghamshire 11 Plus 2027: Transfer Test Guide',
+    description:
+      'The Bucks Secondary Transfer Test for 2027: automatic registration, test dates, the 121 qualifying score, Selection Review and how to prepare.',
+  },
+  'csse-11-plus-essex-guide-2027': {
+    title: 'CSSE 11 Plus 2027: Essex Grammar School Test Guide',
+    description:
+      'The CSSE 11+ for Essex and Southend: the 10 schools, English and maths written papers, the 2028 writing change, dates and free familiarisation papers.',
+  },
+  'birmingham-west-midlands-11-plus-guide-2027': {
+    title: 'Birmingham 11 Plus 2027: West Midlands Test Guide',
+    description:
+      'The West Midlands Grammar Schools 11+ for 2027: one GL test for 19 grammar schools including all 8 in Birmingham, dates, content and preparation.',
+  },
 };

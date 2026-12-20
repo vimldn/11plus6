@@ -9,7 +9,7 @@ import { topicPapersFor, type TopicPaperSubject } from '@/lib/topicPapers';
 
 interface Props { params: Promise<{ subject: string }> }
 
-const PAGES: Record<TopicPaperSubject, { label: string; title: string; description: string; intro: string; starterId: 'maths' | 'english'; starterLabel: string }> = {
+const PAGES: Record<Exclude<TopicPaperSubject, 'verbal'>, { label: string; title: string; description: string; intro: string; starterId: 'maths' | 'english'; starterLabel: string }> = {
   maths: {
     label: 'Maths',
     title: 'Free 11+ Maths Practice Papers with Answers (PDF)',
@@ -28,7 +28,7 @@ const PAGES: Record<TopicPaperSubject, { label: string; title: string; descripti
   },
 };
 
-function isSubject(value: string): value is TopicPaperSubject {
+function isSubject(value: string): value is Exclude<TopicPaperSubject, 'verbal'> {
   return value === 'maths' || value === 'english';
 }
 

@@ -1,4 +1,5 @@
 import { BLOG_POSTS as archive, type BlockType } from './blogPosts';
+import { applyUpdates20261220 } from './updates20261220';
 
 export type { BlockType } from './blogPosts';
 
@@ -27,9 +28,9 @@ function cleanBlock(block: BlockType): BlockType {
   return block;
 }
 
-export const BLOG_POSTS = archive
+export const BLOG_POSTS = applyUpdates20261220(archive
   .filter(post => !retiredSlugs.has(post.slug))
-  .map(post => ({ ...post, content: post.content.map(cleanBlock) }));
+  .map(post => ({ ...post, content: post.content.map(cleanBlock) })));
 
 export function getPostBySlug(slug: string) {
   return BLOG_POSTS.find(post => post.slug === slug);

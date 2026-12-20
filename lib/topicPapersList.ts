@@ -1,7 +1,7 @@
 // Topic practice paper definitions. Kept free of blog imports so client pages can use it.
 // Questions are assembled in lib/topicPapers.ts and PDFs built by scripts/build-topic-papers.py.
 
-export type TopicPaperSubject = 'maths' | 'english';
+export type TopicPaperSubject = 'maths' | 'english' | 'verbal';
 
 export type TopicPaper = {
   id: string;
@@ -111,5 +111,13 @@ export const TOPIC_PAPERS: TopicPaper[] = [
       '11-plus-formal-informal-language', '11-plus-summarising-main-ideas', '11-plus-writers-purpose',
       '11-plus-fact-opinion',
     ],
+  },
+  {
+    id: 'verbal-reasoning-paper-2',
+    subject: 'verbal',
+    title: 'Verbal reasoning paper 2: codes, analogies, classifications and sequences',
+    scope: 'Six questions each on letter codes, word analogies, odd-one-out classifications and constant-step sequences, all multiple choice with four options.',
+    perSource: 6,
+    sources: ['codes', 'analogies', 'classifications', 'sequences'],
   },
 ];

@@ -6,11 +6,11 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: { absolute: 'Free 11+ Practice Papers with Answers (PDF Downloads)' },
-  description: '12 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
+  description: '13 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
   alternates: { canonical: '/papers' },
   openGraph: {
     title: 'Free 11+ Practice Papers with Answers (PDF Downloads)',
-    description: '12 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
+    description: '13 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
     url: '/papers',
     locale: 'en_GB',
     type: 'website',
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Free 11+ Practice Papers with Answers (PDF Downloads)',
-    description: '12 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
+    description: '13 free printable 11+ practice papers for maths, English, verbal and non-verbal reasoning, each with worked answers. Plus official sample paper links by school.',
   },
 };
 

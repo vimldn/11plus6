@@ -68,7 +68,8 @@ for paper in papers:
     b.heading(title);last=q['source']
    text=q['text']
    if answers:
-    parts=[f'{number}. {text}','Answer: '+q['answer']]+(['Why: '+q['explanation']] if q.get('explanation') else [])
+    opts=q.get('options') or []
+    parts=[f'{number}. {text}']+[f"   {'ABCD'[i]}) {o}" for i,o in enumerate(opts)]+['Answer: '+q['answer']]+(['Why: '+q['explanation']] if q.get('explanation') else [])
     total=18
     for part in parts:
      total+=Paragraph(html.escape(part),style).wrap(W-88,700)[1]+10
@@ -77,8 +78,15 @@ for paper in papers:
     for part in parts[1:]:b.p(part,gap=5)
     b.y-=12
    else:
+    opts=q.get('options') or []
     p=Paragraph(html.escape(f'{number}. {text}'),style);_,height=p.wrap(W-88,700)
-    if b.y-height-90<66:b.new()
-    b.p(f'{number}. {text}',gap=2);b.lines(3);b.y-=12
+    need=height+(len(opts)*20+40 if opts else 90)
+    if b.y-need<66:b.new()
+    b.p(f'{number}. {text}',gap=4)
+    if opts:
+     b.p('\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0'.join(f"{'ABCD'[i]}) {o}" for i,o in enumerate(opts)),gap=4)
+     b.p('Answer: ______',small,gap=14)
+    else:
+     b.lines(3);b.y-=12
   b.save()
  print('built',paper['id'],len(qs))

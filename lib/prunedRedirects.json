@@ -1,1 +1,4 @@
-[]
+[
+  { "source": "/blog/what-is-a-good-11-plus-score-or-pass-mark", "destination": "/blog/how-is-the-11-plus-scored-and-marked", "permanent": true },
+  { "source": "/blog/standardised-scores-in-the-11-plus-what-do-they-mean", "destination": "/blog/how-is-the-11-plus-scored-and-marked", "permanent": true }
+]

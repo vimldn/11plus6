@@ -1,4 +1,5 @@
 import { BLOG_POSTS } from './publicBlogPosts';
+import { verbalPool, type VerbalTopic } from '../data/verbalPractice';
 import { TOPIC_PAPERS, type TopicPaper, type TopicPaperSubject } from './topicPapersList';
 
 export { TOPIC_PAPERS, type TopicPaper, type TopicPaperSubject };
@@ -14,7 +15,41 @@ export type TopicPaperQuestion = {
   explanation?: string;
   source: string;
   sourceTitle: string;
+  options?: string[];
 };
+
+// Verbal reasoning questions come from the checked pools used by the online practice.
+// The starter paper uses a fixed selection, so those IDs are skipped here.
+const VERBAL_STARTER_IDS = new Set([
+  'vrchecked-code-HEN-2', 'vrchecked-code-JAR--1', 'vrchecked-code-ZIP-3',
+  'vrchecked-analogy-1', 'vrchecked-analogy-3', 'vrchecked-analogy-4',
+  'vrchecked-classification-1', 'vrchecked-classification-2', 'vrchecked-classification-3',
+  'vrchecked-number-7-3', 'vrchecked-number-18-4', 'vrchecked-letter-0-2',
+]);
+const VERBAL_TITLES: Record<VerbalTopic, string> = { codes: 'Letter codes', analogies: 'Word analogies', classifications: 'Word classifications', sequences: 'Constant-step sequences' };
+
+// Small deterministic generator so the paper and its PDF stay the same between builds.
+function seeded(seed: number) {
+  return () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+}
+
+function verbalQuestions(paper: TopicPaper): TopicPaperQuestion[] {
+  const random = seeded(20261220);
+  const out: TopicPaperQuestion[] = [];
+  for (const topic of paper.sources as VerbalTopic[]) {
+    const pool = verbalPool(topic).filter((q) => !VERBAL_STARTER_IDS.has(q.id));
+    // Spread the picks across the pool rather than taking neighbouring variants.
+    const step = Math.max(1, Math.floor(pool.length / paper.perSource));
+    const picks = Array.from({ length: Math.min(paper.perSource, pool.length) }, (_, i) => pool[(i * step + (topic === 'sequences' && i % 2 ? Math.floor(pool.length / 2) : 0)) % pool.length]);
+    for (const q of picks) {
+      const options = [...q.options];
+      for (let i = options.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [options[i], options[j]] = [options[j], options[i]]; }
+      const letter = 'ABCD'[options.indexOf(q.correctAnswer)];
+      out.push({ text: q.text, options, answer: `${letter}) ${q.correctAnswer}`, explanation: q.explanation, source: topic, sourceTitle: VERBAL_TITLES[topic] });
+    }
+  }
+  return out;
+}
 
 // Questions that point at a passage, table or diagram elsewhere in the guide cannot stand alone.
 const NEEDS_CONTEXT = /\b(passage|extract|above|below|the table|this table|the chart|the diagram|the poem|the paragraph|the text|the story|the opening|the sentence pair|these lines)\b/i;
@@ -44,6 +79,7 @@ function clean(text: string) {
 }
 
 export function topicPaperQuestions(paper: TopicPaper): TopicPaperQuestion[] {
+  if (paper.subject === 'verbal') return verbalQuestions(paper);
   const questions: TopicPaperQuestion[] = [];
   for (const slug of paper.sources) {
     const post = BLOG_POSTS.find((p) => p.slug === slug);
@@ -63,6 +99,6 @@ export function topicPaperQuestions(paper: TopicPaper): TopicPaperQuestion[] {
   return questions;
 }
 
-export function topicPapersFor(subject: TopicPaperSubject) {
+export function topicPapersFor(subject: Exclude<TopicPaperSubject, 'verbal'>) {
   return TOPIC_PAPERS.filter((p) => p.subject === subject).map((p) => ({ ...p, questions: topicPaperQuestions(p) }));
 }
