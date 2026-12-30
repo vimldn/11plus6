@@ -5,7 +5,7 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { BookOpen, ChevronRight } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'GL vs CEM: 11 Plus Exam Providers for 2027',
+  title: { absolute: 'GL vs CEM, FSCE and Quest: 11 Plus Test Providers 2027' },
   description: 'Preparing for an 11 Plus exam in 2027? Compare GL, Cambridge Select Insight, FSCE and other formats, with official school sources and clear exam-year guidance.',
   alternates: { canonical: '/guides/gl-vs-cem' },
 };
@@ -29,7 +29,7 @@ export default function GlVsCemPage() {
           <p className="inline-flex items-center gap-2 text-indigo-700 font-bold mb-5"><BookOpen size={18} /> 11 Plus preparation guide</p>
           <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight mb-5">GL vs CEM: which 11 Plus format matters for 2027?</h1>
           <p className="text-lg text-slate-600 leading-relaxed">Start with your target school and the year your child will sit the exam. A GL-versus-CEM label on a practice book does not establish the test your child will take. FSCE, Quest and school or consortium tests also matter.</p>
-          <p className="text-sm text-slate-500 mt-5">Sources checked: 7 October 2026. Focus: exams taken in 2027.</p>
+          <p className="text-sm text-slate-500 mt-5">Sources checked: 7 October 2026, FSCE and Quest updated 30 December 2026. Focus: exams taken in 2027.</p>
         </div>
       </section>
       <article className="max-w-4xl mx-auto px-4 py-12 space-y-12 text-slate-700 leading-relaxed">
@@ -47,12 +47,16 @@ export default function GlVsCemPage() {
               <tbody>{[
                 ['GL Assessment', 'Offers English, maths, verbal reasoning and non-verbal reasoning materials; schools select the assessed areas.', 'Read the local specification and the relevant official familiarisation materials.'],
                 ['Cambridge Select Insight / CEM references', 'The current Cambridge entrance-assessment page describes digital tests of verbal, numerical and non-verbal ability.', 'Confirm the exact product with the school; older CEM-style books are not proof of the current format.'],
-                ['FSCE', 'School-specific admissions information is essential. Trafford has announced FSCE for its September 2027 test.', 'Use the target school’s current guide, including its stated curriculum scope.'],
-                ['Quest Assessments', 'Slough has announced Quest for its September 2027 examination.', 'Read the consortium’s 2028-entry information rather than its 2027-entry page.'],
+                ['FSCE', 'School-specific admissions information is essential. Gloucestershire, Trafford and three Shropshire and Wolverhampton schools start using it in 2027.', 'Use the target school’s current guide, including its stated curriculum scope.'],
+                ['Quest Assessments', 'Kent, Slough and Dorset start using it in 2027. Wirral and Bexley already do.', 'Read the consortium’s 2028-entry information rather than its 2027-entry page.'],
                 ['School or consortium tests', 'The SET and other locally specified assessments have their own arrangements.', 'Check each stage separately, including written responses where required.'],
               ].map(([name, distinction, next]) => <tr key={name} className="border-b border-slate-200"><th scope="row" className="text-left p-4 font-bold">{name}</th><td className="p-4">{distinction}</td><td className="p-4">{next}</td></tr>)}</tbody>
             </table>
           </div>
+        </section>
+        <section>
+          <h2 className="text-2xl font-black text-slate-900 mb-4">Is your area changing provider in 2027?</h2>
+          <p>Several are. Read our <Link className="text-indigo-700 underline" href="/blog/fsce-11-plus-guide-2027">FSCE 11 Plus guide</Link> and <Link className="text-indigo-700 underline" href="/blog/quest-11-plus-guide-2027">Quest 11 Plus guide</Link> for the schools and subjects, and check <Link className="text-indigo-700 underline" href="/blog/11-plus-tests-moving-to-july-2027">which tests are moving to July</Link>.</p>
         </section>
         <section>
           <h2 className="text-2xl font-black text-slate-900 mb-4">GL Assessment: prepare for the subjects your school uses</h2>

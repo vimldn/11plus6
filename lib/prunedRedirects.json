@@ -1,4 +1,7 @@
 [
-  { "source": "/blog/what-is-a-good-11-plus-score-or-pass-mark", "destination": "/blog/how-is-the-11-plus-scored-and-marked", "permanent": true },
-  { "source": "/blog/standardised-scores-in-the-11-plus-what-do-they-mean", "destination": "/blog/how-is-the-11-plus-scored-and-marked", "permanent": true }
+  {"source": "/blog/what-is-a-good-11-plus-score-or-pass-mark", "destination": "/blog/how-is-the-11-plus-scored-and-marked", "permanent": true},
+  {"source": "/blog/standardised-scores-in-the-11-plus-what-do-they-mean", "destination": "/blog/how-is-the-11-plus-scored-and-marked", "permanent": true},
+  {"source": "/blog/how-do-i-register-my-child-for-the-grammar-school-entry-test", "destination": "/blog/how-to-register-my-child-for-the-11-plus", "permanent": true},
+  {"source": "/blog/how-to-choose-the-right-grammar-school-after-the-11-plus", "destination": "/blog/how-do-i-choose-between-several-grammar-schools", "permanent": true},
+  {"source": "/blog/gl-vs-cem-11-plus-what-is-the-difference", "destination": "/guides/gl-vs-cem", "permanent": true}
 ]

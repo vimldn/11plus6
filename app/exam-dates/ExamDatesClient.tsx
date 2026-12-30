@@ -493,13 +493,20 @@ const REGIONS = ['All', 'London', 'Manchester', 'Birmingham', 'Reading', 'Essex'
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
 const TESTS_2027 = [
+  { name: 'Gloucestershire (seven schools)', href: '/blog/gloucestershire-11-plus-guide-2027', registration: '8 February to 19 March 2027, noon to noon', test: '3 July 2027', note: 'In Year 5. New FSCE papers' },
+  { name: 'Reading School', href: '/schools/reading-school', registration: 'Mid-March to 16 May 2027', test: '15 July 2027 (catchment and boarding)', note: 'Special needs 16 July. Outside catchment online, 24 September' },
   { name: 'Sutton schools (SET)', href: '/schools/sutton-grammar', registration: '1 May to 31 July 2027', test: '14 September 2027 (expected)', note: 'Boys’ second stage expected 2 October 2027' },
   { name: 'St Olave’s', href: '/schools/st-olaves', registration: '7 June, 9am, to 28 June 2027, midday', test: '17 September 2027', note: 'Second stage 12 November 2027' },
   { name: 'Tiffin School', href: '/schools/tiffin', registration: 'To be confirmed', test: 'To be confirmed', note: 'Results mid-October, second stage mid-November 2027' },
   { name: 'Kent Test', href: '/blog/kent-test-2027-guide', registration: 'To be confirmed. Last cycle: 1 June to 1 July', test: 'September 2027', note: 'Test date due to be announced in March. New provider: Quest' },
   { name: 'Buckinghamshire', href: '/blog/buckinghamshire-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'Children at Buckinghamshire state primaries are entered automatically' },
   { name: 'CSSE (Essex and Southend)', href: '/blog/csse-11-plus-essex-guide-2027', registration: 'Opens May 2027', test: 'September 2027, to be confirmed', note: 'Full dates due by Easter 2027' },
-  { name: 'Birmingham and West Midlands', href: '/blog/birmingham-west-midlands-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'One GL test for 19 schools' },
+  { name: 'Birmingham and West Midlands', href: '/blog/birmingham-west-midlands-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'Shared GL test. Three schools leave it this year' },
+  { name: 'Shropshire and Wolverhampton (three schools)', href: '/blog/fsce-11-plus-guide-2027', registration: 'To be confirmed', test: 'September 2027', note: 'New FSCE test, separate from Birmingham' },
+  { name: 'Slough consortium', href: '/blog/quest-11-plus-guide-2027', registration: 'Opens May 2027', test: 'September 2027', note: 'New provider: Quest. Results mid-October' },
+  { name: 'Dorset consortium', href: '/blog/quest-11-plus-guide-2027', registration: 'Opens April 2027', test: 'September 2027', note: 'New provider: Quest. No non-verbal reasoning' },
+  { name: 'The Latymer School', href: '/schools/latymer', registration: 'March to June 2027, days to be confirmed', test: 'September 2027', note: 'Move to Quest proposed. Decision due by 28 February' },
+  { name: 'Wandsworth Year 6 Test', href: '/blog/wandsworth-test-guide-2027', registration: 'To be confirmed. Last cycle closed 3 September', test: 'To be confirmed, likely late September', note: 'Four schools, verbal and non-verbal reasoning' },
   { name: 'Trafford (five schools)', href: '/schools/altrincham-girls', registration: 'To be confirmed', test: 'September 2027', note: 'New FSCE papers, no reasoning tests' },
   { name: 'Westminster Under School', href: '/schools/westminster', registration: 'Open until 30 September 2027', test: 'ISEB November 2027, papers January 2028', note: 'Interviews February 2028' },
   { name: 'St Paul’s (Prep, 11+)', href: '/schools/st-pauls', registration: 'ISEB registration from July 2027', test: 'ISEB in Year 6, then December papers', note: 'Interviews follow a few weeks later' },

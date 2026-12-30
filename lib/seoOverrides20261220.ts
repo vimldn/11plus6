@@ -115,6 +115,6 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
   'birmingham-west-midlands-11-plus-guide-2027': {
     title: 'Birmingham 11 Plus 2027: West Midlands Test Guide',
     description:
-      'The West Midlands Grammar Schools 11+ for 2027: one GL test for 19 grammar schools including all 8 in Birmingham, dates, content and preparation.',
+      'The West Midlands Grammar Schools 11+ for 2027: the shared GL test for all 8 Birmingham grammars, the three schools leaving it, dates and preparation.',
   },
 };

@@ -21,7 +21,7 @@ const TITLES: Record<string, string> = {
   'what-exams-do-grammar-schools-use-gl-cem-schools-own': 'Which 11 Plus Exam Do Grammar Schools Use? (2027)',
   'how-competitive-are-grammar-school-places': 'How Competitive Are Grammar School Places?',
   'what-are-the-grammar-school-admission-criteria': 'Grammar School Admission Criteria Explained',
-  'how-do-i-register-my-child-for-the-grammar-school-entry-test': 'How to Register for a Grammar School Entry Test',
+
   'how-do-grammar-school-appeals-work': 'How Do Grammar School Appeals Work?',
   'what-is-the-catchment-or-priority-area-map-for-my-local-grammar-schools': 'Grammar School Catchment Areas: How to Find Your Map',
   'how-much-homework-do-grammar-school-students-get': 'How Much Homework Do Grammar School Pupils Get?',
