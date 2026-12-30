@@ -1,3 +1,4 @@
+import { SCHOOL_GUIDES_C } from './schoolGuides20261230c';
 import { SCHOOL_GUIDES_B } from './schoolGuides20261230b';
 
 // School guides rebuilt from the schools' own admissions pages on 30 December 2026.
@@ -375,6 +376,6 @@ const GUIDES_A: Record<string, SchoolGuide> = {
 // Guides that still repeat the same general wording. They stay live for visitors but are
 // kept out of search until they carry checked details of their own. To bring one back,
 // add it to SCHOOL_GUIDES and delete it here.
-export const SCHOOL_GUIDES: Record<string, SchoolGuide> = { ...GUIDES_A, ...SCHOOL_GUIDES_B };
+export const SCHOOL_GUIDES: Record<string, SchoolGuide> = { ...GUIDES_A, ...SCHOOL_GUIDES_B, ...SCHOOL_GUIDES_C };
 
-export const UNVERIFIED_SCHOOL_GUIDES = new Set(['oxford-high', 'brighton-college', 'lady-eleanor-holles']);
+export const UNVERIFIED_SCHOOL_GUIDES = new Set<string>();
