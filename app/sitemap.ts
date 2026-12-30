@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { MOCKS } from '@/lib/mocks';
 import { SCHOOL_GUIDES, UNVERIFIED_SCHOOL_GUIDES } from '@/data/schoolGuides20261230';
 import { SUBJECTS } from '@/lib/siteData';
 import catalog from '@/data/schools.catalog.json';
@@ -52,6 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url('/compare',        0.7, 'monthly'),
     url('/guides/gl-vs-cem', 0.7, 'monthly'),
     url('/privacy',        0.3, 'yearly'),
+    ...MOCKS.map((m) => url(`/mock-exams/${m.slug}`, 0.9, 'monthly', '2026-12-30')),
     url('/terms',          0.3, 'yearly'),
   ];
 

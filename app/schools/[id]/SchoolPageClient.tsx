@@ -116,6 +116,12 @@ const SCHOOL_PAPER_PAGES: Record<string, { text: string; label: string; href: st
   'pates-grammar': { text: 'The test is new for 2027, so there are no past papers. Start with the free official familiarisation booklets.', label: 'Our FSCE guide with the official booklets', href: '/blog/fsce-11-plus-guide-2027' },
 };
 
+// Schools whose test matches one of our full mocks.
+const SCHOOL_MOCKS: Record<string, [string, string]> = {
+  wilsons: ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'], 'sutton-grammar': ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'], nonsuch: ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'], 'wallington-girls': ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'],
+  'reading-school': ['/mock-exams/fsce', 'Take the free FSCE-style mock'], 'pates-grammar': ['/mock-exams/fsce', 'Take the free FSCE-style mock'], 'altrincham-girls': ['/mock-exams/fsce', 'Take the free FSCE-style mock'],
+};
+
 // The next few checked guides of the same type, so every guide gets links and none point at held-back pages.
 function relatedSchools(id: string, category: string) {
   const pool = SCHOOLS.filter(s => s.category === category && !UNVERIFIED_SCHOOL_GUIDES.has(s.id));
@@ -179,7 +185,7 @@ export default function SchoolPageClient({ params }: { params: { id: string } })
         <h3 className="mt-5 text-sm font-bold">Original 11 Plus Exam Papers practice</h3>
         <div className="mt-2 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">
           <Link className="underline underline-offset-4" href="/papers#free-papers-by-subject">Our free question and worked answer PDFs</Link>
-          <Link className="underline underline-offset-4" href="/mock-exams">Start a free online mock</Link>
+          {SCHOOL_MOCKS[school.id] ? <Link className="underline underline-offset-4" href={SCHOOL_MOCKS[school.id][0]}>{SCHOOL_MOCKS[school.id][1]}</Link> : <Link className="underline underline-offset-4" href="/mock-exams">Start a free online mock</Link>}
         </div>
       </div>
     </section>

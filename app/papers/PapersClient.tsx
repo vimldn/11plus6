@@ -451,6 +451,19 @@ function PapersPageInner() {
                 );
               })}
             </ul>
+            <h3 className="mt-7 text-lg font-bold">Full mock papers by area</h3>
+            <ul aria-label="Download free full mock papers" className="mt-4 grid max-w-4xl gap-3 sm:grid-cols-2">
+              {[['kent-test', 'Kent Test mock', '95 questions'], ['sutton-set', 'Sutton SET mock', '70 questions'], ['fsce', 'FSCE mock', '68 questions']].map(([slug, title, n]) => (
+                <li key={slug} className="rounded-xl border border-slate-200 bg-white p-4">
+                  <p className="font-bold text-slate-900">{title}<span className="ml-2 text-sm font-normal text-slate-600">· {n}</span></p>
+                  <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-emerald-900">
+                    <a href={`/papers/mock-${slug}-paper.pdf`} aria-label={`${title} questions PDF`} className="underline underline-offset-4">Questions PDF</a>
+                    <a href={`/papers/mock-${slug}-answers.pdf`} aria-label={`${title} worked answers PDF`} className="underline underline-offset-4">Worked answers PDF</a>
+                    <Link href={`/mock-exams/${slug}`} className="underline underline-offset-4">Take it online</Link>
+                  </div>
+                </li>
+              ))}
+            </ul>
             <h3 className="mt-7 text-lg font-bold">11 Plus papers by topic</h3>
             <ul aria-label="Download free 11+ topic papers" className="mt-4 grid max-w-4xl gap-3 sm:grid-cols-2">
               {TOPIC_PAPERS.map(paper => (

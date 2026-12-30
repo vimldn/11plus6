@@ -58,9 +58,21 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic, isSchoolMode }:
               <Link href="/papers" className="underline underline-offset-4">Print papers and answers</Link>
             </nav>
             <p className="mt-4 text-sm text-slate-700"><Link className="font-semibold underline underline-offset-4" href="/blog/how-many-hours-a-week-should-my-child-study-for-11-plus">How much preparation is too much? Include review time in a manageable plan.</Link></p>
-            <p className="mt-4 text-sm text-slate-600">These short sets cover selected skills. They are not full replicas of a school’s entrance exam.</p>
+            <p className="mt-4 text-sm text-slate-600">These are short sets on selected skills. For a longer run, see the full mocks for Kent, Sutton and FSCE below.</p>
             <p className="mt-4 text-sm text-slate-700"><a className="font-semibold underline underline-offset-4" href="/blog/11-plus-time-management-strategies-in-the-exam">Questions or time limit? Review what is holding up the attempt.</a></p>
           </div>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-6 py-12" aria-labelledby="full-mocks-title">
+          <h2 id="full-mocks-title" className="text-3xl font-bold">Full mocks for your area</h2>
+          <p className="mt-3 max-w-2xl leading-7 text-slate-700">Each one follows the shape of the real test, with a clock for every part, worked answers and a version to print.</p>
+          <ul className="mt-6 grid gap-4 md:grid-cols-3">
+            {[
+              { href: '/mock-exams/kent-test', title: 'Kent Test mock', text: '95 questions. English, maths, verbal and non-verbal reasoning.' },
+              { href: '/mock-exams/sutton-set', title: 'Sutton SET mock', text: '70 questions. English and maths, for all five Sutton grammar schools.' },
+              { href: '/mock-exams/fsce', title: 'FSCE mock', text: '68 questions. For Gloucestershire, Trafford, Shropshire and Wolverhampton.' },
+            ].map(m => <li key={m.href}><Link href={m.href} className="flex h-full flex-col rounded-xl border border-emerald-900 bg-white p-5 hover:bg-emerald-50"><span className="text-xl font-bold text-emerald-950">{m.title}</span><span className="mt-2 leading-6 text-slate-700">{m.text}</span></Link></li>)}
+          </ul>
         </section>
 
         <section id="configure-practice" className="mock-workbench scroll-mt-24 bg-stone-50 px-6 py-12" aria-labelledby="configure-title">

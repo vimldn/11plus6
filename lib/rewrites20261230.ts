@@ -468,6 +468,21 @@ const LOCAL: [string, string][] = [
   ['If Bexley is on your list, check the council’s page in February.', 'If Bexley is on your list, see our [Bexley guide](/blog/bexley-11-plus-guide-2027) and check the council’s page in February.'],
   ['Slough: Herschel, Langley, St Bernard’s Catholic and Upton Court.', 'Slough ([our guide](/blog/slough-11-plus-guide-2027)): Herschel, Langley, St Bernard’s Catholic and Upton Court.'],
 ];
+// Full mocks, linked straight after the opening paragraph of the guides they fit.
+const KENT_LINK = 'Ready to see how it feels? Take our free [full Kent Test mock](/mock-exams/kent-test), with 95 questions and worked answers.';
+const SUTTON_LINK = 'Ready to try one? Take our free [full Sutton SET mock](/mock-exams/sutton-set), with two 45-minute papers and worked answers.';
+const FSCE_LINK = 'Ready to try one? Take our free [FSCE-style mock](/mock-exams/fsce), with English, maths and other school subjects.';
+const MOCK_LINKS: Record<string, string> = {
+  'kent-test-2027-guide': KENT_LINK, 'quest-11-plus-guide-2027': KENT_LINK, 'sutton-grammar-schools-set-guide-2027': SUTTON_LINK, 'best-grammar-schools-in-london': 'Trying for a Sutton school? Take our free [full Sutton SET mock](/mock-exams/sutton-set).',
+  'fsce-11-plus-guide-2027': FSCE_LINK, 'trafford-11-plus-guide-2027': FSCE_LINK, 'gloucestershire-11-plus-guide-2027': FSCE_LINK, '11-plus-tests-moving-to-july-2027': FSCE_LINK,
+  'how-many-11-plus-mock-exams-should-my-child-sit': 'We have free full mocks for the [Kent Test](/mock-exams/kent-test), [Sutton SET](/mock-exams/sutton-set) and [FSCE](/mock-exams/fsce).',
+  'best-11-plus-practice-papers-and-past-papers': 'We have free full mocks for the [Kent Test](/mock-exams/kent-test), [Sutton SET](/mock-exams/sutton-set) and [FSCE](/mock-exams/fsce), online or to print.',
+};
+function addMock(slug: string, content: BlockType[]): BlockType[] {
+  const text = MOCK_LINKS[slug]; if (!text) return content;
+  const at = content.findIndex((b) => b.type === 'p') + 1;
+  return [...content.slice(0, at), { type: 'p', text }, ...content.slice(at)];
+}
 function linkLocal(content: BlockType[]): BlockType[] {
   let json = JSON.stringify(content);
   for (const [from, to] of LOCAL) json = json.split(from).join(to);
@@ -484,6 +499,6 @@ export function applyRewrites(posts: BlogPost[]): BlogPost[] {
     const r = REWRITES[post.slug] ?? REWRITES_B[post.slug] ?? REWRITES_C[post.slug];
     const title = r?.title ?? SHORT_TITLES[post.slug];
     const desc = r?.desc ?? LONGER_DESCS[post.slug];
-    return { ...post, ...r, ...(title ? { title } : {}), ...(desc ? { desc } : {}), ...(r ? { updatedAt: '2026-12-30', readTime: readingTime(r.content ?? post.content) } : {}), content: linkLocal(r?.content ?? post.content) };
+    return { ...post, ...r, ...(title ? { title } : {}), ...(desc ? { desc } : {}), ...(r ? { updatedAt: '2026-12-30', readTime: readingTime(r.content ?? post.content) } : {}), content: addMock(post.slug, linkLocal(r?.content ?? post.content)) };
   });
 }
