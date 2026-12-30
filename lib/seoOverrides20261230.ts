@@ -3,19 +3,7 @@ import type { SeoOverride } from './seoOverrides20261220';
 // Shorter search titles for posts whose own titles ran past 60 characters.
 // Posts already on page one keep their wording and only lose the site-name suffix.
 const TITLES: Record<string, string> = {
-  '11-plus-ie-ei-spelling': 'Ie or Ei? The Spelling Rule and Its Exceptions (11+)',
-  '11-plus-doubling-consonants': 'Doubling Consonants Before Suffixes: 11+ Spelling Rule',
-  '11-plus-word-classes-context': '11+ Word Classes in Context: Examples and Practice',
-  '11-plus-persuasive-paragraphs': '11+ Persuasive Writing: How to Build a Paragraph',
-  '11-plus-algebra-basics': '11+ Algebra Basics: Equations and Worked Answers',
-  '11-plus-fractions-decimals-percentages-conversions': '11+ Fractions, Decimals and Percentages: Conversions',
-  'do-independent-schools-use-the-11-plus': 'Do Independent Schools Use the 11 Plus?',
-  'what-level-of-ks2-is-needed-for-the-11-plus': 'What KS2 Level Is Needed for the 11 Plus?',
-  'common-11-plus-maths-mistakes-to-avoid': 'Common 11 Plus Maths Mistakes and How to Fix Them',
-  'how-competitive-are-grammar-school-places': 'How Competitive Are Grammar School Places?',
-  'what-are-the-grammar-school-admission-criteria': 'Grammar School Admission Criteria Explained',
 
-  'what-questions-should-i-ask-on-a-grammar-school-open-day': 'Grammar School Open Day: Questions to Ask',
 };
 
 export const SEO_OVERRIDES_20261230: Record<string, Partial<SeoOverride>> = {
