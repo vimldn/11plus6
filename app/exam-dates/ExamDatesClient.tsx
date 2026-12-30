@@ -297,6 +297,7 @@ const GROUPS_2027_ENTRY: SchoolGroup[] = [
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
 const TESTS_2027 = [
+  { name: 'Lincolnshire (14 schools)', href: '/blog/lincolnshire-11-plus-guide-2027', registration: '6 January to 31 March 2027', test: 'September 2027, to be confirmed', note: 'Two reasoning tests, a week apart. Caistor runs its own' },
   { name: 'Gloucestershire (seven schools)', href: '/blog/gloucestershire-11-plus-guide-2027', registration: '8 February to 19 March 2027, noon to noon', test: '3 July 2027', note: 'In Year 5. New FSCE papers' },
   { name: 'Reading School', href: '/schools/reading-school', registration: 'Mid-March to 16 May 2027', test: '15 July 2027 (catchment and boarding)', note: 'Special needs 16 July. Outside catchment online, 24 September' },
   { name: 'Sutton schools (SET)', href: '/schools/sutton-grammar', registration: '1 May to 31 July 2027', test: '14 September 2027 (expected)', note: 'Boys’ second stage expected 2 October 2027' },
@@ -306,6 +307,12 @@ const TESTS_2027 = [
   { name: 'Buckinghamshire', href: '/blog/buckinghamshire-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'Children at Buckinghamshire state primaries are entered automatically' },
   { name: 'CSSE (Essex and Southend)', href: '/blog/csse-11-plus-essex-guide-2027', registration: 'Opens May 2027', test: 'September 2027, to be confirmed', note: 'Full dates due by Easter 2027' },
   { name: 'Birmingham and West Midlands', href: '/blog/birmingham-west-midlands-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'Shared GL test. Three schools leave it this year' },
+  { name: 'Warwickshire (six schools)', href: '/blog/warwickshire-11-plus-guide-2027', registration: '7 May to 30 June 2027', test: 'September 2027, to be confirmed', note: 'Shares the Birmingham test' },
+  { name: 'Medway Test', href: '/blog/medway-test-guide-2027', registration: 'To be confirmed. Last cycle: 18 May to 12 June', test: 'September 2027', note: 'Separate from the Kent Test' },
+  { name: 'Wirral (four schools)', href: '/blog/wirral-11-plus-guide-2027', registration: '1 to 31 May 2027', test: 'September 2027, to be confirmed', note: 'Quest papers. Two Catholic schools test separately' },
+  { name: 'Redbridge (Ilford and Woodford)', href: '/blog/redbridge-11-plus-guide-2027', registration: 'To be confirmed. Last cycle: 1 May to 15 June', test: 'September 2027, to be confirmed', note: 'GL papers. Catchment comes before score' },
+  { name: 'Lancashire (four schools)', href: '/blog/lancashire-11-plus-guide-2027', registration: 'To be confirmed. Last cycle: April or June to early September', test: 'Late September 2027, to be confirmed', note: 'Each school has its own form' },
+  { name: 'Yorkshire (six schools)', href: '/blog/yorkshire-11-plus-guide-2027', registration: 'To be confirmed. Last cycle closed between 22 June and 31 August', test: 'September 2027, to be confirmed', note: 'Five separate tests' },
   { name: 'Shropshire and Wolverhampton (three schools)', href: '/blog/fsce-11-plus-guide-2027', registration: 'To be confirmed', test: 'September 2027', note: 'New FSCE test, separate from Birmingham' },
   { name: 'Slough consortium', href: '/blog/quest-11-plus-guide-2027', registration: 'Opens May 2027', test: 'September 2027', note: 'New provider: Quest. Results mid-October' },
   { name: 'Dorset consortium', href: '/blog/quest-11-plus-guide-2027', registration: 'Opens April 2027', test: 'September 2027', note: 'New provider: Quest. No non-verbal reasoning' },
@@ -322,14 +329,14 @@ const EXTRA_NOTES: { id: string; title: string; body: React.ReactNode }[] = [
   { id: 'csse-2027-tests', title: 'Essex and Southend (CSSE)', body: <>Registration opens in May 2027. The <a className="underline" href="https://csse.org.uk/">consortium</a> says full dates will be out by Easter 2027.</> },
   { id: 'latymer-2027-tests', title: 'The Latymer School', body: <>The school has proposed a new Quest test in maths and English. It will decide by 28 February 2027. Its open afternoon is on 29 April 2027. <a className="underline" href="https://www.latymer.co.uk/2028admissionsyear7">School consultation</a></> },
   { id: 'newstead-2027-tests', title: 'Newstead Wood', body: <>Registration opens in the summer term and the test is in September. Exact days are not out yet. The Year 7 open morning is on 26 June 2027. <a className="underline" href="https://www.newsteadwood.co.uk/admissions/open-events">School open events</a></> },
-  { id: 'redbridge-2027-tests', title: 'Redbridge (Ilford and Woodford)', body: <>Dates for 2027 are not out yet. Last cycle, registration ran from 1 May to 15 June and the test was on 18 September. <a className="underline" href="https://www.redbridge.gov.uk/schools/school-admissions/redbridge-11-plus/">Council page</a></> },
+  { id: 'redbridge-2027-tests', title: 'Redbridge (Ilford and Woodford)', body: <>Dates for 2027 are not out yet. Last cycle, registration ran from 1 May to 15 June and the test was on 18 September. See our <Link className="underline" href="/blog/redbridge-11-plus-guide-2027">Redbridge guide</Link>. <a className="underline" href="https://www.redbridge.gov.uk/schools/school-admissions/redbridge-11-plus/">Council page</a></> },
   { id: 'tests-in-2027', title: 'Tiffin School and Tiffin Girls’', body: <>These are two schools with two registrations. Tiffin School lists Stage 2 for mid-November 2027. Tiffin Girls’ has not published its 2027 dates yet. See our <Link className="underline" href="/schools/tiffin">Tiffin</Link> and <Link className="underline" href="/schools/tiffin-girls">Tiffin Girls’</Link> guides.</> },
 ];
 
 const FAQS: [string, string][] = [
   ['When is the 11 Plus in 2027?', 'Most grammar schools test in September 2027. Gloucestershire tests on 3 July and Reading School on 15 July. Some schools with a second stage finish in October or November.'],
   ['What year is my child in when they take it?', 'Usually the first weeks of Year 6. For a July test, they are still in Year 5. A child in Year 5 now will sit the 2027 tests and start Year 7 in September 2028.'],
-  ['When do I register for the 11 Plus?', 'For most areas, between April and July 2027. Gloucestershire opens on 8 February and closes on 19 March 2027, which is much earlier than the rest.'],
+  ['When do I register for the 11 Plus?', 'For most areas, between April and July 2027. Two are much earlier. Lincolnshire runs from 6 January to 31 March, and Gloucestershire from 8 February to 19 March.'],
   ['When do 11 Plus results come out?', 'For September tests, usually by mid-October. That gives you about two weeks before the council form is due on 31 October.'],
   ['What happens if I miss the registration deadline?', 'Contact the school or council the same day. Some run a late test, often for families who have just moved. Late applicants may only be considered after everyone else.'],
 ];
@@ -346,7 +353,7 @@ export default function ExamDatesClient() {
             </div>
             <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight mb-4">11 Plus exam dates 2027</h1>
             <p className="text-lg text-slate-700 max-w-2xl leading-relaxed">
-              Most 11 Plus tests are in September 2027, and most registration opens between April and June. Gloucestershire is first: it closes on 19 March and tests on 3 July. These dates are for children in Year 5 now, who start Year 7 in September 2028.
+              Most 11 Plus tests are in September 2027, and most registration opens between April and June. Lincolnshire is the first to open, on 6 January, and Gloucestershire is the first to test, on 3 July. These dates are for children in Year 5 now, who start Year 7 in September 2028.
             </p>
             <p className="mt-4 text-slate-700">Find your area below, then start with our <Link className="font-semibold underline underline-offset-4" href="/papers">free 11 Plus practice papers</Link> or check <Link className="font-semibold underline underline-offset-4" href="/blog/how-different-are-11-plus-exams-by-region">which test your area uses</Link>.</p>
           </div>
@@ -369,7 +376,7 @@ export default function ExamDatesClient() {
           <h2 id="year-planner" className="text-2xl font-bold">Your 11 Plus year, month by month</h2>
           <ol className="mt-5 max-w-3xl space-y-3 leading-relaxed">
             {[
-              ['January to March 2027', 'Choose schools and check their distance rules. Gloucestershire registration runs from 8 February to 19 March.'],
+              ['January to March 2027', 'Choose schools and check their distance rules. Lincolnshire registration runs from 6 January to 31 March, and Gloucestershire from 8 February to 19 March.'],
               ['April to July 2027', 'Register. Most areas are open now, and each test needs its own form. Go to open days.'],
               ['July 2027', 'Gloucestershire tests on 3 July. Reading School tests on 15 July.'],
               ['September 2027', 'Most tests take place in the first three weeks of term. Council applications open.'],

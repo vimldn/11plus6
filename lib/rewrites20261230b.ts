@@ -600,6 +600,7 @@ export const REWRITES_B: Record<string, Partial<BlogPost>> = {
       p('Register on the website of the school, council or group of schools that runs your test. For tests in September 2027, most open between April and June and close between June and July. A few are earlier, and [Bexley](/blog/bexley-11-plus-guide-2027) was only open in March last year. It is free for state grammar schools. Registering does not apply for a school place. That is a separate council form, due by 31 October 2027. See [every area’s dates](/exam-dates).'),
       h2('Which areas open first in 2027?'),
       table(['Area', 'Registration'], [
+        ['Lincolnshire', '[6 January to 31 March](https://www.kings.lincs.sch.uk/admissions/entry-to-year-7-in-september-2028)'],
         ['[Gloucestershire](/blog/gloucestershire-11-plus-guide-2027)', '[8 February to 19 March](https://www.gloucestershire.gov.uk/schooladmissions/grammar-schools/), noon to noon'],
         ['Bexley', 'To be confirmed. Last cycle: 1 to 31 March'],
         ['[Reading School](/schools/reading-school)', 'Opens in mid-March'],

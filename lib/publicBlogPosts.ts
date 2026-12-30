@@ -1,6 +1,7 @@
 import { BLOG_POSTS as archive, type BlockType } from './blogPosts';
 import { LONG_GUIDES_20261230 } from './guides20261231b';
 import { GUIDES_C } from './guides20261230c';
+import { GUIDES_D } from './guides20261230d';
 import { applyRewrites } from './rewrites20261230';
 import { applyFinalPass } from './posts20261230c';
 import { applyBlogCleanup20261230 } from './blogCleanup20261230';
@@ -35,7 +36,7 @@ function cleanBlock(block: BlockType): BlockType {
   return block;
 }
 
-export const BLOG_POSTS = applyRewrites(applyFinalPass([...GUIDES_C, ...LONG_GUIDES_20261230, ...applyBlogCleanup20261230(applyUpdates20261231(applyUpdates20261230(applyUpdates20261220(archive
+export const BLOG_POSTS = applyRewrites(applyFinalPass([...GUIDES_D, ...GUIDES_C, ...LONG_GUIDES_20261230, ...applyBlogCleanup20261230(applyUpdates20261231(applyUpdates20261230(applyUpdates20261220(archive
   .filter(post => !retiredSlugs.has(post.slug))
   .map(post => ({ ...post, content: post.content.map(cleanBlock) }))))))]));
 

@@ -465,14 +465,32 @@ const LOCAL: [string, string][] = [
   ['Northern Ireland has its own transfer test, run by a group called SEAG.', 'Northern Ireland has its own [SEAG transfer test](/blog/seag-transfer-test-guide).'],
   ['and [Gloucestershire](/blog/gloucestershire-11-plus-guide-2027) and Trafford.', 'and [Gloucestershire](/blog/gloucestershire-11-plus-guide-2027) and [Trafford](/blog/trafford-11-plus-guide-2027).'],
   ['including [Gloucestershire](/blog/gloucestershire-11-plus-guide-2027) and Trafford.', 'including [Gloucestershire](/blog/gloucestershire-11-plus-guide-2027) and [Trafford](/blog/trafford-11-plus-guide-2027).'],
+  ["[Wirral](/blog/quest-11-plus-guide-2027)", "[Wirral](/blog/wirral-11-plus-guide-2027)"],
+  ["Birmingham, [Slough](/blog/slough-11-plus-guide-2027), Wirral, ", "Birmingham, [Slough](/blog/slough-11-plus-guide-2027), [Wirral](/blog/wirral-11-plus-guide-2027), "],
+  ["[\"Lincolnshire\",", "[\"[Lincolnshire](/blog/lincolnshire-11-plus-guide-2027)\","],
+  ["[\"Medway\",", "[\"[Medway](/blog/medway-test-guide-2027)\","],
+  ["[\"Redbridge\",", "[\"[Redbridge](/blog/redbridge-11-plus-guide-2027)\","],
+  ["[\"Warwickshire\",", "[\"[Warwickshire](/blog/warwickshire-11-plus-guide-2027)\","],
+  ["\"Redbridge 11+ (GL)\"],[\"Woodford", "\"[Redbridge 11+](/blog/redbridge-11-plus-guide-2027) (GL)\"],[\"Woodford"],
+  ["Bexley, Wirral, Gloucestershire and Warwickshire decide the mark after each test.", "Bexley, [Wirral](/blog/wirral-11-plus-guide-2027), Gloucestershire and [Warwickshire](/blog/warwickshire-11-plus-guide-2027) decide the mark after each test."],
+  ["Yorkshire has only a handful of grammar schools", "[Yorkshire has only six grammar schools](/blog/yorkshire-11-plus-guide-2027)"],
+  ["but many Lincolnshire schools offer", "but many [Lincolnshire schools](/blog/lincolnshire-11-plus-guide-2027) offer"],
+  ["Lancaster Girls’ Grammar School, Clitheroe Royal Grammar School, Ermysted’s and Heckmondwike.", "Lancaster Girls’ Grammar School and Clitheroe Royal Grammar School (see [Lancashire](/blog/lancashire-11-plus-guide-2027)), and Ermysted’s and Heckmondwike (see [Yorkshire](/blog/yorkshire-11-plus-guide-2027))."],
+  ["in Shropshire, Walsall, Warwickshire and Wolverhampton, 19 schools", "in Shropshire, Walsall, [Warwickshire](/blog/warwickshire-11-plus-guide-2027) and Wolverhampton, 19 schools"],
+  ["Kent, Buckinghamshire, Lincolnshire and Trafford have many of them", "Kent, Buckinghamshire, [Lincolnshire](/blog/lincolnshire-11-plus-guide-2027) and Trafford have many of them"],
+  ["areas such as Kent, Buckinghamshire, Lincolnshire, Trafford", "areas such as Kent, Buckinghamshire, [Lincolnshire](/blog/lincolnshire-11-plus-guide-2027), Trafford"],
+  ["Wirral: Calday Grange, West Kirby", "Wirral ([our guide](/blog/wirral-11-plus-guide-2027)): Calday Grange, West Kirby"],
+  ["Gloucestershire and Reading School are earlier.", "[Lincolnshire](/blog/lincolnshire-11-plus-guide-2027) (from 6 January), Gloucestershire and Reading School are earlier."],
   ['If Bexley is on your list, check the council’s page in February.', 'If Bexley is on your list, see our [Bexley guide](/blog/bexley-11-plus-guide-2027) and check the council’s page in February.'],
   ['Slough: Herschel, Langley, St Bernard’s Catholic and Upton Court.', 'Slough ([our guide](/blog/slough-11-plus-guide-2027)): Herschel, Langley, St Bernard’s Catholic and Upton Court.'],
 ];
 // Full mocks, linked straight after the opening paragraph of the guides they fit.
-const KENT_LINK = 'Ready to see how it feels? Take our free [full Kent Test mock](/mock-exams/kent-test), with 95 questions and worked answers. There is a [second Kent mock](/mock-exams/kent-test-2) to try a few weeks later.';
+const KENT_LINK = 'Ready to see how it feels? Take our free [full Kent Test mock](/mock-exams/kent-test), with 95 questions and worked answers. There is a [second Kent mock](/mock-exams/kent-test-2) to try a few weeks later. Medway has a [separate test](/blog/medway-test-guide-2027).';
 const SUTTON_LINK = 'Ready to try one? Take our free [full Sutton SET mock](/mock-exams/sutton-set), with two 45-minute papers and worked answers.';
 const FSCE_LINK = 'Ready to try one? Take our free [FSCE-style mock](/mock-exams/fsce), with English, maths and other school subjects.';
 const MOCK_LINKS: Record<string, string> = {
+  'do-all-grammar-schools-use-the-same-11-plus-test': 'We have guides for [Lincolnshire](/blog/lincolnshire-11-plus-guide-2027), [Medway](/blog/medway-test-guide-2027), [Warwickshire](/blog/warwickshire-11-plus-guide-2027), [Redbridge](/blog/redbridge-11-plus-guide-2027), [Wirral](/blog/wirral-11-plus-guide-2027), [Lancashire](/blog/lancashire-11-plus-guide-2027) and [Yorkshire](/blog/yorkshire-11-plus-guide-2027), as well as Kent, Buckinghamshire and the other large areas.',
+  'how-many-grammar-schools-are-there-in-england': 'We have guides for [Lincolnshire](/blog/lincolnshire-11-plus-guide-2027), [Medway](/blog/medway-test-guide-2027), [Warwickshire](/blog/warwickshire-11-plus-guide-2027), [Redbridge](/blog/redbridge-11-plus-guide-2027), [Wirral](/blog/wirral-11-plus-guide-2027), [Lancashire](/blog/lancashire-11-plus-guide-2027) and [Yorkshire](/blog/yorkshire-11-plus-guide-2027), as well as Kent, Buckinghamshire and the other large areas.',
   'buckinghamshire-11-plus-guide-2027': 'Ready to try one? Take our free [full Buckinghamshire mock](/mock-exams/buckinghamshire), with 90 questions and worked answers.',
   'birmingham-west-midlands-11-plus-guide-2027': 'Ready to try one? Take our free [full Birmingham mock](/mock-exams/birmingham), with 88 questions in short timed parts.',
   'csse-11-plus-essex-guide-2027': 'Ready to try one? Take our free [full CSSE mock](/mock-exams/essex-csse), with written answers and a mark guide for parents.',
