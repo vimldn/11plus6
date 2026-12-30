@@ -91,7 +91,7 @@ export default function SchoolsIndexClient() {
                     </div>
                     <div className="mt-2.5 flex flex-wrap gap-1.5">
                       <span className="px-2 py-0.5 text-[10px] font-bold bg-indigo-50 text-indigo-600 rounded-full border border-indigo-100">
-                        {(s as any).examFormat?.split(' ')[0] || 'Grammar'}
+                        Grammar
                       </span>
                       <span className="px-2 py-0.5 text-[10px] font-bold bg-slate-100 text-slate-500 rounded-full">
                         {(s as any).gender === 'boys' ? '♂ Boys' : (s as any).gender === 'girls' ? '♀ Girls' : '⚥ Mixed'}

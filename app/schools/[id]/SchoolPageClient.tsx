@@ -99,6 +99,17 @@ const SCHOOL_DETAILS: Record<string, SchoolDetail> = {
   },
 };
 
+// Schools whose own website carries sample or past papers.
+const SCHOOL_PAPER_PAGES: Record<string, { text: string; label: string; href: string }> = {
+  'withington-girls': { text: 'The school shares sample English and maths papers on its website.', label: 'Withington’s entrance exam page and samples', href: 'https://www.wgs.org/admissions/how-to-join-senior-school/' },
+  'sevenoaks': { text: 'The school publishes past maths and English papers.', label: 'Sevenoaks past papers', href: 'https://www.sevenoaksschool.org/admissions/entry-at-11/past-papers/' },
+  'colchester-rgs': { text: 'The CSSE publishes past papers for the test this school uses.', label: 'CSSE past papers', href: 'https://csse.org.uk/examination/' },
+  'emmanuel-tiffin': { text: 'The school shares specimen maths and English papers. It has none for verbal reasoning.', label: 'Emanuel School admissions', href: 'https://www.emanuel.org.uk/admissions/' },
+  'manchester-grammar': { text: 'The school shares example papers through its admissions pages.', label: 'MGS Year 7 entry page', href: 'https://www.mgs.org/admissions/year-7-entry' },
+  'reading-school': { text: 'There are no past papers. The free official familiarisation booklets are the place to start.', label: 'Our FSCE guide with the official booklets', href: '/blog/fsce-11-plus-guide-2027' },
+  'pates-grammar': { text: 'The test is new for 2027, so there are no past papers. Start with the free official familiarisation booklets.', label: 'Our FSCE guide with the official booklets', href: '/blog/fsce-11-plus-guide-2027' },
+};
+
 // The next few checked guides of the same type, so every guide gets links and none point at held-back pages.
 function relatedSchools(id: string, category: string) {
   const pool = SCHOOLS.filter(s => s.category === category && !UNVERIFIED_SCHOOL_GUIDES.has(s.id));
@@ -155,6 +166,9 @@ export default function SchoolPageClient({ params }: { params: { id: string } })
         </> : school.id === 'qe-boys' ? <>
           <p className="mt-2 text-sm">QE publishes English and maths familiarisation material. The examples help with relevant skills but may not match the school’s exam format.</p>
           <a className="mt-3 inline-block text-sm font-semibold underline underline-offset-4" href="https://www.qebarnet.co.uk/admissions-information/sample-test-papers/">QE’s official sample materials</a>
+        </> : SCHOOL_PAPER_PAGES[school.id] ? <>
+          <p className="mt-2 text-sm">{SCHOOL_PAPER_PAGES[school.id].text}</p>
+          <a className="mt-3 inline-block text-sm font-semibold underline underline-offset-4" href={SCHOOL_PAPER_PAGES[school.id].href}>{SCHOOL_PAPER_PAGES[school.id].label}</a>
         </> : <p className="mt-2 text-sm">{guide ? 'We have not found an official paper to download for this school. The practice below is ours, not a school paper.' : 'We haven’t verified a downloadable official paper for this guide. Check the school’s admissions sources for familiarisation materials; the practice below is ours, not a school paper.'}</p>}
         <h3 className="mt-5 text-sm font-bold">Original 11 Plus Exam Papers practice</h3>
         <div className="mt-2 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold">

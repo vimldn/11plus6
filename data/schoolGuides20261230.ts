@@ -1,3 +1,5 @@
+import { SCHOOL_GUIDES_B } from './schoolGuides20261230b';
+
 // School guides rebuilt from the schools' own admissions pages on 30 December 2026.
 // Dates are only given with the entry year the school attaches to them.
 export interface SchoolGuide {
@@ -13,7 +15,7 @@ export interface SchoolGuide {
 
 const SUTTON_SET = { label: 'Sutton Grammar School: shared SET dates', href: 'https://www.suttongrammar.sutton.sch.uk/admissions/selective-eligibility-test-examination/' };
 
-export const SCHOOL_GUIDES: Record<string, SchoolGuide> = {
+const GUIDES_A: Record<string, SchoolGuide> = {
   tiffin: {
     title: 'Tiffin School 11+ 2027: Test Dates, Format and Papers',
     description: 'Tiffin School 11+ for tests in 2027 (September 2028 entry): the two stages, Quest papers, timings, 180 places, key dates and free official sample questions.',
@@ -373,9 +375,6 @@ export const SCHOOL_GUIDES: Record<string, SchoolGuide> = {
 // Guides that still repeat the same general wording. They stay live for visitors but are
 // kept out of search until they carry checked details of their own. To bring one back,
 // add it to SCHOOL_GUIDES and delete it here.
-export const UNVERIFIED_SCHOOL_GUIDES = new Set([
-  'pates-grammar', 'king-edward-vi-girls', 'guildford-high', 'habs-girls', 'tonbridge', 'godolphin-latymer',
-  'highgate', 'latymer-upper', 'jags', 'sevenoaks', 'wimbledon-high', 'oxford-high', 'alleyn', 'south-hampstead',
-  'notting-hill-ealing', 'whitgift', 'emmanuel-tiffin', 'brighton-college', 'withington-girls', 'manchester-grammar',
-  'harrow', 'surbiton-high', 'lady-eleanor-holles',
-]);
+export const SCHOOL_GUIDES: Record<string, SchoolGuide> = { ...GUIDES_A, ...SCHOOL_GUIDES_B };
+
+export const UNVERIFIED_SCHOOL_GUIDES = new Set(['oxford-high', 'brighton-college', 'lady-eleanor-holles']);
