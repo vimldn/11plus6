@@ -1,4 +1,6 @@
 import type { BlogPost, BlockType } from './blogPosts';
+import { REWRITES_B } from './rewrites20261230b';
+import { REWRITES_C } from './rewrites20261230c';
 
 // Full plain-English rewrites, 30 December 2026. Facts carried over from the earlier checked versions.
 
@@ -329,7 +331,7 @@ export const REWRITES: Record<string, Partial<BlogPost>> = {
         ['Full timed papers', 'A pack that names your area’s test', '[Online mock exams](/mock-exams)'],
         ['A wider vocabulary', 'Real books, not word lists', 'Our [reading list](/blog/11-plus-reading-list)'],
       ]),
-      info('We have not tested every edition, and nobody pays us to list a brand. Look inside the book first, in a shop or online.'),
+      info('We have not tested every edition. Look inside the book first, in a shop or online.'),
       h2('Check your area first: tests are changing in 2027'),
       p('An older book can train your child for a test that no longer exists.'),
       table(['Area', 'From September 2027', 'What that means for books'], [
@@ -393,7 +395,7 @@ export const REWRITES: Record<string, Partial<BlogPost>> = {
       ul('Let your child lead. Ask the pupil guides what they would change.', 'Look at the noticeboards. They show what really goes on.', 'Watch how staff talk to pupils when nobody is presenting.', 'Afterwards, ask your child for one thing they liked and one they did not. Write both down that evening, because schools blur together.'),
       h2('Common questions'),
       h3('Do we have to go?'),
-      p('No. Schools cannot use it to decide on places. It is for you.'),
+      p('No. It plays no part in who gets a place. It is for you.'),
       h3('Should we visit before or after registering?'),
       p('Before if you can. If the dates do not work, register anyway. The test is free, and you can decide later.'),
       h3('Can we visit in Year 4?'),
@@ -472,11 +474,16 @@ function linkLocal(content: BlockType[]): BlockType[] {
   return JSON.parse(json) as BlockType[];
 }
 
+function readingTime(content: BlockType[]): string {
+  const words = JSON.stringify(content).replace(/\]\([^)]*\)/g, ' ').split(/\s+/).length;
+  return `${Math.max(3, Math.round(words / 200))} min read`;
+}
+
 export function applyRewrites(posts: BlogPost[]): BlogPost[] {
   return posts.map((post) => {
-    const r = REWRITES[post.slug];
+    const r = REWRITES[post.slug] ?? REWRITES_B[post.slug] ?? REWRITES_C[post.slug];
     const title = r?.title ?? SHORT_TITLES[post.slug];
     const desc = r?.desc ?? LONGER_DESCS[post.slug];
-    return { ...post, ...r, ...(title ? { title } : {}), ...(desc ? { desc } : {}), ...(r ? { updatedAt: '2026-12-30' } : {}), content: linkLocal(r?.content ?? post.content) };
+    return { ...post, ...r, ...(title ? { title } : {}), ...(desc ? { desc } : {}), ...(r ? { updatedAt: '2026-12-30', readTime: readingTime(r.content ?? post.content) } : {}), content: linkLocal(r?.content ?? post.content) };
   });
 }
