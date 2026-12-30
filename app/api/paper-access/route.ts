@@ -23,7 +23,8 @@ export async function POST(req: Request) {
     targetSchool: '',
     phone: '',
     childYear: '',
-    source: 'paper-access',
+    // The sheet stores this column but not the notes, so the email choice is recorded here.
+    source: `paper-access | emails: ${requestedUpdates ? 'YES' : 'NO'} | ${paper || 'no paper'}`.slice(0, 100),
     notes: `Paper: ${paper || 'not specified'}. Marketing emails: ${requestedUpdates ? 'YES, opted in' : 'NO, access only'}.`,
     requestedUpdates,
   });
