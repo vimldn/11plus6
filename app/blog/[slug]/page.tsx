@@ -124,7 +124,7 @@ function Block({ block }: { block: BlockType }) {
           {block.items.map((item, i) => (
             <li key={i} className="flex items-start gap-3 text-slate-700 text-[16px] leading-relaxed">
               <span className="mt-2 w-1.5 h-1.5 rounded-full bg-indigo-400 shrink-0" />
-              <InlineText text={item} />
+              <span className="min-w-0"><InlineText text={item} /></span>
             </li>
           ))}
         </ul>
@@ -137,7 +137,7 @@ function Block({ block }: { block: BlockType }) {
               <span className="mt-0.5 w-6 h-6 rounded-full bg-indigo-100 text-indigo-700 text-xs font-black flex items-center justify-center shrink-0">
                 {i + 1}
               </span>
-              <InlineText text={item} />
+              <span className="min-w-0"><InlineText text={item} /></span>
             </li>
           ))}
         </ol>

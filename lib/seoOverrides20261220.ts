@@ -12,11 +12,6 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
     description:
       'Grammar vs comprehensive schools side by side: entry tests, admissions, banding, results, support and cost. A plain-English guide for UK parents.',
   },
-  'how-many-children-pass-the-11-plus-pass-rate': {
-    title: '11 Plus Pass Rate: What Percentage of Children Pass?',
-    description:
-      'There is no single national 11 Plus pass rate. See how local qualification rates work, why they differ by area and how to work out your real odds.',
-  },
   'how-many-grammar-schools-are-there-in-england': {
     title: 'How Many Grammar Schools Are There in the UK? (2026)',
     description:
@@ -52,11 +47,6 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
     description:
       'Most grammar schools only apply sibling priority after a child passes the test. See how sibling rules work and what to check in admissions policies.',
   },
-  'how-long-is-the-11-plus-exam': {
-    title: 'How Long Is the 11 Plus Exam? Timings by Test Type',
-    description:
-      'How long the 11 Plus takes for GL, CEM-style and independent school tests, how papers and breaks are timed, and how to practise to time at home.',
-  },
   'what-age-do-children-sit-the-11-plus': {
     title: 'What Age Do Children Sit the 11 Plus? (2027 Exams)',
     description:
@@ -71,16 +61,6 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
     title: 'How Is the 11 Plus Scored? Standardised Scores Explained',
     description:
       'From raw marks to standardised scores and pass marks: how 11 Plus results are calculated, what age-adjustment does and how to read your letter.',
-  },
-  'what-score-do-you-need-to-get-into-a-grammar-school': {
-    title: 'What 11 Plus Score Do You Need for Grammar School?',
-    description:
-      'Pass marks, qualifying scores and cut-offs explained: why passing does not guarantee a place and how to check past allocation scores for your school.',
-  },
-  'when-do-you-apply-for-grammar-school-places': {
-    title: 'When to Apply for Grammar School: 2027 Deadlines',
-    description:
-      'Two deadlines matter: 11 Plus test registration (usually summer of Year 5) and the council application (31 October of Year 6). Dates for 2027.',
   },
   'do-grammar-schools-have-feeder-primary-schools': {
     title: 'Do Grammar Schools Have Feeder Schools? What It Means',

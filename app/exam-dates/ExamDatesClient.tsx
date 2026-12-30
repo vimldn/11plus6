@@ -613,41 +613,6 @@ export default function ExamDatesClient() {
             <p className="mt-4 leading-relaxed"><Link className="underline" href="/schools/tiffin">Read the Tiffin School source and preparation guide</Link>, then use <Link className="underline" href="/papers">original practice papers with worked answers</Link> to identify skills to revisit.</p>
           </div>
         </section>
-        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="november-nine-news">
-          <h2 id="november-nine-news" className="text-2xl font-bold">Consultation and school visits: 9 November 2026</h2>
-          <p className="mt-2">Two dated developments for families planning ahead. Future test dates and entry policies still need their own official confirmation.</p>
-          <ul className="mt-3 space-y-3">
-            <li><Link className="underline" href="/blog/skegness-2028-consultation-opens-november-2026">Skegness opens its September 2028 admissions consultation</Link><p>Responses close 31 December 2026. The proposed local review is not an adopted admissions change.</p></li>
-            <li><Link className="underline" href="/blog/churston-november-2026-school-tours">Churston’s November 2026 school visits: dated report</Link><p>The advertised 9, 10, 12 and 13 November 2026 sessions are now past. For families planning ahead, the <a className="underline" href="https://www.churstongrammar.com/open-events">school’s open-events page</a> lists an Open Day on 24 June 2027, with booking due to open in spring 2027. This is a visit, not a test date or test-registration deadline. Checked 18 November 2026; exact 2027 test dates remain unconfirmed here.</p></li>
-          </ul>
-        </section>
-        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="independent-november-news">
-          <h2 id="independent-november-news" className="text-2xl font-bold">Independent school admissions: November 2026 reports</h2>
-          <p className="mt-2">6 November 2026 · Year 7 entry in September 2027</p>
-          <ul className="mt-3 space-y-2 underline">
-            <li><a href="/blog/heathfield-year-7-assessment-november-2026">Heathfield: the November assessment window and offer timetable</a></li>
-            <li><a href="/blog/felsted-year-7-taster-days-november-2026">Felsted: taster visits and the separate entrance assessment</a></li>
-          </ul>
-        </section>
-        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="kent-news-heading">
-          <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-6 sm:p-8">
-            <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">Admissions news · 22 October 2026</p>
-            <h2 id="kent-news-heading" className="mt-3 text-2xl font-bold text-slate-900"><Link className="underline decoration-emerald-400 underline-offset-4" href="/blog/kent-test-2027-quest-assessments">Kent Test 2027: what the new provider means for parents</Link></h2>
-            <p className="mt-4 max-w-3xl leading-relaxed text-slate-700">Kent has appointed Quest Assessments for tests taken from 2027, for September 2028 entry. Read what the council has confirmed and which dates still need checking. Existing calendar entries below retain their stated entry years.</p>
-          </div>
-        </section>
-
-        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="wirral-results-news"><p className="text-xs font-bold uppercase tracking-widest text-emerald-800">Checked 27 October 2026</p><h2 id="wirral-results-news" className="mt-3 text-3xl"><Link className="underline" href="/blog/wirral-11-plus-results-october-2026">Wirral’s 21 October results milestone: applications remain separate</Link></h2><p className="mt-4 leading-relaxed">The council timetable concerns September 2027 entry. Our report also distinguishes its published timeline for tests taken in 2027 and September 2028 entry.</p></section>
-        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="aylesbury-consultation-news"><p className="text-xs font-bold uppercase tracking-widest text-emerald-800">Checked 25 October 2026</p><h2 id="aylesbury-consultation-news" className="mt-3 text-3xl"><Link className="underline" href="/blog/aylesbury-grammar-2028-admissions-consultation">Aylesbury Grammar: 2028 admissions consultation</Link></h2><p className="mt-4 leading-relaxed">Consultation opened 20 October and closes 1 December 2026. A draft for September 2028 entry, relevant to families preparing for tests taken in 2027.</p></section>
-        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="october-admissions-news">
-          <p className="text-xs font-bold uppercase tracking-widest text-emerald-800">Checked 24 October 2026</p>
-          <h2 id="october-admissions-news" className="mt-3 text-3xl">Dated admissions reports: October 2026</h2>
-          <ul className="mt-6 grid gap-6 sm:grid-cols-2">
-            <li className="rounded-2xl border border-emerald-200 bg-emerald-50 p-6"><Link className="text-xl font-bold underline underline-offset-4" href="/blog/altrincham-girls-2028-admissions-consultation">Altrincham Girls consults on 2028 admissions priority</Link><p className="mt-4 leading-relaxed">An active proposal, not a settled rule. Consultation closes 14 December 2026; relevant to September 2028 entry.</p></li>
-            <li className="rounded-2xl border border-emerald-200 bg-emerald-50 p-6"><Link className="text-xl font-bold underline underline-offset-4" href="/blog/secondary-school-deadline-31-october-2026">Secondary applications: the 31 October 2026 deadline</Link><p className="mt-4 leading-relaxed">This deadline is now past. The linked report concerns September 2027 entry, not registration for exams taken in 2027. Contact your home local authority for its current late-application process; do not assume a school visit or test registration submits a school-place application.</p></li>
-          </ul>
-        </section>
-
         {/* ── Disclaimer ── */}
         <div className="max-w-6xl mx-auto px-4 pt-8 pb-2">
           <div className="flex items-start gap-3 p-4 bg-amber-50 border border-amber-200 rounded-2xl">

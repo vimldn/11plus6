@@ -11,6 +11,13 @@ export function middleware(request: NextRequest) {
     );
   }
 
+  if (pathname.startsWith('/blog/')) {
+    return new NextResponse(
+      '<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Page removed</title></head><body style="font-family:system-ui;max-width:36rem;margin:4rem auto;padding:0 1.25rem;line-height:1.6"><h1>This news post has been removed</h1><p>It covered an event that has passed. See <a href="/exam-dates">11 Plus exam dates for 2027</a> or <a href="/blog">all our guides</a>.</p></body></html>',
+      { status: 410, headers: { 'content-type': 'text/html; charset=utf-8' } },
+    );
+  }
+
   // Our own practice PDFs open once a parent or carer has given their name and email.
   if (request.cookies.get(ACCESS_COOKIE)?.value === ACCESS_VALUE) {
     const open = NextResponse.next();
@@ -27,4 +34,11 @@ export function middleware(request: NextRequest) {
   return locked;
 }
 
-export const config = { matcher: ['/tutors', '/tutors/:path*', '/papers/:file(.*\\.pdf)'] };
+export const config = { matcher: [
+  // Dated news posts removed on 30 December 2026.
+  '/blog/skegness-2028-consultation-opens-november-2026',
+  '/blog/churston-november-2026-school-tours',
+  '/blog/heathfield-year-7-assessment-november-2026',
+  '/blog/felsted-year-7-taster-days-november-2026',
+  '/blog/secondary-school-deadline-31-october-2026',
+  '/tutors', '/tutors/:path*', '/papers/:file(.*\\.pdf)'] };
