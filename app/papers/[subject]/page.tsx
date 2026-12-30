@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from '@/lib/shareImage';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -13,7 +14,7 @@ const PAGES: Record<Exclude<TopicPaperSubject, 'verbal'>, { label: string; title
   maths: {
     label: 'Maths',
     title: 'Free 11+ Maths Practice Papers with Answers (PDF)',
-    description: 'Free printable 11+ maths practice papers with separate worked answers: number, fractions and percentages, geometry and measures, and problem solving. For 2027 exams.',
+    description: 'Free printable 11+ maths practice papers with worked answers: number, fractions, percentages, geometry, measures and problem solving. For 2027 exams.',
     intro: 'Five free printable 11+ maths papers, each with a separate worked-answers booklet. Every question comes from our checked skill guides, so each answer explains the method as well as the result. Start untimed, mark the paper, then use the linked guide for any topic your child found hard.',
     starterId: 'maths',
     starterLabel: 'Maths foundations',
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: { absolute: page.title },
     description: page.description,
     alternates: { canonical: `/papers/${subject}` },
-    openGraph: { title: page.title, description: page.description, url: `/papers/${subject}`, locale: 'en_GB', type: 'website' },
+    openGraph: { images: SHARE_IMAGE, title: page.title, description: page.description, url: `/papers/${subject}`, locale: 'en_GB', type: 'website' },
     twitter: { card: 'summary_large_image', title: page.title, description: page.description },
   };
 }

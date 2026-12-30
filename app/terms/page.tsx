@@ -15,7 +15,7 @@ export default function TermsPage() {
       <main id="main-content" className="max-w-3xl mx-auto px-4 py-16 min-h-screen">
         <h1 className="text-4xl font-black text-slate-900 mb-8">Terms of Use</h1>
         <div className="prose prose-slate max-w-none text-slate-600 leading-relaxed space-y-6">
-          <p><strong>Last updated:</strong> {new Date().getFullYear()}</p>
+          <p><strong>Last updated:</strong> 30 December 2026</p>
           <p>By using 11 Plus Exam Papers, you agree to these terms.</p>
           <h2 className="text-xl font-black text-slate-800 mt-8">Use of content</h2>
           <p>All content on this site, including practice questions, explanations and guides, is for personal, non-commercial educational use only. Reproduction or redistribution without written permission is prohibited.</p>

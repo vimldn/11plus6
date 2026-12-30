@@ -246,6 +246,19 @@ export default function CompareClient() {
           </div>
         </section>
 
+        <section className="mx-auto max-w-3xl space-y-4 px-4 pb-16 leading-7 text-slate-700" aria-labelledby="how-to-compare">
+          <h2 id="how-to-compare" className="text-2xl font-bold text-slate-900">How to compare 11+ schools</h2>
+          <p>Start with the test, because it decides how you spend the next year. Two schools a mile apart can ask for completely different things.</p>
+          <ul className="list-disc space-y-2 pl-6">
+            <li><strong>Subjects.</strong> Can your child prepare for both schools at once? <Link className="underline" href="/schools/sutton-grammar">Sutton Grammar</Link> and <Link className="underline" href="/schools/tiffin">Tiffin</Link> both test English and maths, while <Link className="underline" href="/schools/newstead-wood">Newstead Wood</Link> tests only reasoning.</li>
+            <li><strong>Stages.</strong> One exam or two? A second stage can mean written papers a few weeks after a multiple-choice test.</li>
+            <li><strong>Dates.</strong> Look for clashes and deadlines on the <Link className="underline" href="/exam-dates">exam dates page</Link>.</li>
+            <li><strong>Where you live.</strong> Some grammar schools give priority to nearby addresses, so a high score may not be enough. Read <Link className="underline" href="/blog/how-far-can-you-live-from-a-grammar-school-and-still-get-in">how distance affects offers</Link>.</li>
+            <li><strong>Entry point.</strong> Some independent schools start at 13 but select in Year 6. <Link className="underline" href="/schools/eton">Eton</Link> is the best-known example.</li>
+          </ul>
+          <p>This tool gives you a first look. Before you register, check each school’s own admissions page for the year your child would join.</p>
+        </section>
+
       </main>
       <SiteFooter />
     </>

@@ -1,10 +1,5 @@
 import { NextResponse } from 'next/server';
-
-// Google Apps Script Web App URL, set this in Vercel environment variables
-// as APPS_SCRIPT_URL (server-side, no NEXT_PUBLIC_ needed here)
-const APPS_SCRIPT_URL =
-  process.env.APPS_SCRIPT_URL ||
-  'https://script.google.com/macros/s/AKfycbwO8YZyJF4yngUnNT0ZZlnt2ZQdLevpQ4mTdgBvQPBjv4LXVHhpZjLkXGJaHo7_KzbN/exec';
+import { deliverLead } from '@/lib/leadDelivery';
 
 export async function POST(req: Request) {
   try {
@@ -32,20 +27,7 @@ export async function POST(req: Request) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
       return NextResponse.json({ error: 'A valid parent or carer email address is required.' }, { status: 400 });
     }
-    // Keep personal details out of runtime logs; report delivery failures honestly.
-    try {
-      const response = await fetch(APPS_SCRIPT_URL, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
-        signal: AbortSignal.timeout(10000),
-      });
-      if (!response.ok) {
-        console.error('[lead] Delivery failed', { status: response.status });
-        return NextResponse.json({ error: 'Your enquiry could not be delivered. Please try again or email us.' }, { status: 502 });
-      }
-    } catch {
-      console.error('[lead] Delivery unavailable');
+    if (!(await deliverLead(payload))) {
       return NextResponse.json({ error: 'Your enquiry could not be delivered. Please try again or email us.' }, { status: 502 });
     }
 

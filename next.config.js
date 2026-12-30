@@ -15,8 +15,8 @@ const nextConfig = {
   // Send them to the closest live resources rather than a 404.
   async redirects() {
     return [
-      { source: '/tutors', destination: '/papers', permanent: true },
-      { source: '/tutors/:city*', destination: '/papers', permanent: true },
+      // London still earns impressions. Every other tutor URL returns 410 in middleware.ts.
+      { source: '/tutors/london', destination: '/papers', permanent: true },
       { source: '/blog/do-we-need-an-11-plus-tutor', destination: '/blog/how-to-prepare-for-the-11-plus-at-home', permanent: true },
       { source: '/blog/online-vs-in-person-11-plus-tutoring-which-is-better', destination: '/blog/how-to-prepare-for-the-11-plus-at-home', permanent: true },
       { source: '/blog/is-a-tutor-necessary-for-grammar-school-entrance', destination: '/blog/how-to-prepare-for-the-11-plus-at-home', permanent: true },

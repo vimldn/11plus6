@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { SCHOOL_GUIDES, UNVERIFIED_SCHOOL_GUIDES } from '@/data/schoolGuides20261230';
 import { SUBJECTS } from '@/lib/siteData';
 import catalog from '@/data/schools.catalog.json';
 import { BLOG_POSTS } from '@/lib/publicBlogPosts';
@@ -45,7 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url('/papers/english', 0.9, 'monthly'),
     url('/schools',        0.9, 'monthly'),
     url('/subjects',       0.8, 'monthly'),
-    url('/exam-dates',     0.8, 'monthly'),
+    url('/exam-dates',     0.8, 'weekly', '2026-12-30'),
     url('/blog',           0.8, 'weekly'),
     url('/compare',        0.7, 'monthly'),
     url('/guides/gl-vs-cem', 0.7, 'monthly'),
@@ -54,8 +55,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // ── School profile pages ───────────────────────────────────────────────────
-  const schoolPages: MetadataRoute.Sitemap = (catalog as { id: string }[]).map((s) =>
-    url(`/schools/${s.id}`, 0.8, 'monthly'),
+  const schoolPages: MetadataRoute.Sitemap = (catalog as { id: string }[]).filter((s) => !UNVERIFIED_SCHOOL_GUIDES.has(s.id)).map((s) =>
+    url(`/schools/${s.id}`, 0.8, 'monthly', SCHOOL_GUIDES[s.id] ? '2026-12-30' : undefined),
   );
 
   // ── Subject pages ──────────────────────────────────────────────────────────

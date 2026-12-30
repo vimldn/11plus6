@@ -1,13 +1,14 @@
+import { SHARE_IMAGE } from '@/lib/shareImage';
 import type { Metadata } from 'next';
 import SchoolsIndexClient from './SchoolsIndexClient';
 import { SCHOOLS } from '@/lib/schools';
 
 export const metadata: Metadata = {
-  title: `11+ School Profiles | ${SCHOOLS.length} Grammar & Independent Schools`,
+  title: { absolute: `11+ School Guides: ${SCHOOLS.length} Grammar & Independent Schools` },
   description:
-    `Browse 11+ school profiles for ${SCHOOLS.length} grammar and independent schools across the UK. Exam format, subjects tested, entry process, admissions links and mock exam availability.`,
+    `Browse 11+ guides for ${SCHOOLS.length} grammar and independent schools: exam format, subjects tested, key dates, admissions links and free practice.`,
   alternates: { canonical: '/schools' },
-  openGraph: {
+  openGraph: { images: SHARE_IMAGE,
     title: '11+ School Profiles | Grammar & Independent Schools',
     description:
       'Browse 11+ school profiles: exam format, subjects tested and admissions info for grammar and independent schools.',
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
     type: 'website',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: '11+ School Profiles',
     description:
       'Exam format, subjects tested and admissions info for grammar and independent schools across the UK.',

@@ -90,7 +90,7 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
   'best-11-plus-practice-papers-and-past-papers': {
     title: '11 Plus Past Papers: Free Official Sample Papers (2027)',
     description:
-      'Where to find free official 11+ sample and familiarisation papers for GL, Kent, Buckinghamshire, CSSE and West Midlands tests, plus 12 free practice papers.',
+      'Where to find free official 11+ sample and familiarisation papers for GL, Kent, Buckinghamshire, CSSE and West Midlands tests, plus 13 free practice papers.',
   },
   'best-books-for-11-plus-preparation': {
     title: 'Best 11 Plus Books for 2027: What to Buy for Each Need',

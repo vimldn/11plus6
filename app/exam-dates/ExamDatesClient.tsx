@@ -492,6 +492,20 @@ const REGIONS = ['All', 'London', 'Manchester', 'Birmingham', 'Reading', 'Essex'
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
+const TESTS_2027 = [
+  { name: 'Sutton schools (SET)', href: '/schools/sutton-grammar', registration: '1 May to 31 July 2027', test: '14 September 2027 (expected)', note: 'Boys’ second stage expected 2 October 2027' },
+  { name: 'St Olave’s', href: '/schools/st-olaves', registration: '7 June, 9am, to 28 June 2027, midday', test: '17 September 2027', note: 'Second stage 12 November 2027' },
+  { name: 'Tiffin School', href: '/schools/tiffin', registration: 'To be confirmed', test: 'To be confirmed', note: 'Results mid-October, second stage mid-November 2027' },
+  { name: 'Kent Test', href: '/blog/kent-test-2027-guide', registration: 'To be confirmed. Last cycle: 1 June to 1 July', test: 'September 2027', note: 'Test date due to be announced in March. New provider: Quest' },
+  { name: 'Buckinghamshire', href: '/blog/buckinghamshire-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'Children at Buckinghamshire state primaries are entered automatically' },
+  { name: 'CSSE (Essex and Southend)', href: '/blog/csse-11-plus-essex-guide-2027', registration: 'Opens May 2027', test: 'September 2027, to be confirmed', note: 'Full dates due by Easter 2027' },
+  { name: 'Birmingham and West Midlands', href: '/blog/birmingham-west-midlands-11-plus-guide-2027', registration: 'Expected May to June 2027', test: 'September 2027, to be confirmed', note: 'One GL test for 19 schools' },
+  { name: 'Trafford (five schools)', href: '/schools/altrincham-girls', registration: 'To be confirmed', test: 'September 2027', note: 'New FSCE papers, no reasoning tests' },
+  { name: 'Westminster Under School', href: '/schools/westminster', registration: 'Open until 30 September 2027', test: 'ISEB November 2027, papers January 2028', note: 'Interviews February 2028' },
+  { name: 'St Paul’s (Prep, 11+)', href: '/schools/st-pauls', registration: 'ISEB registration from July 2027', test: 'ISEB in Year 6, then December papers', note: 'Interviews follow a few weeks later' },
+  { name: 'Dulwich College', href: '/schools/dulwich-college', registration: 'Opens April 2027', test: 'To be confirmed. Last cycle: 4 December 2026', note: 'Open event booking also opens in April 2027' },
+];
+
 export default function ExamDatesClient() {
   const [show2026, setShow2026] = useState(false);
   const [activeRegion, setActiveRegion] = useState('All');
@@ -522,7 +536,7 @@ export default function ExamDatesClient() {
             </h1>
             <p className="text-lg text-slate-500 max-w-2xl leading-relaxed mb-6">
               Registration deadlines, test dates and results timelines for grammar and independent school entrance exams across England.
-              <strong className="text-slate-700">September 2027 entry</strong> is shown first: many of those tests take place in 2026. Dated source checks below cover selected schools, including Redbridge on 19 November 2026 and Latymer on 17 November 2026. Other calendar groups have not all been rechecked; confirm their current arrangements with the named authority.
+              <strong className="text-slate-700">Tests in 2027, for September 2028 entry,</strong> come first. The cards further down cover September 2027 entry, where most tests have already been taken. Dated source checks below cover selected schools, including Redbridge on 19 November 2026 and Latymer on 17 November 2026. Other calendar groups have not all been rechecked; confirm their current arrangements with the named authority.
             </p>
             <div className="flex flex-wrap gap-4">
               {[
@@ -537,6 +551,20 @@ export default function ExamDatesClient() {
               ))}
             </div>
           </div>
+        </section>
+
+        <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="tests-2027-table">
+          <h2 id="tests-2027-table" className="text-2xl font-bold">11 Plus dates for tests in 2027 (September 2028 entry)</h2>
+          <p className="mt-4 max-w-3xl leading-relaxed">For children in Year 5 now. Many areas have not set exact days yet, so this table shows what each one has said so far and when to look again. Checked 30 December 2026 unless the row links to an earlier check.</p>
+          <div className="mt-6 overflow-x-auto rounded-xl border border-slate-200">
+            <table className="w-full min-w-[720px] border-collapse text-left text-sm">
+              <thead className="bg-slate-100"><tr>{['Area or school', 'Registration', 'Test', 'Good to know'].map(h => <th key={h} scope="col" className="px-4 py-3 font-bold">{h}</th>)}</tr></thead>
+              <tbody>{TESTS_2027.map(row => <tr key={row.name} className="border-t border-slate-200 align-top">
+                <th scope="row" className="px-4 py-3 font-semibold"><Link className="underline underline-offset-4" href={row.href}>{row.name}</Link></th>
+                <td className="px-4 py-3">{row.registration}</td><td className="px-4 py-3">{row.test}</td><td className="px-4 py-3">{row.note}</td></tr>)}</tbody>
+            </table>
+          </div>
+          <p className="mt-4 max-w-3xl leading-relaxed"><strong>Two dates that apply to every state school in England:</strong> send your council’s secondary application by 31 October 2027, and expect an offer on 1 March 2028. Registering for a test does not do this for you.</p>
         </section>
 
         <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="csse-2027-tests">
@@ -554,7 +582,7 @@ export default function ExamDatesClient() {
 
         <section className="max-w-6xl mx-auto px-6 py-8" aria-labelledby="latymer-2027-tests">
           <h2 id="latymer-2027-tests" className="text-2xl font-bold">Latymer: 2027 tests and the 2028-entry consultation</h2>
-          <p className="mt-4 leading-relaxed">The Edmonton school is consulting on a proposed change to Quest maths and English comprehension/writing for September 2027 tests, leading to September 2028 entry. Consultation closes on 22 December 2026; the decision is due by 28 February 2027. Read the <a className="underline" href="https://www.latymer.co.uk/2028admissionsyear7">school’s dated consultation and response instructions</a>. The format is not treated as final here.</p>
+          <p className="mt-4 leading-relaxed">The Edmonton school is consulting on a proposed change to Quest maths and English comprehension/writing for September 2027 tests, leading to September 2028 entry. Consultation closed on 22 December 2026; the decision is due by 28 February 2027. Read the <a className="underline" href="https://www.latymer.co.uk/2028admissionsyear7">school’s dated consultation and response instructions</a>. The format is not treated as final here.</p>
           <p className="mt-4 leading-relaxed"><a className="underline" href="https://www.questassessments.com/parent-guidance-consortium/the-latymer-school-assessment">The provider’s planning guide</a> indicates March–June registration and September testing in 2027, without exact days. Keep those dates unconfirmed until final arrangements appear. The school’s 29 April 2027 open afternoon is a separate visit.</p>
           <p className="mt-4 leading-relaxed">The September 2027-entry card below instead records tests taken in 2026, checked against the <a className="underline" href="https://www.latymer.co.uk/_site/data/files/documents/5-admissions/399D0278C3C28C2E4E753C53C8FA5AD8.pdf">school’s previous-cycle policy</a>. Read our <Link className="underline" href="/schools/latymer">Latymer assessment and preparation guide</Link> for the source distinction and relevant English and maths practice. Checked 17 November 2026.</p>
         </section>

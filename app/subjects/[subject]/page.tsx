@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from '@/lib/shareImage';
 import { VisualPracticeLibrary } from '@/components/VisualPracticeLibrary';
 import { VerbalPracticeLibrary } from '@/components/VerbalPracticeLibrary';
 import { PracticeJourneys } from '@/components/PracticeJourneys';
@@ -27,13 +28,13 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
   const description = subject.slug === 'english'
     ? 'Choose 11+ English comprehension lessons, punctuation practice, printable questions and explained answers for exams taken in 2027. Free original resources.'
     : subject.slug === 'verbal-reasoning' ? 'Practise original 11 Plus letter codes, analogies, classifications and sequences, with worked explanations and focused retries for tests taken in 2027.'
-    : subject.slug === 'non-verbal-reasoning' ? 'Practise original 11 Plus rotations, reflections, sequences and matrices with clear diagrams, worked visual answers, mistake retries and printable questions for tests taken in 2027.'
+    : subject.slug === 'non-verbal-reasoning' ? 'Practise 11 Plus rotations, reflections, sequences and matrices with clear diagrams, worked visual answers and printable questions for 2027 tests.'
     : 'Build 11 Plus maths skills with topic lessons, original practice questions, printable papers and worked explanations. Choose one skill or try a mixed set.';
   return {
     title: subject.slug === 'non-verbal-reasoning' ? '11+ Non-Verbal Reasoning Practice and Worked Examples' : subject.slug === 'verbal-reasoning' ? '11+ Verbal Reasoning Practice Questions' : `11+ ${subject.label} Practice Questions`,
     description,
     alternates: { canonical: `/subjects/${subject.slug}` },
-    openGraph: {
+    openGraph: { images: SHARE_IMAGE,
       title: subject.slug === 'non-verbal-reasoning' ? '11+ Non-Verbal Reasoning Practice and Worked Examples' : subject.slug === 'verbal-reasoning' ? '11+ Verbal Reasoning Practice Questions' : `11+ ${subject.label} Practice Questions`,
       description,
       url: `/subjects/${subject.slug}`,
@@ -41,7 +42,7 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
       type: 'website',
     },
     twitter: {
-      card: 'summary',
+      card: 'summary_large_image',
       title: subject.slug === 'non-verbal-reasoning' ? '11+ Non-Verbal Reasoning Practice and Worked Examples' : subject.slug === 'verbal-reasoning' ? '11+ Verbal Reasoning Practice Questions' : `11+ ${subject.label} Practice Questions`,
       description,
     },

@@ -1,8 +1,9 @@
 'use client';
 
-import React, { Suspense, useState } from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useRouter } from 'next/navigation';
+import { SearchParamSync } from '@/components/SearchParamSync';
 import { ArrowRight, BookOpen, CheckCircle, Clock, Play } from 'lucide-react';
 import { OnlinePracticeCatalogue } from '@/components/OnlinePracticeCatalogue';
 import { SiteNav } from '@/components/SiteNav';
@@ -15,10 +16,8 @@ import { PRACTICE_SESSIONS, mathsPracticeSession, practiceSubjectFromParam, prac
 const subjects = Object.keys(PRACTICE_SESSIONS) as PracticeSubject[];
 const buttonClass = (selected: boolean) => `rounded-xl border px-4 py-3 text-left text-sm font-semibold transition-colors ${selected ? 'border-emerald-900 bg-emerald-50 text-emerald-950' : 'border-stone-200 bg-white text-slate-700 hover:border-emerald-700'}`;
 
-function MockExamsPageInner({ initialSubject, initialMathsTopic }: { initialSubject: PracticeSubject; initialMathsTopic: string }) {
+function MockExamsPageInner({ initialSubject, initialMathsTopic, isSchoolMode }: { initialSubject: PracticeSubject; initialMathsTopic: string; isSchoolMode: boolean }) {
   const router = useRouter();
-  const searchParams = useSearchParams();
-  const isSchoolMode = searchParams.get('mode') === 'school';
   const [subject, setSubject] = useState<PracticeSubject>(initialSubject);
   const [mathsTopic, setMathsTopic] = useState(initialMathsTopic);
   const [practiceMode, setPracticeMode] = useState<PracticeMode>('practice');
@@ -169,13 +168,10 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic }: { initialSubj
   );
 }
 
-function SubjectAwarePracticePage() {
-  const searchParams = useSearchParams();
+export default function MockExamsClient() {
+  const [query, setQuery] = useState('');
+  const searchParams = new URLSearchParams(query);
   const initialSubject = practiceSubjectFromParam(searchParams.get('subject'));
   const initialMathsTopic = mathsPracticeSession(searchParams.get('topic')).topic;
-  return <MockExamsPageInner key={`${initialSubject}:${initialMathsTopic}`} initialSubject={initialSubject} initialMathsTopic={initialMathsTopic} />;
-}
-
-export default function MockExamsClient() {
-  return <Suspense fallback={<div className="min-h-screen bg-white px-6 py-12" role="status">Loading practice options…</div>}><SubjectAwarePracticePage /></Suspense>;
+  return <><SearchParamSync onChange={setQuery} /><MockExamsPageInner key={`${initialSubject}:${initialMathsTopic}`} initialSubject={initialSubject} initialMathsTopic={initialMathsTopic} isSchoolMode={searchParams.get('mode') === 'school'} /></>;
 }

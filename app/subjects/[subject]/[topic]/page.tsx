@@ -1,3 +1,4 @@
+import { SHARE_IMAGE } from '@/lib/shareImage';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { SchemaOrg } from '@/components/SchemaOrg';
@@ -15,10 +16,10 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
   const lesson = publishedLesson(params.subject, params.topic);
   if (!lesson) notFound();
   return {
-    title: lesson.title,
+    title: { absolute: lesson.title },
     description: lesson.description,
     alternates: { canonical: `/subjects/${lesson.subject}/${lesson.slug}` },
-    openGraph: { title: lesson.title, description: lesson.description, type: 'article', url: `/subjects/${lesson.subject}/${lesson.slug}` },
+    openGraph: { images: SHARE_IMAGE, title: lesson.title, description: lesson.description, type: 'article', url: `/subjects/${lesson.subject}/${lesson.slug}` },
   };
 }
 

@@ -1,4 +1,5 @@
 import { blogImageSrcSet } from '@/lib/blogArtwork';
+import { SEO_OVERRIDES_20261230 } from '@/lib/seoOverrides20261230';
 import { SEO_OVERRIDES_20261220 } from '@/lib/seoOverrides20261220';
 import { PRUNED_POSTS_20261220 } from '@/lib/prunedPosts20261220';
 import { mathsJourneys, topicPracticeHref } from '@/lib/practiceJourneys';
@@ -27,12 +28,12 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
   if (!post) return {};
 
 
-  const seo = SEO_OVERRIDES_20261220[params.slug];
+  const seo = SEO_OVERRIDES_20261220[params.slug] ?? SEO_OVERRIDES_20261230[params.slug];
   const metaTitle = seo?.title ?? post.title;
   const metaDescription = seo?.description ?? post.desc;
 
   return {
-    title: seo ? { absolute: seo.title } : post.title,
+    title: { absolute: metaTitle },
     description: metaDescription,
     alternates: { canonical: `/blog/${params.slug}` },
     ...(PRUNED_POSTS_20261220.has(params.slug) ? { robots: { index: false, follow: true } } : {}),
@@ -42,6 +43,7 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
       description: metaDescription,
       images: [{ url: post.imageUrl, alt: post.imageAlt }],
       type: 'article',
+      url: `/blog/${params.slug}`,
     },
   };
 }

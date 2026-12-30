@@ -3,7 +3,7 @@
 import React, { useState, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { officialSchoolPapers, schoolPaperEvidence } from '@/data/schoolPaperEvidence';
-import { useSearchParams } from 'next/navigation';
+import { SearchParamSync } from '@/components/SearchParamSync';
 import {
   Search, GraduationCap, Building2, ChevronRight, Rocket,
   BookOpen, MapPin, ClipboardList,
@@ -467,8 +467,8 @@ function SchoolCard({ school, highlighted }: { school: SchoolEntry; highlighted:
 // ─── Main Page ────────────────────────────────────────────────────────────────
 
 function PapersPageInner() {
-  const searchParams = useSearchParams();
-  const highlightId = searchParams.get('highlight') || '';
+  const [query, setQuery] = useState('');
+  const highlightId = new URLSearchParams(query).get('highlight') || '';
 
   const [search, setSearch] = useState('');
   const [filter, setFilter] = useState<'all' | 'grammar' | 'private'>('all');
@@ -509,6 +509,7 @@ function PapersPageInner() {
 
   return (
     <>
+      <SearchParamSync onChange={setQuery} />
       <SiteNav />
 
       <main id="main-content" className="bg-white min-h-screen">
@@ -523,7 +524,7 @@ function PapersPageInner() {
               Free 11+ practice papers and answers
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-slate-700">
-              Download a question booklet and its worked answers. All four sets are free to print without signing up.
+              Download a question booklet and its worked answers. Every paper is free: enter your name and email once to open them all.
             </p>
             <div className="mt-5 max-w-xl rounded-xl border border-emerald-900/15 bg-emerald-50 p-4">
               <label htmlFor="paper-school-lookup" className="block font-bold text-emerald-950">Find free resources for your school</label>
@@ -703,11 +704,6 @@ function PapersPageInner() {
   );
 }
 
-import { Suspense } from 'react';
 export default function PapersClient() {
-  return (
-    <Suspense fallback={<div className="min-h-screen bg-white" />}>
-      <PapersPageInner />
-    </Suspense>
-  );
+  return <PapersPageInner />;
 }

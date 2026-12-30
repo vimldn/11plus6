@@ -14,13 +14,13 @@ import { homepageSchemas, faqSchema } from '@/lib/schemas';
 export const metadata: Metadata = {
   title: 'Free 11+ Mock Exams & Practice Papers | 11 Plus Exam Papers',
   description:
-    'Find your school’s 11+ admissions guidance and official samples where available. Use free original practice papers, worked answers and mock exams without signing up.',
+    'Find your school’s 11+ admissions guidance and official samples where available. Use free original practice papers, worked answers and online mock exams.',
   alternates: { canonical: '/' },
   openGraph: {
     siteName: '11 Plus Exam Papers',
     title: 'Free 11+ Mock Exams & Practice Papers | 11 Plus Exam Papers',
     description:
-      'Free 11+ mock exams and practice papers for UK families preparing for grammar and independent school entrance. No sign-up required.',
+      'Free 11+ mock exams and practice papers for UK families preparing for grammar and independent school entrance.',
     url: '/',
     locale: 'en_GB',
     type: 'website',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Free 11+ Mock Exams & Practice Papers | 11 Plus Exam Papers',
     description:
-      'Free 11+ mock exams and practice papers for UK families. No sign-up required.',
+      'Free 11+ mock exams and practice papers for UK families.',
     images: ['/og-default.png'],
   },
 };
@@ -50,7 +50,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'How much does it cost?',
-    a: 'The practice papers, worked answers and online mocks are free to use. You do not need to sign up.',
+    a: 'Yes. The practice papers, worked answers and online mocks are all free. We ask a parent or carer for their name and email once before the PDF papers open; the online mocks and lessons need no details.',
   },
 ];
 

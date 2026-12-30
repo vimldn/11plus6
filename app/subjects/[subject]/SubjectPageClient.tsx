@@ -43,7 +43,7 @@ export default function SubjectPageClient({ subject, children }: {
                 <Link className="brand-button" href={content.practiceHref}>{content.practiceLabel} <ArrowRight size={18} aria-hidden="true" /></Link>
                 <Link className="font-semibold text-emerald-900 underline underline-offset-4" href={content.printableHref}>Print questions &amp; answers</Link>
               </div>
-              <p className="!mt-5 !text-sm">Free original practice. No sign-up required.</p>
+              <p className="!mt-5 !text-sm">Free original practice for every topic below.</p>
             </div>
             <Image src="/brand/book-journey.webp" width={768} height={512} sizes="(max-width: 800px) 90vw, 35vw" alt="An illustrated journey up a staircase of books" />
           </div>

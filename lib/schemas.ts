@@ -52,7 +52,7 @@ export const homepageSchemas = [
     url: BASE,
     name: 'Free 11+ Mock Exams & Practice Papers | 11 Plus Exam Papers',
     description:
-      'Free 11+ practice papers, worked answers, mock exams and school admission guides. No sign-up required.',
+      'Free 11+ practice papers, worked answers, mock exams and school admission guides.',
     isPartOf: { '@id': `${BASE}/#website` },
     publisher: { '@id': `${BASE}/#org` },
     inLanguage: 'en-GB',
@@ -136,7 +136,6 @@ export function schoolPageSchema({
         addressLocality: city,
         addressCountry: 'GB',
       },
-      educationalCredentialAwarded: '11+ Entrance',
     },
     {
       '@type': 'WebPage',

@@ -27,7 +27,7 @@ export default function SubjectsIndexPage() {
             11+ subjects
           </h1>
           <p className="text-lg text-slate-600 leading-relaxed">
-            Select a subject to view topic coverage and related resources. These pages are designed for clear, exam-focused preparation.
+            Most 11+ tests cover some or all of four subjects: maths, English, verbal reasoning and non-verbal reasoning. Your area decides which. Choose a subject for topic guides, worked examples and free practice.
           </p>
         </div>
 
@@ -51,6 +51,26 @@ export default function SubjectsIndexPage() {
             </Link>
           ))}
         </div>
+
+        <section className="mt-14 max-w-3xl space-y-4 leading-7 text-slate-700" aria-labelledby="which-subjects">
+          <h2 id="which-subjects" className="text-2xl font-bold text-slate-900">Which 11+ subjects does your child need?</h2>
+          <p>Check this before you buy a book or plan a week. It is easy to spend months on reasoning for a test that does not include it.</p>
+          <div className="overflow-x-auto rounded-xl border border-slate-200"><table className="w-full border-collapse text-left text-sm">
+            <thead className="bg-slate-100"><tr><th scope="col" className="px-4 py-3">Test</th><th scope="col" className="px-4 py-3">Subjects</th></tr></thead>
+            <tbody>{[
+              ['CSSE (Essex)', 'English and maths', '/blog/csse-11-plus-essex-guide-2027'],
+              ['Sutton SET', 'English and maths', '/schools/sutton-grammar'],
+              ['Tiffin School', 'English and maths', '/schools/tiffin'],
+              ['Newstead Wood', 'Verbal and non-verbal reasoning', '/schools/newstead-wood'],
+              ['Trafford, from September 2027', 'English, maths and other KS2 subjects', '/schools/altrincham-girls'],
+              ['ISEB pre-tests (many independent schools)', 'All four', '/schools/westminster'],
+            ].map(([test, subjects, href]) => <tr key={test} className="border-t border-slate-200"><th scope="row" className="px-4 py-3 font-semibold"><Link className="underline underline-offset-4" href={href}>{test}</Link></th><td className="px-4 py-3">{subjects}</td></tr>)}</tbody>
+          </table></div>
+          <h2 className="pt-6 text-2xl font-bold text-slate-900">Where to start</h2>
+          <p><strong>Maths and English first.</strong> They appear in the most tests and take the longest to build. Start with <Link className="underline" href="/subjects/maths">maths topics</Link> your child has met at school, and <Link className="underline" href="/subjects/english/comprehension-retrieval">finding details in a passage</Link> for English.</p>
+          <p><strong>Reasoning second.</strong> Most children have not seen <Link className="underline" href="/subjects/verbal-reasoning">letter codes</Link> or <Link className="underline" href="/subjects/non-verbal-reasoning">shape sequences</Link> before. A few short sessions make the question types familiar.</p>
+          <p><strong>Then mix them.</strong> Once methods are secure, use a <Link className="underline" href="/papers">free practice paper</Link> or an <Link className="underline" href="/mock-exams">online mock</Link>. Not sure what your school tests? Look it up in the <Link className="underline" href="/schools">school guides</Link>.</p>
+        </section>
       </main>
 
       <SiteFooter />
