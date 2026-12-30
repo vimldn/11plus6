@@ -44,6 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url('/papers',         0.9, 'weekly'),
     url('/papers/maths',   0.9, 'monthly'),
     url('/papers/english', 0.9, 'monthly'),
+    url('/11-plus-score-calculator', 0.9, 'monthly', '2026-12-30'),
     url('/schools',        0.9, 'monthly'),
     url('/subjects',       0.8, 'monthly'),
     url('/exam-dates',     0.8, 'weekly', '2026-12-30'),

@@ -14,6 +14,13 @@ import Link from 'next/link';
 import { publishedLessons } from '@/lib/lessonPublishing';
 import { BLOG_POSTS } from '@/lib/publicBlogPosts';
 
+const SUBJECT_TITLES: Record<string, string> = {
+  maths: '11 Plus Maths: Practice Questions, Topics and Papers',
+  english: '11 Plus English: Practice Questions, Topics and Papers',
+  'verbal-reasoning': '11 Plus Verbal Reasoning: Practice Questions and Answers',
+  'non-verbal-reasoning': '11 Plus Non-Verbal Reasoning: Practice and Examples',
+};
+
 interface Props { params: Promise<{ subject: string }> }
 
 export async function generateStaticParams() {
@@ -31,11 +38,11 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
     : subject.slug === 'non-verbal-reasoning' ? 'Practise 11 Plus rotations, reflections, sequences and matrices with clear diagrams, worked visual answers and printable questions for 2027 tests.'
     : 'Build 11 Plus maths skills with topic lessons, original practice questions, printable papers and worked explanations. Choose one skill or try a mixed set.';
   return {
-    title: subject.slug === 'non-verbal-reasoning' ? '11+ Non-Verbal Reasoning Practice and Worked Examples' : subject.slug === 'verbal-reasoning' ? '11+ Verbal Reasoning Practice Questions' : `11+ ${subject.label} Practice Questions`,
+    title: { absolute: SUBJECT_TITLES[subject.slug] },
     description,
     alternates: { canonical: `/subjects/${subject.slug}` },
     openGraph: { images: SHARE_IMAGE,
-      title: subject.slug === 'non-verbal-reasoning' ? '11+ Non-Verbal Reasoning Practice and Worked Examples' : subject.slug === 'verbal-reasoning' ? '11+ Verbal Reasoning Practice Questions' : `11+ ${subject.label} Practice Questions`,
+      title: SUBJECT_TITLES[subject.slug],
       description,
       url: `/subjects/${subject.slug}`,
       locale: 'en_GB',
@@ -43,7 +50,7 @@ export async function generateMetadata({ params: paramsPromise }: Props): Promis
     },
     twitter: {
       card: 'summary_large_image',
-      title: subject.slug === 'non-verbal-reasoning' ? '11+ Non-Verbal Reasoning Practice and Worked Examples' : subject.slug === 'verbal-reasoning' ? '11+ Verbal Reasoning Practice Questions' : `11+ ${subject.label} Practice Questions`,
+      title: SUBJECT_TITLES[subject.slug],
       description,
     },
   };

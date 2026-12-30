@@ -40,7 +40,7 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic, isSchoolMode }:
       <main id="main-content" className="bg-white">
         <section className="index-masthead px-6 pb-10 pt-14">
           <div className="mx-auto max-w-6xl">
-            <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl">Free 11+ mock exams and online practice</h1>
+            <h1 className="max-w-4xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl">Free 11 Plus mock exams online</h1>
             <p className="mt-4 max-w-2xl text-lg leading-8 text-slate-700">Start an untimed set below, or set a timer. You can review the worked answers afterwards. No account or email needed.</p>
             <ul aria-label="Start a free 11+ practice session" className="mt-6 grid max-w-4xl grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {subjects.map(item => (

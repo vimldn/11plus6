@@ -2,7 +2,7 @@
 import { SchoolPaperEvidence } from '@/components/SchoolPaperEvidence';
 import { officialSchoolPapers, schoolPaperEvidence } from '@/data/schoolPaperEvidence';
 
-import { SCHOOL_GUIDES } from '@/data/schoolGuides20261230';
+import { SCHOOL_GUIDES, UNVERIFIED_SCHOOL_GUIDES } from '@/data/schoolGuides20261230';
 import { SchoolGuideSections } from '@/components/SchoolGuideSections';
 import React from 'react';
 import { notFound } from 'next/navigation';
@@ -98,6 +98,13 @@ const SCHOOL_DETAILS: Record<string, SchoolDetail> = {
     catchmentArea: false,
   },
 };
+
+// The next few checked guides of the same type, so every guide gets links and none point at held-back pages.
+function relatedSchools(id: string, category: string) {
+  const pool = SCHOOLS.filter(s => s.category === category && !UNVERIFIED_SCHOOL_GUIDES.has(s.id));
+  const start = pool.findIndex(s => s.id === id) + 1;
+  return [...pool.slice(start), ...pool.slice(0, start)].filter(s => s.id !== id).slice(0, 5);
+}
 
 export default function SchoolPageClient({ params }: { params: { id: string } }) {
   const school = SCHOOLS.find((s) => s.id === params.id);
@@ -211,10 +218,10 @@ export default function SchoolPageClient({ params }: { params: { id: string } })
       </section>}
       <section id="admissions"><p className="brand-eyebrow">02 / Plan your application</p><h2>Admissions and eligibility.</h2><dl className="school-detail-list">{detail?.placesAvailable && <div><dt>Places listed in this guide</dt><dd>{detail.placesAvailable}</dd></div>}<div><dt>Catchment and priority</dt><dd>{detail?.catchmentArea === false ? 'No catchment area listed in this guide. Check the current policy for eligibility and oversubscription priorities.' : typeof detail?.catchmentArea === 'string' ? detail.catchmentArea : 'Check the school’s current admissions policy.'}</dd></div><div><dt>Selection</dt><dd>{s.selective ? 'Entrance assessment required: consult the current policy.' : 'Check the school’s admissions criteria.'}</dd></div></dl></section>
       <section id="dates"><p className="brand-eyebrow">03 / Keep the years clear</p><h2>Registration, tests and offers.</h2><div className="school-year-note"><h3>Preparing for a test taken in 2027?</h3><p>Test year and school-entry year are different. A September 2027-entry date is not a 2027 exam date. Use the dated source check above where available, and confirm the school’s published policy for your intended entry year.</p></div><dl className="school-detail-list">{detail?.registrationWindow && <div><dt>Registration information currently held</dt><dd>{detail.registrationWindow}</dd></div>}{detail?.resultsTimeline && <div><dt>Tests, results and offers currently held</dt><dd>{detail.resultsTimeline}</dd></div>}</dl>{!detail?.registrationWindow && <p>{school.id === 'latymer' ? 'See the consultation and provisional planning windows above; exact test dates remain unconfirmed.' : school.id === 'st-olaves' ? 'See the dated 2027-test timetable above and check the school for subsequent changes.' : evidence?.cohort || 'Confirmed dates are not recorded in this guide. Check the official admissions page.'}</p>}<Link className="brand-text-link" href="/exam-dates">Explore the exam dates guide <ChevronRight size={16}/></Link></section>
-      <section id="preparation"><p className="brand-eyebrow">04 / Build your skills</p><h2>A useful place to start.</h2><p>Use our original practice to build skills and review explanations. Our questions are not official school papers or a guarantee of the school’s exam format.</p><div className="school-practice-actions"><Link href={`/papers?highlight=${school.id}`} className="brand-button">Explore practice papers <ChevronRight size={18}/></Link><Link href="/mock-exams" className="brand-text-link">General mock exams <ChevronRight size={16}/></Link></div></section>
+      <section id="preparation"><p className="brand-eyebrow">04 / Build your skills</p><h2>A useful place to start.</h2><p>Use our original practice to build skills and review explanations. Our questions are not official school papers or a guarantee of the school’s exam format.</p><div className="school-practice-actions"><Link href="/papers" className="brand-button">Explore practice papers <ChevronRight size={18}/></Link><Link href="/mock-exams" className="brand-text-link">General mock exams <ChevronRight size={16}/></Link></div></section>
       <section id="sources"><p className="brand-eyebrow">05 / Check the details</p><h2>Official admissions sources.</h2><p>School policies can change. Confirm dates, access arrangements, eligibility and application steps directly with the school before acting.</p>{evidence?.sourceUrl || detail?.admissionsUrl ? <a href={evidence?.sourceUrl || detail?.admissionsUrl} target="_blank" rel="noopener noreferrer" className="brand-text-link">{school.name}: official admissions <ExternalLink size={16}/></a> : <p>This guide does not yet have a verified official admissions link.</p>}{!detail && !evidence && <p className="mt-6">A detailed cycle-specific admissions profile for this school is not yet verified here.</p>}</section>
     </>}
     </div><aside className="school-profile-sidebar"><p className="brand-eyebrow">Your next step</p><h2>Start with the school.</h2><p>Confirm the right entry year and assessment before choosing your preparation.</p>{(guide || evidence?.sourceUrl || detail?.admissionsUrl) && <a href={guide?.sources[0].href || evidence?.sourceUrl || detail?.admissionsUrl} target="_blank" rel="noopener noreferrer" className="brand-button">Official admissions <ExternalLink size={16}/></a>}<Link href="#preparation" className="brand-text-link">Find practice options <ChevronRight size={16}/></Link></aside></div>
-    <section className="school-related"><p className="brand-eyebrow">Continue exploring</p><h2>Related schools.</h2><div>{SCHOOLS.filter(rs=>rs.id!==school.id && rs.category===school.category).slice(0,4).map(rs=><Link key={rs.id} href={`/schools/${rs.id}`}><span>{rs.name}</span><ChevronRight size={18}/></Link>)}</div><Link href="/schools" className="brand-text-link mt-8">Back to all schools <ChevronRight size={16}/></Link></section>
+    <section className="school-related"><p className="brand-eyebrow">Continue exploring</p><h2>Related schools.</h2><div>{relatedSchools(school.id, school.category).map(rs=><Link key={rs.id} href={`/schools/${rs.id}`}><span>{rs.name}</span><ChevronRight size={18}/></Link>)}</div><Link href="/schools" className="brand-text-link mt-8">Back to all schools <ChevronRight size={16}/></Link></section>
   </main><SiteFooter/></>;
 }

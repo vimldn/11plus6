@@ -13,7 +13,7 @@ interface Props { params: Promise<{ subject: string }> }
 const PAGES: Record<Exclude<TopicPaperSubject, 'verbal'>, { label: string; title: string; description: string; intro: string; starterId: 'maths' | 'english'; starterLabel: string }> = {
   maths: {
     label: 'Maths',
-    title: 'Free 11+ Maths Practice Papers with Answers (PDF)',
+    title: '11 Plus Maths Papers: Free PDFs with Answers (11+)',
     description: 'Free printable 11+ maths practice papers with worked answers: number, fractions, percentages, geometry, measures and problem solving. For 2027 exams.',
     intro: 'Five free printable 11+ maths papers, each with a separate worked-answers booklet. Every question comes from our checked skill guides, so each answer explains the method as well as the result. Start untimed, mark the paper, then use the linked guide for any topic your child found hard.',
     starterId: 'maths',
@@ -21,7 +21,7 @@ const PAGES: Record<Exclude<TopicPaperSubject, 'verbal'>, { label: string; title
   },
   english: {
     label: 'English',
-    title: 'Free 11+ English Practice Papers with Answers (PDF)',
+    title: '11 Plus English Papers: Free PDFs with Answers (11+)',
     description: 'Free printable 11+ English practice papers with worked answers: spelling, grammar, punctuation, vocabulary and reading skills. For 2027 exams.',
     intro: 'Five free printable 11+ English papers, each with a separate worked-answers booklet. They cover spelling, grammar, punctuation, vocabulary and reading skills, using questions from our checked skill guides. Use them untimed first, then revisit the guide for any skill that needs more work.',
     starterId: 'english',
@@ -67,11 +67,11 @@ export default async function SubjectPapersPage({ params }: Props) {
       <main id="main-content" className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
         <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Practice papers', href: '/papers' }, { label: `${page.label} papers` }]} />
 
-        <h1 className="mt-6 text-4xl font-black tracking-tight text-slate-900 sm:text-5xl">Free 11+ {page.label.toLowerCase()} practice papers</h1>
+        <h1 className="mt-6 text-4xl font-black tracking-tight text-slate-900 sm:text-5xl">Free 11 Plus {subject === 'english' ? 'English' : 'maths'} papers with answers</h1>
         <p className="mt-5 text-lg leading-relaxed text-slate-700">{page.intro}</p>
         <p className="mt-4 leading-relaxed text-slate-700">
           {total} questions in all. Prefer to practise on screen? Try a <Link className="font-semibold text-indigo-700 underline" href="/mock-exams">free 11+ mock exam</Link> online, or work through the{' '}
-          <Link className="font-semibold text-indigo-700 underline" href={`/subjects/${subject}`}>11+ {page.label.toLowerCase()} topic guides</Link>. Looking for the other subject? See our{' '}
+          <Link className="font-semibold text-indigo-700 underline" href={`/subjects/${subject}`}>11+ {subject === 'english' ? 'English' : 'maths'} topic guides</Link>. Looking for the other subject? See our{' '}
           <Link className="font-semibold text-indigo-700 underline" href={`/papers/${other}`}>11+ {other === 'english' ? 'English' : 'maths'} practice papers</Link>.
         </p>
         <p className="mt-4 text-sm leading-6 text-slate-600">These are original practice papers, not official or past papers. For a specific school, check its <Link className="underline" href="/schools">school guide</Link> and official familiarisation materials.</p>

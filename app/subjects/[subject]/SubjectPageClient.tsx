@@ -36,8 +36,8 @@ export default function SubjectPageClient({ subject, children }: {
         <section className="editorial-masthead">
           <div className="editorial-masthead-inner">
             <div>
-              <p className="brand-eyebrow">11+ {subject.label} practice</p>
-              <h1>11+ {subject.label} practice.<br />One step at a time.</h1>
+              <p className="brand-eyebrow">One step at a time</p>
+              <h1>11 Plus {subject.label === 'Maths' ? 'maths' : subject.label === 'English' ? 'English' : subject.label.toLowerCase()} practice</h1>
               <p>{content.introduction}</p>
               <div className="flex flex-wrap items-center gap-5">
                 <Link className="brand-button" href={content.practiceHref}>{content.practiceLabel} <ArrowRight size={18} aria-hidden="true" /></Link>

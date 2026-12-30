@@ -1,17 +1,12 @@
 'use client';
 
-import React, { useState, useMemo, useEffect, useRef } from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
-import { officialSchoolPapers, schoolPaperEvidence } from '@/data/schoolPaperEvidence';
-import { SearchParamSync } from '@/components/SearchParamSync';
-import {
-  Search, GraduationCap, Building2, ChevronRight, Rocket,
-  BookOpen, MapPin, ClipboardList,
-} from 'lucide-react';
+import { officialSchoolPapers } from '@/data/schoolPaperEvidence';
+import { ChevronRight, ClipboardList } from 'lucide-react';
 import { PracticeResourceCatalogue } from '@/components/PracticeResourceCatalogue';
 import { TOPIC_PAPERS } from '@/lib/topicPapersList';
 import { PRINTABLE_PRACTICE } from '@/lib/printablePractice';
-import { practiceSessionHref, type PracticeSubject } from '@/lib/practiceSessionLinks';
 import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 
@@ -378,138 +373,28 @@ const SCHOOLS: SchoolEntry[] = [
   },
 ];
 
-const SUBJECT_LABELS: Record<string, string> = {
-  maths: 'Maths',
-  english: 'English',
-  verbal: 'Verbal Reasoning',
-  nonverbal: 'Non-Verbal Reasoning',
-};
 
-// ─── School Card ──────────────────────────────────────────────────────────────
 
-function SchoolCard({ school, highlighted }: { school: SchoolEntry; highlighted: boolean }) {
-  const isGrammar = school.category === 'grammar';
-  const cardRef = useRef<HTMLDivElement>(null);
-  const [isPulsing, setIsPulsing] = useState(false);
-
-  useEffect(() => {
-    if (!highlighted) return;
-    const t1 = setTimeout(() => setIsPulsing(true), 300);
-    const t2 = setTimeout(() => setIsPulsing(false), 2800);
-    return () => { clearTimeout(t1); clearTimeout(t2); };
-  }, [highlighted]);
-
-  const locationLabel = `${school.location.area} · ${school.gender === 'boys' ? 'Boys' : school.gender === 'girls' ? 'Girls' : 'Mixed'}`;
-
-  return (
-    <div
-      ref={cardRef}
-      className={`bg-white rounded-2xl border overflow-hidden transition-all duration-500 hover:shadow-md ${
-        isGrammar ? 'border-slate-200 hover:border-indigo-200' : 'border-slate-200 hover:border-emerald-200'
-      } ${isPulsing ? 'ring-4 ring-indigo-400 ring-offset-2 shadow-xl shadow-indigo-200 scale-[1.01]' : 'ring-0'}`}
-    >
-      {/* Card header */}
-      <div className={`p-4 border-b ${isGrammar ? 'bg-indigo-50 border-indigo-100' : 'bg-emerald-50 border-emerald-100'}`}>
-        <div className="flex items-start justify-between gap-2">
-          <div className="min-w-0">
-            <h3 className="font-black text-slate-900 text-sm leading-snug"><Link className="underline underline-offset-4" href={`/schools/${school.id}`}>{school.name}</Link></h3>
-            <div className="flex items-center gap-1 mt-1 text-xs text-slate-500">
-              <MapPin size={10} className="shrink-0" />
-              {locationLabel}
-            </div>
-          </div>
-          <Link
-              href={`/schools/${school.id}#sources`}
-              className={`shrink-0 text-[10px] font-bold flex items-center gap-0.5 px-2 py-1 rounded-lg border transition-colors ${
-                isGrammar
-                  ? 'text-indigo-600 border-indigo-200 hover:bg-indigo-100'
-                  : 'text-emerald-800 border-emerald-200 hover:bg-emerald-100'
-              }`}
-            >
-              Official sources →
-            </Link>
-        </div>
-        {schoolPaperEvidence[school.id] && <div className={`mt-2 inline-flex items-center gap-1 px-2.5 py-1 bg-white border rounded-lg text-[11px] font-medium ${
-          isGrammar ? 'border-indigo-100 text-indigo-700' : 'border-emerald-100 text-emerald-700'
-        }`}>
-          <BookOpen size={10} />
-          {`Assessment source checked ${schoolPaperEvidence[school.id].checkedAt}`}
-        </div>}
-      </div>
-
-      {/* Mock exam buttons */}
-      <div className="p-4">
-        <p className="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-3 flex items-center gap-1">
-          <ClipboardList size={10} /> Our general skill practice
-        </p>
-        <div className="flex flex-wrap gap-2">
-          {school.subjects.map((subjectId) => (
-            <Link
-              key={subjectId}
-              href={practiceSessionHref(subjectId as PracticeSubject)}
-              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold border-2 transition-all hover:scale-[1.02] active:scale-[0.98] ${
-                isGrammar
-                  ? 'border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 hover:border-indigo-400'
-                  : 'border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 hover:border-emerald-400'
-              }`}
-            >
-              <Rocket size={11} />
-              {SUBJECT_LABELS[subjectId] || subjectId}
-            </Link>
-          ))}
-        </div>
-
-      </div>
-    </div>
-  );
-}
+const PAPER_ROUTES: { test: string; start: string; href: string; then: [string, string][] }[] = [
+  { test: 'Kent Test', start: 'Kent Test guide and official materials', href: '/blog/kent-test-2027-guide', then: [['Maths papers', '/papers/maths'], ['English papers', '/papers/english'], ['verbal', '#verbal-printable'], ['non-verbal', '#nonverbal-printable']] },
+  { test: 'Buckinghamshire Transfer Test', start: 'Buckinghamshire guide', href: '/blog/buckinghamshire-11-plus-guide-2027', then: [['Verbal', '#verbal-printable'], ['maths', '/papers/maths'], ['non-verbal', '#nonverbal-printable']] },
+  { test: 'CSSE (Essex)', start: 'CSSE guide and free official papers', href: '/blog/csse-11-plus-essex-guide-2027', then: [['English papers', '/papers/english'], ['maths papers', '/papers/maths']] },
+  { test: 'Birmingham and West Midlands', start: 'West Midlands guide', href: '/blog/birmingham-west-midlands-11-plus-guide-2027', then: [['English', '/papers/english'], ['maths', '/papers/maths'], ['verbal', '#verbal-printable'], ['non-verbal', '#nonverbal-printable']] },
+  { test: 'Sutton SET or Tiffin', start: 'Tiffin guide and sample questions', href: '/schools/tiffin', then: [['English papers', '/papers/english'], ['maths papers', '/papers/maths']] },
+  { test: 'Independent schools', start: 'Official sample papers by school', href: '/blog/best-11-plus-practice-papers-and-past-papers', then: [['Problem-solving maths', '/papers/maths'], ['English papers', '/papers/english']] },
+];
 
 // ─── Main Page ────────────────────────────────────────────────────────────────
 
 function PapersPageInner() {
-  const [query, setQuery] = useState('');
-  const highlightId = new URLSearchParams(query).get('highlight') || '';
-
-  const [search, setSearch] = useState('');
-  const [filter, setFilter] = useState<'all' | 'grammar' | 'private'>('all');
-
-  // Refs map: schoolId -> div element, used for scroll-to on highlight
-  const cardRefs = useRef<Record<string, HTMLDivElement | null>>({});
-
-  // When highlight param is present, scroll to that card after mount
-  useEffect(() => {
-    if (!highlightId) return;
-    const el = cardRefs.current[highlightId];
-    if (el) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  }, [highlightId]);
-
-  const filtered = useMemo(() => {
-    return SCHOOLS.filter((s) => {
-      const q = search.toLowerCase();
-      const locationStr = `${s.location.area} ${s.location.city}`.toLowerCase();
-      const matchesSearch =
-        s.name.toLowerCase().includes(q) ||
-        s.shortName.toLowerCase().includes(q) ||
-        locationStr.includes(q);
-      const matchesFilter = filter === 'all' || s.category === filter;
-      return matchesSearch && matchesFilter;
-    });
-  }, [search, filter]);
-
   const [schoolLookup, setSchoolLookup] = useState('');
   const lookup = schoolLookup.trim().toLowerCase();
   const schoolMatches = lookup ? SCHOOLS.filter(s =>
     [s.name, s.shortName, s.location.area, s.location.city].some(value => value.toLowerCase().includes(lookup))
   ).slice(0, 6) : [];
 
-  const grammarSchools = filtered.filter((s) => s.category === 'grammar');
-  const privateSchools = filtered.filter((s) => s.category === 'private');
-
   return (
     <>
-      <SearchParamSync onChange={setQuery} />
       <SiteNav />
 
       <main id="main-content" className="bg-white min-h-screen">
@@ -521,29 +406,12 @@ function PapersPageInner() {
               <ClipboardList size={12} /> Original practice & official sources
             </div>
             <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight mb-4">
-              Free 11+ practice papers and answers
+              Free 11 Plus practice papers with answers
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-slate-700">
               Download a question booklet and its worked answers. Every paper is free: enter your name and email once to open them all.
             </p>
-            <div className="mt-5 max-w-xl rounded-xl border border-emerald-900/15 bg-emerald-50 p-4">
-              <label htmlFor="paper-school-lookup" className="block font-bold text-emerald-950">Find free resources for your school</label>
-              <input id="paper-school-lookup" type="search" value={schoolLookup} onChange={e => setSchoolLookup(e.target.value)} placeholder="Search by school or town, e.g. Tiffin" className="mt-2 w-full rounded-lg border border-slate-400 bg-white px-3 py-2 text-base" />
-              {lookup && (schoolMatches.length ? <ul aria-label="Matching school guides" className="mt-2 grid gap-1">
-                {schoolMatches.map(s => <li key={s.id}><Link className="inline-block py-1 font-semibold text-emerald-950 underline underline-offset-4" href={`/schools/${s.id}#school-papers`}>{s.name}</Link></li>)}
-              </ul> : <p className="mt-2 text-sm" role="status">No matches. Try the school’s town or a shorter name.</p>)}
-              <Link href="/schools" className="mt-2 inline-block text-sm font-semibold underline underline-offset-4">Browse all school guides</Link>
-            </div>
-            <div id="official-school-papers" className="mt-5 scroll-mt-24">
-              <h2 className="text-lg font-bold">Official papers by school</h2>
-              <p className="mt-1 text-sm">Start with the school’s own published samples. These are separate from the general practice below.</p>
-              <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-                {Object.entries(officialSchoolPapers).map(([id, school]) => <li key={id}><Link className="underline underline-offset-4" href={`/schools/${id}#school-papers`}>{school.name} sample papers</Link></li>)}
-                <li><Link className="underline underline-offset-4" href="/schools/tiffin#school-papers">Tiffin School sample papers</Link></li>
-                <li><Link className="underline underline-offset-4" href="/schools/qe-boys#school-papers">Queen Elizabeth’s School sample materials</Link></li>
-              </ul>
-            </div>
-            <h2 id="free-papers-by-subject" className="mt-7 scroll-mt-24 text-xl font-bold">General practice by subject</h2>
+            <h2 id="free-papers-by-subject" className="mt-7 scroll-mt-24 text-xl font-bold">11 Plus papers by subject</h2>
             <p className="mt-3 max-w-3xl leading-7 text-slate-700">
               Thirteen free printable papers, each with a separate worked-answers booklet. Browse all{' '}
               <Link className="font-semibold underline underline-offset-4" href="/papers/maths">11+ maths practice papers</Link> and{' '}
@@ -563,7 +431,7 @@ function PapersPageInner() {
                 );
               })}
             </ul>
-            <h3 className="mt-7 text-lg font-bold">Topic papers</h3>
+            <h3 className="mt-7 text-lg font-bold">11 Plus papers by topic</h3>
             <ul aria-label="Download free 11+ topic papers" className="mt-4 grid max-w-4xl gap-3 sm:grid-cols-2">
               {TOPIC_PAPERS.map(paper => (
                 <li key={paper.id} className="rounded-xl border border-slate-200 bg-white p-4">
@@ -576,6 +444,23 @@ function PapersPageInner() {
                 </li>
               ))}
             </ul>
+            <div className="mt-9 max-w-xl rounded-xl border border-emerald-900/15 bg-emerald-50 p-4">
+              <label htmlFor="paper-school-lookup" className="block font-bold text-emerald-950">Find free resources for your school</label>
+              <input id="paper-school-lookup" type="search" value={schoolLookup} onChange={e => setSchoolLookup(e.target.value)} placeholder="Search by school or town, e.g. Tiffin" className="mt-2 w-full rounded-lg border border-slate-400 bg-white px-3 py-2 text-base" />
+              {lookup && (schoolMatches.length ? <ul aria-label="Matching school guides" className="mt-2 grid gap-1">
+                {schoolMatches.map(s => <li key={s.id}><Link className="inline-block py-1 font-semibold text-emerald-950 underline underline-offset-4" href={`/schools/${s.id}#school-papers`}>{s.name}</Link></li>)}
+              </ul> : <p className="mt-2 text-sm" role="status">No matches. Try the school’s town or a shorter name.</p>)}
+              <Link href="/schools" className="mt-2 inline-block text-sm font-semibold underline underline-offset-4">Browse all school guides</Link>
+            </div>
+            <div id="official-school-papers" className="mt-5 scroll-mt-24">
+              <h2 className="text-lg font-bold">Official papers by school</h2>
+              <p className="mt-1 text-sm">Start with the school’s own published samples. These are separate from our own papers above.</p>
+              <ul className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+                {Object.entries(officialSchoolPapers).map(([id, school]) => <li key={id}><Link className="underline underline-offset-4" href={`/schools/${id}#school-papers`}>{school.name} sample papers</Link></li>)}
+                <li><Link className="underline underline-offset-4" href="/schools/tiffin#school-papers">Tiffin School sample papers</Link></li>
+                <li><Link className="underline underline-offset-4" href="/schools/qe-boys#school-papers">Queen Elizabeth’s School sample materials</Link></li>
+              </ul>
+            </div>
             <p className="mt-5 max-w-2xl text-sm leading-6 text-slate-700"><Link className="font-semibold underline underline-offset-4" href="/blog/what-to-do-with-a-practice-paper-after-marking">Marked a paper? Choose what to teach or practise next.</Link></p>
             <nav className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-emerald-900" aria-label="More ways to practise">
               <a className="underline underline-offset-4" href="#printable-papers">Preview the questions</a>
@@ -597,87 +482,21 @@ function PapersPageInner() {
           </div>
         </section>
 
-        {/* ── Search & Filter ── */}
-        <section id="school-guides" className="max-w-6xl mx-auto scroll-mt-24 px-4 py-8" aria-labelledby="school-guides-title">
-          <p className="brand-eyebrow">Know the assessment</p><h2 id="school-guides-title" className="mt-3 text-3xl font-bold">Find your school’s guidance.</h2><p className="mt-4 mb-7 max-w-3xl leading-7 text-slate-600">Research the subjects, entry year and official sources before choosing practice. The skill links below open our general practice; they are not school-specific papers or a verified list of each school’s requirements.</p>
-          <div className="flex flex-col sm:flex-row gap-3 mb-8">
-            <div className="relative flex-1">
-              <Search size={16} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400" />
-              <input
-                type="text"
-                aria-label="Search school guides by name or location"
-                placeholder="Search by school name or location…"
-                value={search}
-                onChange={(e) => setSearch(e.target.value)}
-                className="w-full pl-10 pr-4 py-3 rounded-xl border border-slate-200 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-300 bg-white"
-              />
-            </div>
-            <div className="flex gap-2">
-              {(['all', 'grammar', 'private'] as const).map((f) => (
-                <button
-                  key={f}
-                  type="button"
-                  aria-pressed={filter === f}
-                  onClick={() => setFilter(f)}
-                  className={`px-4 py-2.5 rounded-xl text-sm font-bold capitalize transition-all border ${
-                    filter === f
-                      ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
-                      : 'bg-white text-slate-600 border-slate-200 hover:border-slate-300'
-                  }`}
-                >
-                  {f === 'all' ? 'All Schools' : f === 'grammar' ? 'Grammar' : 'Independent'}
-                </button>
-              ))}
-            </div>
-          </div>
-
-          {filtered.length === 0 && (
-            <div className="text-center py-16 text-slate-400">
-              <Search size={32} className="mx-auto mb-3 opacity-30" />
-              <p className="font-semibold">No schools found for &ldquo;{search}&rdquo;</p>
-            </div>
-          )}
+        <section id="school-guides" className="mx-auto max-w-6xl scroll-mt-24 px-6 py-10" aria-labelledby="which-papers-title">
+          <h2 id="which-papers-title" className="text-3xl font-bold">Which 11 Plus papers should you use?</h2>
+          <p className="mt-4 max-w-3xl leading-7 text-slate-700">Match the paper to the test your child will sit. A child preparing for Essex needs written English and maths. A child preparing for Kent also needs reasoning.</p>
+          <div className="mt-6 overflow-x-auto rounded-xl border border-slate-200"><table className="w-full min-w-[640px] border-collapse text-left text-sm leading-6">
+            <thead className="bg-slate-100"><tr><th scope="col" className="px-4 py-3">Your test</th><th scope="col" className="px-4 py-3">Start with</th><th scope="col" className="px-4 py-3">Then practise</th></tr></thead>
+            <tbody>{PAPER_ROUTES.map(row => <tr key={row.test} className="border-t border-slate-200 align-top"><th scope="row" className="px-4 py-3 font-semibold">{row.test}</th>
+              <td className="px-4 py-3"><Link className="underline underline-offset-4" href={row.href}>{row.start}</Link></td>
+              <td className="px-4 py-3">{row.then.map(([label, href], i) => <span key={href}>{i > 0 && ', '}<Link className="underline underline-offset-4" href={href}>{label}</Link></span>)}</td></tr>)}</tbody>
+          </table></div>
+          <h3 className="mt-9 text-xl font-bold">Are these 11 Plus past papers?</h3>
+          <p className="mt-3 max-w-3xl leading-7 text-slate-700">No. They are original practice papers. Most 11 Plus tests are never published, but some schools release real past papers or official samples. We list them in our guide to <Link className="font-semibold underline underline-offset-4" href="/blog/best-11-plus-practice-papers-and-past-papers">11 Plus past papers and official sample papers</Link>.</p>
+          <h3 className="mt-7 text-xl font-bold">How many papers should my child do?</h3>
+          <p className="mt-3 max-w-3xl leading-7 text-slate-700">One paper, marked and corrected, teaches more than three done in a row. Work out the percentage with our <Link className="font-semibold underline underline-offset-4" href="/11-plus-score-calculator">score calculator</Link>, find the weakest topic and practise that before the next paper.</p>
+          <p className="mt-6"><Link className="font-semibold underline underline-offset-4" href="/schools">Find your school’s test in the school guides</Link></p>
         </section>
-
-        {/* ── Grammar Schools ── */}
-        {grammarSchools.length > 0 && (
-          <section className="max-w-6xl mx-auto px-4 pb-10">
-            <div className="flex items-center gap-3 mb-5">
-              <div className="w-8 h-8 rounded-lg bg-indigo-100 flex items-center justify-center">
-                <GraduationCap size={16} className="text-indigo-600" />
-              </div>
-              <h2 className="text-xl font-black text-slate-900">Grammar Schools</h2>
-              <span className="px-2.5 py-0.5 text-xs font-bold bg-indigo-100 text-indigo-700 rounded-full">{grammarSchools.length}</span>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {grammarSchools.map((school) => (
-                <div key={school.id} ref={(el) => { cardRefs.current[school.id] = el; }}>
-                  <SchoolCard school={school} highlighted={school.id === highlightId} />
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* ── Independent Schools ── */}
-        {privateSchools.length > 0 && (
-          <section className="max-w-6xl mx-auto px-4 pb-20">
-            <div className="flex items-center gap-3 mb-5">
-              <div className="w-8 h-8 rounded-lg bg-emerald-100 flex items-center justify-center">
-                <Building2 size={16} className="text-emerald-600" />
-              </div>
-              <h2 className="text-xl font-black text-slate-900">Independent Schools</h2>
-              <span className="px-2.5 py-0.5 text-xs font-bold bg-emerald-100 text-emerald-700 rounded-full">{privateSchools.length}</span>
-            </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              {privateSchools.map((school) => (
-                <div key={school.id} ref={(el) => { cardRefs.current[school.id] = el; }}>
-                  <SchoolCard school={school} highlighted={school.id === highlightId} />
-                </div>
-              ))}
-            </div>
-          </section>
-        )}
 
         {/* ── CTA ── */}
         <section className="bg-indigo-50 border-t border-indigo-100 py-14 px-4">

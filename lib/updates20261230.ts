@@ -100,11 +100,76 @@ const LINKS: [slugs: string[], text: string][] = [
   [['what-exams-do-grammar-schools-use-gl-cem-schools-own', 'how-different-are-11-plus-exams-by-region'], 'For the two best-known formats side by side, read [GL and CEM: what is the difference?](/blog/gl-vs-cem-11-plus-what-is-the-difference)'],
   [['are-grammar-schools-better-than-other-state-schools', 'what-are-the-pros-and-cons-of-grammar-schools'], 'See also [the GCSE and A level results grammar schools get](/blog/what-gcse-and-a-level-results-do-grammar-schools-get).'],
   [['how-hard-is-the-11-plus-exam', 'what-topics-are-in-11-plus-maths'], 'Not sure if your child is at the right level? Read [what KS2 level is needed for the 11 Plus](/blog/what-level-of-ks2-is-needed-for-the-11-plus).'],
+  [['how-many-children-pass-the-11-plus-pass-rate', 'what-level-of-ks2-is-needed-for-the-11-plus', 'what-score-do-you-need-to-get-into-a-grammar-school', 'kent-test-2027-guide', 'buckinghamshire-11-plus-guide-2027'], `Have a result or a practice mark to check? Use the [11 Plus score calculator](/11-plus-score-calculator).`],
+  [['what-is-11-plus-verbal-reasoning'], 'Ready to try some? Go to [11 Plus verbal reasoning practice questions](/subjects/verbal-reasoning).'],
+  [['what-is-11-plus-non-verbal-reasoning'], 'Ready to try some? Go to [11 Plus non-verbal reasoning practice](/subjects/non-verbal-reasoning).'],
+  [['when-do-you-apply-for-grammar-school-places', 'what-is-the-timeline-for-grammar-school-admissions', 'what-age-do-children-sit-the-11-plus', 'how-to-register-my-child-for-the-11-plus'], 'For dates by area, see our table of [11 Plus exam dates for 2027](/exam-dates).'],
   [['do-independent-schools-use-the-11-plus'], 'Some schools select years before entry. See how it works at [Eton](/schools/eton), [Westminster](/schools/westminster), [St Paul’s](/schools/st-pauls) and [Dulwich College](/schools/dulwich-college).'],
 ];
 
+const CALC = '/11-plus-score-calculator';
+OPENINGS['how-is-the-11-plus-scored-and-marked'].blocks.push(
+  h2('What is the highest score in the 11 Plus?'),
+  p(`There is no single maximum, because each area uses its own scale. In Kent, each of the three tests is scored from 69 to 141, so the highest total is 423. In Buckinghamshire, standardised scores run from 60 to 170. You can check a result with our [11 Plus score calculator](${CALC}).`),
+  h2('What is the 11 Plus pass mark?'),
+  p('It changes by area. For the test taken in 2026, Kent needed 345 or more in total with at least 111 in each test. Buckinghamshire needed 121. Neither guarantees a place, because schools then apply their own admissions rules.'),
+);
+OPENINGS['how-many-grammar-schools-are-there-in-england'] = { blocks: [
+  h2('How many grammar schools are there in the UK?'),
+  { type: 'table', headers: ['Nation', 'State grammar schools'], rows: [
+    ['England', '163 (January 2026 census)'],
+    ['Northern Ireland', '66 or 67, depending on the source'],
+    ['Wales', 'None'],
+    ['Scotland', 'None'],
+  ] },
+  p('That makes about 230 across the UK. The Northern Ireland figure comes from the [Good Schools Guide](https://goodschoolsguide.co.uk/choosing-a-school/grammar-schools), which lists 67; another published count gives 66. Some schools in Wales and Scotland keep “grammar” in their name but do not select by ability.'),
+] };
+const official = (label: string, href: string) => `[${label}](${href})`;
+OPENINGS['best-11-plus-practice-papers-and-past-papers'] = { drop: [0, 1, 2], blocks: [
+  p('Real 11 Plus past papers are hard to find, because most test providers never publish them. Some independent schools do, and most test areas offer a free official sample. This page lists both, with every link going to the school or test provider that published it.'),
+  h2('Independent school 11 Plus papers'),
+  { type: 'table', headers: ['School', 'What is available', 'Subjects'], rows: [
+    ['Manchester Grammar School', official('Past entrance exam papers, from the admissions page', 'https://www.mgs.org/admissions/'), 'Maths and English'],
+    ['Latymer Upper School', official('Sample 11+ papers', 'https://www.latymer-upper.org/admissions/sample-11-papers/'), 'See the school’s page'],
+    ['St Paul’s Girls’ School', official('Sample papers for 2027 entry', 'https://spgs.org/admissions/11-entry/'), 'English, maths, general comprehension'],
+    ['Merchant Taylors’ School', official('Specimen papers', 'https://www.mtsn.org.uk/admissions/joining-at-11/specimen-entrance-papers/'), 'English and maths'],
+    ['Solihull School', official('11+ sample papers', 'https://www.solsch.org.uk/admissions-new/samplepapers/11'), 'Maths and two English papers'],
+    ['Bancroft’s School', official('2017 maths paper (PDF)', 'https://www.bancrofts.org/wp-content/uploads/2018/05/2017-11-Maths-Complete-1.pdf'), 'Maths'],
+    ['Epsom College', official('Maths sample paper (PDF)', 'https://www.epsomcollege.org.uk/wp-content/uploads/2022/06/11-Maths-Sample-Paper.pdf'), 'Maths'],
+    ['John Lyon School', official('Maths sample paper (PDF)', 'https://www.johnlyon.org/wp-content/uploads/11-Plus-Mathemtics-Sample-Paper.pdf'), 'Maths'],
+    ['Dulwich College', official('Creative writing specimen and online familiarisation', 'https://www.dulwich.org.uk/admissions/year-7-entry'), 'English writing, online test sections'],
+    ['St Paul’s School', official('11+ syllabus (PDF); no papers are sent out', 'https://www.stpaulsschool.org.uk/wp-content/uploads/2025/12/11-plus-syllabus-2026.pdf'), 'English and maths'],
+  ] },
+  p('Older papers are still useful for practice, but the format may have changed. Check what your school tests now before you set one under timed conditions.'),
+  h2('Grammar school sample papers'),
+  { type: 'table', headers: ['School', 'What is available', 'Our guide'], rows: [
+    ['Tiffin School', official('English and maths familiarisation booklets', 'https://www.questassessments.com/parent-guidance-consortium/tiffin-11-plus'), '[Tiffin 11+ guide](/schools/tiffin)'],
+    ['The Latymer School', official('English samples with answers', 'https://www.latymer.co.uk/north-london-grammar-school-admissions/year-7/sample-papers'), '[Latymer 11+ guide](/schools/latymer)'],
+    ['Queen Elizabeth’s School, Barnet', official('English and maths sample materials', 'https://www.qebarnet.co.uk/admissions-information/sample-test-papers/'), '[QE Boys 11+ guide](/schools/qe-boys)'],
+  ] },
+] };
+
+const TITLES: Record<string, string> = {
+  'best-11-plus-practice-papers-and-past-papers': '11 Plus Past Papers and Free Official Sample Papers',
+  'how-many-grammar-schools-are-there-in-england': 'How Many Grammar Schools Are There in England and the UK?',
+};
+
+const DESCS: Record<string, string> = {
+  'best-11-plus-practice-papers-and-past-papers': 'Free 11 Plus past papers and official samples from independent schools, grammar schools and test providers, linked at the source.',
+  'how-many-grammar-schools-are-there-in-england': 'England has 163 state grammar schools and Northern Ireland has about 67. See the official source and how the count is made.',
+};
+
+const PERSONA = /fictional editorial persona/;
+const fixText = (text: string) => text.replace(/ without (an|a mandatory) email gate/, ', free, after you give a name and email once');
+
 export function applyUpdates20261230(posts: BlogPost[]): BlogPost[] {
-  return posts.map((post) => {
+  return posts.map((original) => {
+    const post: BlogPost = {
+      ...original,
+      title: TITLES[original.slug] ?? original.title,
+      desc: DESCS[original.slug] ?? original.desc,
+      content: original.content.filter((b, i) => !('text' in b && PERSONA.test(b.text)) || OPENINGS[original.slug]?.drop?.includes(i)).map((b) => ('text' in b ? { ...b, text: fixText(b.text) } : b)),
+    };
     const links = LINKS.filter(([slugs]) => slugs.includes(post.slug)).map(([, text]) => p(text));
     const opening = OPENINGS[post.slug];
     if (!links.length && !opening) return post;

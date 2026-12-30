@@ -50,7 +50,7 @@ export const homepageSchemas = [
     '@type': 'WebPage',
     '@id': `${BASE}/#webpage`,
     url: BASE,
-    name: 'Free 11+ Mock Exams & Practice Papers | 11 Plus Exam Papers',
+    name: '11 Plus Exam Papers: Free Practice Papers and Mock Exams',
     description:
       'Free 11+ practice papers, worked answers, mock exams and school admission guides.',
     isPartOf: { '@id': `${BASE}/#website` },

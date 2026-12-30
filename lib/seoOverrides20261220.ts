@@ -18,9 +18,9 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
       'There is no single national 11 Plus pass rate. See how local qualification rates work, why they differ by area and how to work out your real odds.',
   },
   'how-many-grammar-schools-are-there-in-england': {
-    title: 'How Many Grammar Schools Are There in England? (2026)',
+    title: 'How Many Grammar Schools Are There in the UK? (2026)',
     description:
-      'England has 163 state grammar schools (January 2026 census). See where they are, how the count is made and what the official total leaves out.',
+      'England has 163 state grammar schools and Northern Ireland about 67. Wales and Scotland have none. See how the official 2026 count is made.',
   },
   '11-plus-ough-spelling': {
     title: 'Ough Words: List, Sounds and Spelling Practice',
@@ -90,7 +90,7 @@ export const SEO_OVERRIDES_20261220: Record<string, SeoOverride> = {
   'best-11-plus-practice-papers-and-past-papers': {
     title: '11 Plus Past Papers: Free Official Sample Papers (2027)',
     description:
-      'Where to find free official 11+ sample and familiarisation papers for GL, Kent, Buckinghamshire, CSSE and West Midlands tests, plus 13 free practice papers.',
+      'Free 11 Plus past papers and official samples from independent and grammar schools, plus GL, Kent, Bucks and CSSE materials. Links go to the publisher.',
   },
   'best-books-for-11-plus-preparation': {
     title: 'Best 11 Plus Books for 2027: What to Buy for Each Need',
