@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import { ACCESS_COOKIE, ACCESS_DAYS, ACCESS_VALUE, safePaper } from '@/lib/paperAccess';
 import { deliverLead } from '@/lib/leadDelivery';
+import { emailProblem, looksRandom } from '@/lib/spamCheck';
 
 export async function POST(req: Request) {
   let body: Record<string, unknown>;
@@ -14,6 +15,11 @@ export async function POST(req: Request) {
   const paper = safePaper(String(body.paper || ''));
   if (name.length < 2 || /https?:|[<>]/i.test(name)) return NextResponse.json({ error: 'Please enter your name.' }, { status: 400 });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return NextResponse.json({ error: 'Please enter a valid email address.' }, { status: 400 });
+  if (looksRandom(name)) return NextResponse.json({ error: 'Please enter your name.' }, { status: 400 });
+  const problem = emailProblem(email);
+  if (problem) return NextResponse.json({ error: problem }, { status: 400 });
+  // People take longer than two seconds to fill this in. Bots do not.
+  if (typeof body.elapsed === 'number' && body.elapsed < 2000) return NextResponse.json({ error: 'Please try again.' }, { status: 400 });
 
   const requestedUpdates = body.updates === true;
   const delivered = await deliverLead({

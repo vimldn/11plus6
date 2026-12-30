@@ -1,5 +1,5 @@
 'use client';
-import { useCallback, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { SearchParamSync } from '@/components/SearchParamSync';
 import { trackEvent } from '@/lib/analytics';
@@ -11,6 +11,8 @@ export default function PaperAccessForm() {
   const [paper, setPaper] = useState<string | null>(null);
   const [state, setState] = useState<'idle' | 'sending' | 'done'>('idle');
   const [error, setError] = useState('');
+  const opened = useRef(0);
+  useEffect(() => { opened.current = Date.now(); }, []);
   const onQuery = useCallback((query: string) => setPaper(safePaper(new URLSearchParams(query).get('paper'))), []);
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
@@ -20,7 +22,7 @@ export default function PaperAccessForm() {
     try {
       const res = await fetch('/api/paper-access', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: data.get('name'), email: data.get('email'), updates: data.get('updates') === 'on', website: data.get('website'), paper }),
+        body: JSON.stringify({ name: data.get('name'), email: data.get('email'), updates: data.get('updates') === 'on', website: data.get('website'), elapsed: opened.current ? Date.now() - opened.current : undefined, paper }),
       });
       if (!res.ok) throw new Error((await res.json().catch(() => null))?.error || 'Something went wrong. Please try again.');
       trackEvent('resource_request', { source_path: '/paper-access' });

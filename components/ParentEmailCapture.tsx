@@ -43,6 +43,11 @@ export function ParentEmailCapture({ context, onDismiss, variant = 'inline' }: P
           source: 'parent-email-capture',
         }),
       });
+      if (res.status === 400) {
+        setError((await res.json().catch(() => null))?.error || 'Please check your email address.');
+        setState('error');
+        return;
+      }
       if (!res.ok) throw new Error('Submission failed');
       trackEvent('resource_request', { source_path: window.location.pathname });
       setState('success');

@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { deliverLead } from '@/lib/leadDelivery';
+import { emailProblem, looksRandom } from '@/lib/spamCheck';
 
 export async function POST(req: Request) {
   try {
@@ -27,6 +28,8 @@ export async function POST(req: Request) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) {
       return NextResponse.json({ error: 'A valid parent or carer email address is required.' }, { status: 400 });
     }
+    const problem = emailProblem(payload.email) ?? (looksRandom(payload.parentName) || looksRandom(payload.childName) ? 'Please enter your name.' : null);
+    if (problem) return NextResponse.json({ error: problem }, { status: 400 });
     if (!(await deliverLead(payload))) {
       return NextResponse.json({ error: 'Your enquiry could not be delivered. Please try again or email us.' }, { status: 502 });
     }

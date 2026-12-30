@@ -375,11 +375,31 @@ const SCHOOLS: SchoolEntry[] = [
 
 
 
+const PAPER_FAQS: [string, React.ReactNode][] = [
+  ['Are these 11 Plus papers really free?', <>Yes. Give your name and email once and every paper opens, with its answers. There is nothing to pay and no trial.</>],
+  ['Are these real 11 Plus past papers?', <>No. They are our own practice papers. Most 11 Plus tests are never published, but some schools release past papers or official samples. We link to those in our guide to <Link className="font-semibold underline underline-offset-4" href="/blog/best-11-plus-practice-papers-and-past-papers">11 Plus past papers and sample papers</Link>.</>],
+  ['Do the papers come with answers?', <>Yes. Each one has a separate booklet that shows the working, not just the final answer, so you can see where a mark was lost.</>],
+  ['What age are they for?', <>Mostly Year 5 and the start of Year 6. A confident Year 4 child can try the starter sets, without a clock.</>],
+  ['How many papers should my child do?', <>One paper that is marked and talked through teaches more than three done in a row. One a week is plenty for most of Year 5. See <Link className="font-semibold underline underline-offset-4" href="/blog/how-many-hours-a-week-should-my-child-study-for-11-plus">how much preparation is too much</Link>.</>],
+  ['What is a good score on a practice paper?', <>There is no pass mark for our papers. Put the result into our <Link className="font-semibold underline underline-offset-4" href="/11-plus-score-calculator">score calculator</Link> to get a percentage, then look at which questions went wrong. That matters more than the total.</>],
+  ['Will these papers match my child’s test?', <>They cover the same skills, but no practice paper copies the real thing. Check <Link className="font-semibold underline underline-offset-4" href="/blog/how-different-are-11-plus-exams-by-region">which test your area uses</Link> first, then use its official samples to learn the layout.</>],
+];
+
+const USE_STEPS: [string, string][] = [
+  ['Start without a clock', 'Let your child finish one starter set in their own time. You want to see what they can do, not how fast.'],
+  ['Mark it together the same day', 'Use the worked answers. Ask your child to explain one right answer and one wrong one.'],
+  ['Sort the mistakes', 'Was it a topic they have not learned, a slip, or running out of time? Each one needs a different fix.'],
+  ['Fix one topic', 'Use a topic paper or a short lesson on the weakest area before the next full paper.'],
+  ['Add the clock later', 'Bring in timing in the last three months, once the methods are secure.'],
+];
+
 const PAPER_ROUTES: { test: string; start: string; href: string; then: [string, string][] }[] = [
   { test: 'Kent Test', start: 'Kent Test guide and official materials', href: '/blog/kent-test-2027-guide', then: [['Maths papers', '/papers/maths'], ['English papers', '/papers/english'], ['verbal', '#verbal-printable'], ['non-verbal', '#nonverbal-printable']] },
   { test: 'Buckinghamshire Transfer Test', start: 'Buckinghamshire guide', href: '/blog/buckinghamshire-11-plus-guide-2027', then: [['Verbal', '#verbal-printable'], ['maths', '/papers/maths'], ['non-verbal', '#nonverbal-printable']] },
   { test: 'CSSE (Essex)', start: 'CSSE guide and free official papers', href: '/blog/csse-11-plus-essex-guide-2027', then: [['English papers', '/papers/english'], ['maths papers', '/papers/maths']] },
   { test: 'Birmingham and West Midlands', start: 'West Midlands guide', href: '/blog/birmingham-west-midlands-11-plus-guide-2027', then: [['English', '/papers/english'], ['maths', '/papers/maths'], ['verbal', '#verbal-printable'], ['non-verbal', '#nonverbal-printable']] },
+  { test: 'Trafford, Gloucestershire or Reading (FSCE)', start: 'FSCE guide', href: '/blog/fsce-11-plus-guide-2027', then: [['English papers', '/papers/english'], ['maths papers', '/papers/maths']] },
+  { test: 'Slough, Bexley, Wirral or Dorset (Quest)', start: 'Quest guide', href: '/blog/quest-11-plus-guide-2027', then: [['English', '/papers/english'], ['maths', '/papers/maths'], ['verbal', '#verbal-printable']] },
   { test: 'Sutton SET or Tiffin', start: 'Tiffin guide and sample questions', href: '/schools/tiffin', then: [['English papers', '/papers/english'], ['maths papers', '/papers/maths']] },
   { test: 'Independent schools', start: 'Official sample papers by school', href: '/blog/best-11-plus-practice-papers-and-past-papers', then: [['Problem-solving maths', '/papers/maths'], ['English papers', '/papers/english']] },
 ];
@@ -409,11 +429,11 @@ function PapersPageInner() {
               Free 11 Plus practice papers with answers
             </h1>
             <p className="max-w-2xl text-lg leading-relaxed text-slate-700">
-              Download a question booklet and its worked answers. Every paper is free: enter your name and email once to open them all.
+              Thirteen free 11 Plus papers in maths, English, verbal and non-verbal reasoning. Print the questions, then use the worked answers to mark them. Enter your name and email once to open them all.
             </p>
             <h2 id="free-papers-by-subject" className="mt-7 scroll-mt-24 text-xl font-bold">11 Plus papers by subject</h2>
             <p className="mt-3 max-w-3xl leading-7 text-slate-700">
-              Thirteen free printable papers, each with a separate worked-answers booklet. Browse all{' '}
+              Each paper has a separate worked-answers booklet. Browse all{' '}
               <Link className="font-semibold underline underline-offset-4" href="/papers/maths">11+ maths practice papers</Link> and{' '}
               <Link className="font-semibold underline underline-offset-4" href="/papers/english">11+ English practice papers</Link>, or start with the four starter sets below.
             </p>
@@ -491,11 +511,19 @@ function PapersPageInner() {
               <td className="px-4 py-3"><Link className="underline underline-offset-4" href={row.href}>{row.start}</Link></td>
               <td className="px-4 py-3">{row.then.map(([label, href], i) => <span key={href}>{i > 0 && ', '}<Link className="underline underline-offset-4" href={href}>{label}</Link></span>)}</td></tr>)}</tbody>
           </table></div>
-          <h3 className="mt-9 text-xl font-bold">Are these 11 Plus past papers?</h3>
-          <p className="mt-3 max-w-3xl leading-7 text-slate-700">No. They are original practice papers. Most 11 Plus tests are never published, but some schools release real past papers or official samples. We list them in our guide to <Link className="font-semibold underline underline-offset-4" href="/blog/best-11-plus-practice-papers-and-past-papers">11 Plus past papers and official sample papers</Link>.</p>
-          <h3 className="mt-7 text-xl font-bold">How many papers should my child do?</h3>
-          <p className="mt-3 max-w-3xl leading-7 text-slate-700">One paper, marked and corrected, teaches more than three done in a row. Work out the percentage with our <Link className="font-semibold underline underline-offset-4" href="/11-plus-score-calculator">score calculator</Link>, find the weakest topic and practise that before the next paper.</p>
           <p className="mt-6"><Link className="font-semibold underline underline-offset-4" href="/schools">Find your school’s test in the school guides</Link></p>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-6 py-8" aria-labelledby="how-to-use-title">
+          <h2 id="how-to-use-title" className="text-3xl font-bold">How to use 11 Plus practice papers</h2>
+          <p className="mt-4 max-w-3xl leading-7 text-slate-700">A paper shows you what your child can and cannot do yet. The learning happens afterwards, when you go through it.</p>
+          <ol className="mt-6 max-w-3xl space-y-4">{USE_STEPS.map(([title, text], i) => <li key={title} className="border-l-4 border-emerald-700 pl-4 leading-7 text-slate-700"><strong className="text-slate-900">{i + 1}. {title}.</strong> {text}</li>)}</ol>
+          <p className="mt-6 max-w-3xl leading-7 text-slate-700">Not sure when to begin? Read <Link className="font-semibold underline underline-offset-4" href="/blog/how-early-should-we-start-11-plus-preparation">when to start 11 Plus preparation</Link> and <Link className="font-semibold underline underline-offset-4" href="/blog/how-to-prepare-for-the-11-plus-at-home">how to prepare at home</Link>, and check <Link className="font-semibold underline underline-offset-4" href="/exam-dates">your test date for 2027</Link>.</p>
+        </section>
+
+        <section className="mx-auto max-w-6xl px-6 py-8" aria-labelledby="papers-faq-title">
+          <h2 id="papers-faq-title" className="text-3xl font-bold">Common questions about our 11 Plus papers</h2>
+          <div className="mt-5 max-w-3xl">{PAPER_FAQS.map(([question, answer]) => <div key={question} className="border-t border-slate-200 py-5"><h3 className="text-lg font-bold text-slate-900">{question}</h3><p className="mt-2 leading-7 text-slate-700">{answer}</p></div>)}</div>
         </section>
 
         {/* ── CTA ── */}
