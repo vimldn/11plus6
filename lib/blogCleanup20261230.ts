@@ -583,6 +583,8 @@ const CUT: Record<string, string[]> = {
 const EXTRA: [string[], string][] = [
   [['what-topics-are-in-11-plus-maths', 'how-to-improve-11-plus-mental-maths', '11-plus-exam-day-checklist-what-to-bring'], 'Most tests are done without a calculator: see [are calculators allowed in the 11 Plus?](/blog/are-calculators-allowed-in-the-11-plus)'],
   [['what-is-a-grammar-school', 'what-are-the-pros-and-cons-of-grammar-schools', 'are-grammar-schools-too-pressured-or-stressful-for-some-children'], 'For a feel of everyday life, see [a typical day and homework at a grammar school](/blog/what-is-the-typical-day-like-at-a-grammar-school).'],
+  [['what-is-a-super-selective-grammar-school', 'how-competitive-are-grammar-school-places', 'what-gcse-and-a-level-results-do-grammar-schools-get', 'how-many-grammar-schools-are-there-in-england', 'how-do-i-choose-between-several-grammar-schools', 'what-is-a-grammar-school'], 'See the latest results in our list of the [best grammar schools in the UK](/blog/best-grammar-schools-in-the-uk).'],
+  [['do-independent-schools-use-the-11-plus', 'what-is-11-plus-verbal-reasoning', 'what-is-11-plus-non-verbal-reasoning', 'how-is-the-11-plus-scored-and-marked', 'what-is-the-11-plus-exam'], 'Some schools use a different reasoning test called CAT4: see [the CAT4 test explained](/blog/cat4-test-explained).'],
 ];
 
 // Repeated disclaimers. They said the same thing on up to 30 posts.

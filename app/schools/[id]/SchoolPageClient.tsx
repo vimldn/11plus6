@@ -48,7 +48,7 @@ const SCHOOL_DETAILS: Record<string, SchoolDetail> = {
   'wilsons': {
     admissionsUrl: 'https://www.wilsons.school/admissions-faqs/',
     entryStages: 'Sutton SET → shared second-stage English and Maths → CAF',
-    placesAvailable: '180 per year',
+    placesAvailable: '186 for September 2027 entry',
     examNotes: 'For 2027 entry, the academic tests cover English and Maths, with no verbal or non-verbal reasoning. Stage 2 is shared with Sutton Grammar and Wallington County Grammar. Optional Music and Sport aptitude assessments are separate on 10 October 2026; aptitude applicants must still pass both academic stages.',
     registrationWindow: 'For 2027 entry: 1 May–31 July 2026; access-arrangement requests by 12 June 2026',
     resultsTimeline: 'SET: 15 September 2026; Stage 2: 3 October 2026; outcomes before October half term; offers 1 March 2027',
