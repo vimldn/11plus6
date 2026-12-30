@@ -69,6 +69,7 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic, isSchoolMode }:
           <ul className="mt-6 grid gap-4 md:grid-cols-3">
             {[
               { href: '/mock-exams/kent-test', title: 'Kent Test mock', text: '95 questions. English, maths, verbal and non-verbal reasoning.' },
+              { href: '/mock-exams/kent-test-2', title: 'Kent Test mock 2', text: '95 new questions. Take it a few weeks after the first.' },
               { href: '/mock-exams/buckinghamshire', title: 'Buckinghamshire mock', text: '90 questions. For the Secondary Transfer Test, with spatial reasoning.' },
               { href: '/mock-exams/birmingham', title: 'Birmingham mock', text: '88 questions in short timed parts, for the shared West Midlands test.' },
               { href: '/mock-exams/essex-csse', title: 'Essex CSSE mock', text: 'Written English and maths papers, with help for marking.' },

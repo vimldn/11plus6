@@ -40,6 +40,6 @@ for (const m of MOCKS) { const pos: Record<number, number> = {}; const ids = new
   }
   console.log(m.name, countQuestions(m), 'questions', totalMinutes(m), 'min; answer positions', pos);
 }
-const enc = [['LAMP', 2, 'NCOR'], ['STONE', -1, 'RSNMD'], ['TRAIN', 1, 'USBJO'], ['WINTER', -2, 'UGLRCP'], ['MUSIC', 2, 'OWUKE'], ['BRIDGE', -1, 'AQHCFD']] as const; for (const [a, n, b] of enc) if (shift(a, n) !== b) fail(a, 'example code');
+const enc = [['LAMP', 2, 'NCOR'], ['STONE', -1, 'RSNMD'], ['TRAIN', 1, 'USBJO'], ['WINTER', -2, 'UGLRCP'], ['MUSIC', 2, 'OWUKE'], ['BRIDGE', -1, 'AQHCFD'], ['HOUSE', 3, 'KRXVH'], ['GREEN', -1, 'FQDDM']] as const; for (const [a, n, b] of enc) if (shift(a, n) !== b) fail(a, 'example code');
 if (mirror('CAT') !== 'XZG') fail('CAT', 'mirror');
 console.log(bad ? `${bad} problems` : 'all checks passed'); process.exit(bad ? 1 : 0);

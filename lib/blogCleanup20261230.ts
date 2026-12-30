@@ -524,7 +524,7 @@ const OPEN: Record<string, { drop: number; blocks: BlockType[] }> = {
     p('Yes, you can prepare for the 11 Plus using only free resources. You need three things: the official sample for your area, practice by topic, and a couple of timed mocks. All three are free if you know where to look.'),
     table(['What you need', 'Where to get it free'], [
       ['Official sample papers', 'GL, Quest, CSSE and some schools. See our [list with links](/blog/best-11-plus-practice-papers-and-past-papers)'],
-      ['Practice papers with answers', 'Our [19 free papers](/papers), after you give a name and email once'],
+      ['Practice papers with answers', 'Our [20 free papers](/papers), after you give a name and email once'],
       ['Topic practice online', '[Maths](/subjects/maths), [English](/subjects/english), [verbal](/subjects/verbal-reasoning) and [non-verbal reasoning](/subjects/non-verbal-reasoning)'],
       ['Timed mock exams', '[Free online mocks](/mock-exams)'],
       ['Vocabulary', 'Our [word list](/blog/11-plus-vocabulary-list) and [Quest’s free booklets](https://www.questassessments.com/parent-guidance)'],

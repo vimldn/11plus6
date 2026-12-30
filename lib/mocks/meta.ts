@@ -22,6 +22,23 @@ export const MOCK_META: Record<string, MockMeta> = {
     sources: [{ label: 'Kent County Council: prepare for the Kent Test', href: 'https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test' }, { label: 'Quest Assessments: the Kent Test', href: 'https://www.questassessments.com/parent-guidance-consortium/the-kent-test' }],
     links: [{ href: '/blog/how-is-the-11-plus-scored-and-marked', label: 'How the 11 Plus is scored' }, { href: '/11-plus-score-calculator', label: 'Kent score calculator' }],
   },
+  'kent-test-2': {
+    title: 'Kent Test Mock 2: Second Free Practice Test for 2027',
+    description: 'A second free full Kent Test mock with 95 new questions. Use it closer to the test to see what has improved. Timers, worked answers and a version to print.',
+    h1: 'Free Kent Test mock 2',
+    intro: 'The second of our two full Kent Test mocks. It has the same shape and timing as the first, with 95 new questions and a non-fiction passage in place of a story. Leave a few weeks between the two. No sign-up.',
+    guide: { href: '/blog/kent-test-2027-guide', label: 'Kent Test 2027 guide' },
+    match: ['Paper 1 has English and maths, 25 minutes each, the same as the real test.', 'Paper 2 has verbal and non-verbal reasoning, and the non-verbal part is split into short sections.', 'Every question is multiple choice.'],
+    differ: ['Kent does not publish how many questions there are, so the number in each section is our choice.', 'We cannot promise that the two mocks are exactly as hard as each other. A few marks up or down means very little.', 'The real test is on paper with a separate answer sheet. Print our version to practise that.'],
+    faqs: [
+      ['Which mock should we do first?', 'Start with mock 1. Work on the weakest topics it shows you, and come back to this one four to six weeks later.'],
+      ['How do we compare the two results?', 'Look at the topics, not the total. If fractions were weak last time and are fine now, the practice worked. The total can move by a few marks on a good or bad day.'],
+      ['Is one of them harder?', 'They are meant to be about the same, but nobody has tested them on a large group of children. The passage here is non-fiction, which some children find harder than a story.'],
+      ['What if the mark goes down?', 'It happens often, and it is rarely a sign of trouble. Check whether your child was tired or rushed, then look at the questions together.'],
+    ],
+    sources: [{ label: 'Kent County Council: prepare for the Kent Test', href: 'https://www.kent.gov.uk/education-and-children/schools/school-places/kent-test/prepare-for-the-kent-test' }],
+    links: [{ href: '/blog/how-many-11-plus-mock-exams-should-my-child-sit', label: 'How many mocks to sit' }, { href: '/11-plus-score-calculator', label: 'Kent score calculator' }],
+  },
   buckinghamshire: {
     title: 'Free Buckinghamshire 11 Plus Mock Test 2027: 90 Questions',
     description: 'A free full Bucks Secondary Transfer Test mock: English, verbal reasoning, maths and spatial reasoning. 90 original questions with timers and worked answers.',
@@ -117,6 +134,6 @@ export const TOPIC_LINKS: Record<string, string> = {
   'Closest meaning': '/blog/11-plus-synonyms-antonyms', 'Opposite meaning': '/blog/11-plus-synonyms-antonyms', 'Compound words': '/blog/11-plus-vocabulary-list', 'Hidden words': '/blog/what-is-11-plus-verbal-reasoning', 'Missing letters': '/blog/what-is-11-plus-verbal-reasoning', Codes: '/subjects/verbal-reasoning', Logic: '/blog/11-plus-working-backwards',
   'Number sequences': '/blog/11-plus-number-sequences', Sequences: '/blog/11-plus-number-sequences', Calculation: '/blog/how-to-improve-11-plus-mental-maths', Fractions: '/blog/11-plus-adding-subtracting-fractions', 'Fractions, decimals and percentages': '/blog/11-plus-fractions-decimals-percentages-conversions', Decimals: '/blog/11-plus-decimal-arithmetic', Percentages: '/subjects/maths/percentages-of-amounts', Rounding: '/blog/11-plus-rounding-estimation', Estimating: '/blog/11-plus-rounding-estimation', 'Place value': '/blog/11-plus-decimal-arithmetic',
   Time: '/blog/11-plus-time-timetables', 'Area and perimeter': '/blog/11-plus-area-perimeter', Shape: '/blog/11-plus-area-perimeter', Angles: '/blog/11-plus-missing-angles', Ratio: '/subjects/maths/ratio-sharing', Averages: '/blog/11-plus-averages', Algebra: '/blog/11-plus-algebra-basics', Probability: '/blog/11-plus-probability', Speed: '/blog/11-plus-speed-distance-time', 'Word problems': '/blog/11-plus-multi-step-word-problems', Volume: '/blog/11-plus-volume-capacity', Measures: '/blog/11-plus-unit-conversions', 'Factors and multiples': '/blog/11-plus-factors-multiples-primes', Scale: '/blog/11-plus-scale-drawings-maps', 'Negative numbers': '/blog/11-plus-negative-numbers', Coordinates: '/blog/11-plus-coordinates', 'Order of operations': '/blog/11-plus-order-of-operations', 'Squares and cubes': '/blog/11-plus-square-cube-numbers', Money: '/blog/11-plus-money-best-value', Data: '/blog/11-plus-data-interpretation',
-  'Continuous writing': '/blog/11-plus-creative-writing-topics', 'Letter sequences': '/subjects/verbal-reasoning', 'Number puzzles': '/subjects/verbal-reasoning', 'Word groups': '/subjects/verbal-reasoning', Similarities: '/subjects/non-verbal-reasoning', 'Nets and cubes': '/subjects/non-verbal-reasoning', 'Block models': '/subjects/non-verbal-reasoning', 'Folded paper': '/subjects/non-verbal-reasoning',
+  'Continuous writing': '/blog/11-plus-creative-writing-topics', 'Letter sequences': '/subjects/verbal-reasoning', 'Number puzzles': '/subjects/verbal-reasoning', 'Word links': '/subjects/verbal-reasoning', 'Word groups': '/subjects/verbal-reasoning', Similarities: '/subjects/non-verbal-reasoning', 'Nets and cubes': '/subjects/non-verbal-reasoning', 'Block models': '/subjects/non-verbal-reasoning', 'Folded paper': '/subjects/non-verbal-reasoning',
   'Odd one out': '/subjects/non-verbal-reasoning', Series: '/subjects/non-verbal-reasoning', Analogies: '/subjects/non-verbal-reasoning',
 };

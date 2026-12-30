@@ -46,7 +46,7 @@ const PAST_PAPERS_SECTION: BlockType[] = [
     ['West Midlands Grammar Schools', '[GL Assessment free familiarisation materials](https://11plus.gl-assessment.co.uk/pages/free-materials)', '[Birmingham 11 Plus guide](/blog/birmingham-west-midlands-11-plus-guide-2027)'],
     ['Individual schools', 'Specimen and sample papers where the school publishes them', '[Official papers by school](/papers#official-materials)'],
   ] },
-  { type: 'p', text: 'Once your child knows the format, use original practice to work on specific skills. We publish nineteen free papers with worked answers: [11+ maths practice papers](/papers/maths), [11+ English practice papers](/papers/english) and the [verbal and non-verbal reasoning starters](/papers).' },
+  { type: 'p', text: 'Once your child knows the format, use original practice to work on specific skills. We publish twenty free papers with worked answers: [11+ maths practice papers](/papers/maths), [11+ English practice papers](/papers/english) and the [verbal and non-verbal reasoning starters](/papers).' },
 ];
 
 const BOOKS_SECTION: BlockType[] = [

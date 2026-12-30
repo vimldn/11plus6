@@ -453,7 +453,7 @@ function PapersPageInner() {
             </ul>
             <h3 className="mt-7 text-lg font-bold">Full mock papers by area</h3>
             <ul aria-label="Download free full mock papers" className="mt-4 grid max-w-4xl gap-3 sm:grid-cols-2">
-              {[['kent-test', 'Kent Test mock', '95 questions'], ['buckinghamshire', 'Buckinghamshire mock', '90 questions'], ['birmingham', 'Birmingham mock', '88 questions'], ['essex-csse', 'Essex CSSE mock', '55 questions'], ['sutton-set', 'Sutton SET mock', '70 questions'], ['fsce', 'FSCE mock', '68 questions']].map(([slug, title, n]) => (
+              {[['kent-test', 'Kent Test mock', '95 questions'], ['kent-test-2', 'Kent Test mock 2', '95 questions'], ['buckinghamshire', 'Buckinghamshire mock', '90 questions'], ['birmingham', 'Birmingham mock', '88 questions'], ['essex-csse', 'Essex CSSE mock', '55 questions'], ['sutton-set', 'Sutton SET mock', '70 questions'], ['fsce', 'FSCE mock', '68 questions']].map(([slug, title, n]) => (
                 <li key={slug} className="rounded-xl border border-slate-200 bg-white p-4">
                   <p className="font-bold text-slate-900">{title}<span className="ml-2 text-sm font-normal text-slate-600">· {n}</span></p>
                   <div className="mt-2 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-emerald-900">

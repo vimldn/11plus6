@@ -469,7 +469,7 @@ const LOCAL: [string, string][] = [
   ['Slough: Herschel, Langley, St Bernard’s Catholic and Upton Court.', 'Slough ([our guide](/blog/slough-11-plus-guide-2027)): Herschel, Langley, St Bernard’s Catholic and Upton Court.'],
 ];
 // Full mocks, linked straight after the opening paragraph of the guides they fit.
-const KENT_LINK = 'Ready to see how it feels? Take our free [full Kent Test mock](/mock-exams/kent-test), with 95 questions and worked answers.';
+const KENT_LINK = 'Ready to see how it feels? Take our free [full Kent Test mock](/mock-exams/kent-test), with 95 questions and worked answers. There is a [second Kent mock](/mock-exams/kent-test-2) to try a few weeks later.';
 const SUTTON_LINK = 'Ready to try one? Take our free [full Sutton SET mock](/mock-exams/sutton-set), with two 45-minute papers and worked answers.';
 const FSCE_LINK = 'Ready to try one? Take our free [FSCE-style mock](/mock-exams/fsce), with English, maths and other school subjects.';
 const MOCK_LINKS: Record<string, string> = {
