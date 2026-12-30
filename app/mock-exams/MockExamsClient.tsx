@@ -58,7 +58,7 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic, isSchoolMode }:
               <Link href="/papers" className="underline underline-offset-4">Print papers and answers</Link>
             </nav>
             <p className="mt-4 text-sm text-slate-700"><Link className="font-semibold underline underline-offset-4" href="/blog/how-many-hours-a-week-should-my-child-study-for-11-plus">How much preparation is too much? Include review time in a manageable plan.</Link></p>
-            <p className="mt-4 text-sm text-slate-600">These are short sets on selected skills. For a longer run, see the full mocks for Kent, Sutton and FSCE below.</p>
+            <p className="mt-4 text-sm text-slate-600">These are short sets on selected skills. For a longer run, see the full mocks for each area below.</p>
             <p className="mt-4 text-sm text-slate-700"><a className="font-semibold underline underline-offset-4" href="/blog/11-plus-time-management-strategies-in-the-exam">Questions or time limit? Review what is holding up the attempt.</a></p>
           </div>
         </section>
@@ -69,6 +69,9 @@ function MockExamsPageInner({ initialSubject, initialMathsTopic, isSchoolMode }:
           <ul className="mt-6 grid gap-4 md:grid-cols-3">
             {[
               { href: '/mock-exams/kent-test', title: 'Kent Test mock', text: '95 questions. English, maths, verbal and non-verbal reasoning.' },
+              { href: '/mock-exams/buckinghamshire', title: 'Buckinghamshire mock', text: '90 questions. For the Secondary Transfer Test, with spatial reasoning.' },
+              { href: '/mock-exams/birmingham', title: 'Birmingham mock', text: '88 questions in short timed parts, for the shared West Midlands test.' },
+              { href: '/mock-exams/essex-csse', title: 'Essex CSSE mock', text: 'Written English and maths papers, with help for marking.' },
               { href: '/mock-exams/sutton-set', title: 'Sutton SET mock', text: '70 questions. English and maths, for all five Sutton grammar schools.' },
               { href: '/mock-exams/fsce', title: 'FSCE mock', text: '68 questions. For Gloucestershire, Trafford, Shropshire and Wolverhampton.' },
             ].map(m => <li key={m.href}><Link href={m.href} className="flex h-full flex-col rounded-xl border border-emerald-900 bg-white p-5 hover:bg-emerald-50"><span className="text-xl font-bold text-emerald-950">{m.title}</span><span className="mt-2 leading-6 text-slate-700">{m.text}</span></Link></li>)}

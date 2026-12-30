@@ -191,7 +191,7 @@ const REWRITES: Record<string, Partial<BlogPost> & { content: BlockType[] }> = {
         ['Medway', 'GL', 'English, maths, reasoning', 'September'],
         ['[Buckinghamshire](/blog/buckinghamshire-11-plus-guide-2027)', 'GL', 'Verbal, non-verbal and maths skills', 'Early September'],
         ['[Essex and Southend](/blog/csse-11-plus-essex-guide-2027)', 'CSSE', 'Written English and maths', 'September'],
-        ['[Birmingham](/blog/birmingham-west-midlands-11-plus-guide-2027)', 'GL', 'English comprehension, verbal reasoning, maths', 'September'],
+        ['[Birmingham](/blog/birmingham-west-midlands-11-plus-guide-2027)', 'GL', 'English comprehension, verbal reasoning, maths, non-verbal reasoning', 'September'],
         ['[Gloucestershire](/blog/gloucestershire-11-plus-guide-2027)', 'FSCE (new)', 'English, maths and other school subjects', '3 July'],
         ['[Trafford](/blog/fsce-11-plus-guide-2027)', 'FSCE (new)', 'English, maths and other school subjects', 'September'],
         ['[Shropshire and Wolverhampton](/blog/fsce-11-plus-guide-2027)', 'FSCE (new)', 'Primary school subjects', 'September'],
@@ -524,7 +524,7 @@ const OPEN: Record<string, { drop: number; blocks: BlockType[] }> = {
     p('Yes, you can prepare for the 11 Plus using only free resources. You need three things: the official sample for your area, practice by topic, and a couple of timed mocks. All three are free if you know where to look.'),
     table(['What you need', 'Where to get it free'], [
       ['Official sample papers', 'GL, Quest, CSSE and some schools. See our [list with links](/blog/best-11-plus-practice-papers-and-past-papers)'],
-      ['Practice papers with answers', 'Our [13 free papers](/papers), after you give a name and email once'],
+      ['Practice papers with answers', 'Our [19 free papers](/papers), after you give a name and email once'],
       ['Topic practice online', '[Maths](/subjects/maths), [English](/subjects/english), [verbal](/subjects/verbal-reasoning) and [non-verbal reasoning](/subjects/non-verbal-reasoning)'],
       ['Timed mock exams', '[Free online mocks](/mock-exams)'],
       ['Vocabulary', 'Our [word list](/blog/11-plus-vocabulary-list) and [Quest’s free booklets](https://www.questassessments.com/parent-guidance)'],

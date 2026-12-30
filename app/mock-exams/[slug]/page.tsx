@@ -5,7 +5,7 @@ import { SiteNav } from '@/components/SiteNav';
 import { SiteFooter } from '@/components/SiteFooter';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { SHARE_IMAGE } from '@/lib/shareImage';
-import { MOCKS, countQuestions, publicMock, totalMinutes } from '@/lib/mocks';
+import { MOCKS, countQuestions, publicMock, totalMarks, totalMinutes } from '@/lib/mocks';
 import { MOCK_META } from '@/lib/mocks/meta';
 import { MockRunner } from './MockRunner';
 

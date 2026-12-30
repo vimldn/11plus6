@@ -1,14 +1,16 @@
 // Full mock tests, 30 December 2026. Every question, passage and diagram is original.
-export type Shape = { k: 'circle' | 'square' | 'tri' | 'pent' | 'hex' | 'star' | 'arrow' | 'ell' | 'flag' | 'bar'; x?: number; y?: number; r?: number; rot?: number; flip?: boolean; fill?: 'none' | 'black' | 'grey' };
+export type Shape = { k: 'circle' | 'square' | 'tri' | 'pent' | 'hex' | 'star' | 'arrow' | 'ell' | 'flag' | 'bar' | 'rect' | 'dash' | 'cells' | 'iso'; w?: number; h?: number; pts?: number[][]; x?: number; y?: number; r?: number; rot?: number; flip?: boolean; fill?: 'none' | 'black' | 'grey' };
 export type Fig = Shape[];
 export type MockQuestion = {
   id: string; topic: string; q: string; why: string;
   options?: string[]; figOptions?: Fig[]; answer: number; // index of the right option
+  marks?: number; // worth more than one mark
+  open?: { marks: number; lines: number; guide: string[] }; // longer answer, marked by a grown-up
   accept?: string[]; // written answers: first entry is shown as the answer
-  stem?: { figs: (Fig | null)[]; labels?: string[]; kind: 'row' | 'pairs' | 'codes' };
+  stem?: { figs: (Fig | null)[]; labels?: string[]; kind: 'row' | 'pairs' | 'codes' | 'one' };
   check?: string; // sum the checking script evaluates. Never sent to the browser.
 };
-export type MockSection = { id: string; paper: string; name: string; minutes: number; intro: string; passage?: { title: string; paras: string[] }; questions: MockQuestion[] };
+export type MockSection = { id: string; paper: string; name: string; minutes: number; intro: string; passage?: { title: string; paras: string[]; until?: number }; questions: MockQuestion[] };
 export type MockTest = { slug: string; name: string; short: string; optionCount: number; sections: MockSection[]; writing?: { minutes: number; prompts: string[] } };
 
 // Compact authoring form: topic, question, right answer, wrong answers, explanation, optional check.
@@ -31,6 +33,9 @@ export function written(prefix: string, rows: WrittenRow[]): MockQuestion[] {
 }
 export const tidy = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'").replace(/[£€,\s.]+$/g, '').replace(/^[£€\s]+/, '').replace(/,/g, '').replace(/\s+/g, ' ').trim();
 export function isRight(q: MockQuestion, a: number | string | undefined): boolean {
-  if (a === undefined || a === '') return false;
+  if (q.open || a === undefined || a === '') return false;
   return q.accept ? q.accept.some((x) => tidy(x) === tidy(String(a))) : a === q.answer;
 }
+export const marksFor = (q: MockQuestion) => q.open?.marks ?? q.marks ?? 1;
+/** Marks earned. Longer answers count only once a grown-up has marked them. */
+export const scoreOf = (q: MockQuestion, a: number | string | undefined, given: Record<string, number>) => (q.open ? given[q.id] ?? 0 : isRight(q, a) ? marksFor(q) : 0);

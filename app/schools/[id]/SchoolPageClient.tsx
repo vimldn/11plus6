@@ -119,6 +119,7 @@ const SCHOOL_PAPER_PAGES: Record<string, { text: string; label: string; href: st
 // Schools whose test matches one of our full mocks.
 const SCHOOL_MOCKS: Record<string, [string, string]> = {
   wilsons: ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'], 'sutton-grammar': ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'], nonsuch: ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'], 'wallington-girls': ['/mock-exams/sutton-set', 'Take the free Sutton SET mock'],
+  'colchester-rgs': ['/mock-exams/essex-csse', 'Take the free Essex CSSE mock'],
   'reading-school': ['/mock-exams/fsce', 'Take the free FSCE-style mock'], 'pates-grammar': ['/mock-exams/fsce', 'Take the free FSCE-style mock'], 'altrincham-girls': ['/mock-exams/fsce', 'Take the free FSCE-style mock'],
 };
 

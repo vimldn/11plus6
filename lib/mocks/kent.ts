@@ -1,4 +1,5 @@
-import { mc, order, type Fig, type MockQuestion, type MockTest, type Shape } from './types';
+import { mc, type Fig, type MockTest, type Shape } from './types';
+import { cd, nv, row, s } from './nvr';
 
 const passage = { title: 'The Last Crossing', paras: [
   'Every evening at six, when the church clock had finished its uneven chimes, Tobias Renn untied the ferry and took her across the River Wend for the last time that day. She was a flat, stubborn boat with a bell at one end and a bench at the other, and she had belonged to his grandfather, who claimed she could find the far bank by herself if only people would stop steering.',
@@ -98,12 +99,7 @@ const verbal = mc('kv', [
   ['Logic', 'All of the oak trees in the park are over 100 years old. The tree by the gate is 60 years old. Which must be true?', 'The tree by the gate is not an oak', ['The tree by the gate is an oak', 'There are no oaks by the gate path', 'All old trees are oaks', 'The tree by the gate will become an oak'], 'If it were an oak in the park, it would be over 100.'],
 ]);
 
-// ── Non-verbal reasoning ─────────────────────────────────────────────────────
-const s = (k: Shape['k'], o: Partial<Shape> = {}): Shape => ({ k, ...o });
-function nv(id: string, topic: string, text: string, stem: MockQuestion['stem'], right: Fig, wrong: Fig[], why: string): MockQuestion {
-  const all = [right, ...wrong]; const o = order(all.length, id + why);
-  return { id, topic, q: text, stem, figOptions: o.map((i) => all[i]), answer: o.indexOf(0), why };
-}
+// ── Non-verbal reasoning ──
 const oddText = 'Four of these figures follow the same rule. Which one is the odd one out?';
 const odd = [
   nv('kn1-1', 'Odd one out', oddText, undefined, [s('square', { r: 34 }), s('circle', { r: 9, fill: 'black' })], [[s('tri', { r: 36 }), s('tri', { r: 9, fill: 'black' })], [s('hex', { r: 34 }), s('hex', { r: 9, fill: 'black' })], [s('pent', { r: 34 }), s('pent', { r: 9, fill: 'black' })], [s('circle', { r: 32 }), s('circle', { r: 9, fill: 'black' })]], 'In the other four, the small black shape is the same as the big shape around it.'),
@@ -119,7 +115,6 @@ const odd = [
 const serText = 'Which figure comes next in the series?';
 const corners: [number, number][] = [[-34, -34], [34, -34], [34, 34], [-34, 34]];
 const seriesB = Array.from({ length: 6 }, (_, i): Fig => [s('square', { r: 40 }), s('circle', { x: corners[i % 4][0] * 0.6, y: corners[i % 4][1] * 0.6, r: 8, fill: i % 2 ? 'black' : 'none' })]);
-const row = (n: number, k: Shape['k'], y: number, fill: Shape['fill'] = 'none', r = 6): Shape[] => Array.from({ length: n }, (_, i) => s(k, { x: Math.round((i - (n - 1) / 2) * (2 * r + 3)), y, r, fill }));
 const ser = [
   nv('kn2-1', 'Series', serText, { kind: 'row', figs: [...[0, 45, 90, 135].map((rot): Fig => [s('arrow', { r: 24, rot })]), null] }, [s('arrow', { r: 24, rot: 180 })], [135, 225, 90, 270].map((rot) => [s('arrow', { r: 24, rot })]), 'The arrow turns 45° clockwise each time. It has reached 135°, so next it points straight down.'),
   nv('kn2-2', 'Series', serText, { kind: 'row', figs: [...seriesB.slice(0, 4), null] }, seriesB[4], [seriesB[5], seriesB[2], seriesB[3], [s('square', { r: 40 }), s('circle', { x: corners[0][0] * 0.6, y: corners[0][1] * 0.6, r: 8, fill: 'black' })]], 'The circle moves one corner clockwise each time, and changes between white and black. Next it is back in the top left corner, and white.'),
@@ -135,8 +130,6 @@ const an = [
   nv('kn3-4', 'Analogies', anText, { kind: 'pairs', figs: [[s('ell', { r: 28 })], [s('ell', { r: 28, flip: true })], [s('flag', { r: 28 })], null] }, [s('flag', { r: 28, flip: true })], [[s('flag', { r: 28, rot: 180 })], [s('flag', { r: 28, rot: 90 })], [s('flag', { r: 28, flip: true, rot: 180 })], [s('flag', { r: 28, flip: true, fill: 'black' })]], 'The figure is reflected left to right, as if a mirror stood beside it.'),
   nv('kn3-5', 'Analogies', anText, { kind: 'pairs', figs: [row(2, 'circle', 0, 'black', 6), row(4, 'circle', 0, 'none', 6), row(3, 'square', 0, 'black', 6), null] }, row(6, 'square', 0, 'none', 6), [row(6, 'square', 0, 'black', 6), row(5, 'square', 0, 'none', 6), row(3, 'square', 0, 'none', 6), row(6, 'circle', 0, 'none', 6)], 'The number of shapes doubles and they turn from black to white.'),
 ];
-const cdText = 'The letters are a code for each figure. Work out what each letter stands for. What is the code for the last figure?';
-const cd = (id: string, figs: Fig[], labels: string[], right: string, wrong: string[], why: string): MockQuestion => { const all = [right, ...wrong]; const o = order(5, id); return { id, topic: 'Codes', q: cdText, stem: { kind: 'codes', figs, labels: [...labels, '?'] }, options: o.map((i) => all[i]), answer: o.indexOf(0), why }; };
 const codes = [
   cd('kn4-1', [[s('circle', { r: 28, fill: 'black' })], [s('circle', { r: 28 })], [s('square', { r: 28, fill: 'black' })], [s('square', { r: 28 })]], ['AX', 'AY', 'BX'], 'BY', ['BX', 'AY', 'XB', 'AX'], 'A is a circle and B is a square. X is black and Y is white.'),
   cd('kn4-2', [[s('tri', { r: 32 })], [s('tri', { r: 16 })], [s('hex', { r: 32 })], [s('hex', { r: 16 })]], ['FM', 'FN', 'GM'], 'GN', ['GM', 'FN', 'FM', 'NG'], 'F is a triangle and G is a hexagon. M is large and N is small.'),

@@ -473,10 +473,13 @@ const KENT_LINK = 'Ready to see how it feels? Take our free [full Kent Test mock
 const SUTTON_LINK = 'Ready to try one? Take our free [full Sutton SET mock](/mock-exams/sutton-set), with two 45-minute papers and worked answers.';
 const FSCE_LINK = 'Ready to try one? Take our free [FSCE-style mock](/mock-exams/fsce), with English, maths and other school subjects.';
 const MOCK_LINKS: Record<string, string> = {
+  'buckinghamshire-11-plus-guide-2027': 'Ready to try one? Take our free [full Buckinghamshire mock](/mock-exams/buckinghamshire), with 90 questions and worked answers.',
+  'birmingham-west-midlands-11-plus-guide-2027': 'Ready to try one? Take our free [full Birmingham mock](/mock-exams/birmingham), with 88 questions in short timed parts.',
+  'csse-11-plus-essex-guide-2027': 'Ready to try one? Take our free [full CSSE mock](/mock-exams/essex-csse), with written answers and a mark guide for parents.',
   'kent-test-2027-guide': KENT_LINK, 'quest-11-plus-guide-2027': KENT_LINK, 'sutton-grammar-schools-set-guide-2027': SUTTON_LINK, 'best-grammar-schools-in-london': 'Trying for a Sutton school? Take our free [full Sutton SET mock](/mock-exams/sutton-set).',
   'fsce-11-plus-guide-2027': FSCE_LINK, 'trafford-11-plus-guide-2027': FSCE_LINK, 'gloucestershire-11-plus-guide-2027': FSCE_LINK, '11-plus-tests-moving-to-july-2027': FSCE_LINK,
-  'how-many-11-plus-mock-exams-should-my-child-sit': 'We have free full mocks for the [Kent Test](/mock-exams/kent-test), [Sutton SET](/mock-exams/sutton-set) and [FSCE](/mock-exams/fsce).',
-  'best-11-plus-practice-papers-and-past-papers': 'We have free full mocks for the [Kent Test](/mock-exams/kent-test), [Sutton SET](/mock-exams/sutton-set) and [FSCE](/mock-exams/fsce), online or to print.',
+  'how-many-11-plus-mock-exams-should-my-child-sit': 'We have free full mocks for the [Kent Test](/mock-exams/kent-test), [Buckinghamshire](/mock-exams/buckinghamshire), [Birmingham](/mock-exams/birmingham), [Essex](/mock-exams/essex-csse), [Sutton SET](/mock-exams/sutton-set) and [FSCE](/mock-exams/fsce).',
+  'best-11-plus-practice-papers-and-past-papers': 'We have free full mocks for the [Kent Test](/mock-exams/kent-test), [Buckinghamshire](/mock-exams/buckinghamshire), [Birmingham](/mock-exams/birmingham), [Essex](/mock-exams/essex-csse), [Sutton SET](/mock-exams/sutton-set) and [FSCE](/mock-exams/fsce), online or to print.',
 };
 function addMock(slug: string, content: BlockType[]): BlockType[] {
   const text = MOCK_LINKS[slug]; if (!text) return content;
